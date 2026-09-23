@@ -1,0 +1,45 @@
+import { Link } from 'react-router-dom'
+import { getFeaturedAudiobooks } from '@/data/audiobooks'
+import { toCoverSrc } from '@/utils/cover'
+import styles from './BookShelfShowcase.module.css'
+
+export function BookShelfShowcase() {
+  const shelf = getFeaturedAudiobooks().slice(0, 24)
+
+  if (shelf.length === 0) return null
+
+  return (
+    <section
+      className={styles.section}
+      aria-labelledby="bookshelf-heading"
+      data-testid="bookshelf-showcase-section"
+    >
+      <div className={styles.header}>
+        <p className={styles.eyebrow}>On the shelf</p>
+        <h2 id="bookshelf-heading" className={styles.title}>
+          A wall of stories
+        </h2>
+      </div>
+
+      <ul className={styles.shelf} data-testid="bookshelf-showcase-grid">
+        {shelf.map((book) => (
+          <li key={book.id} className={styles.cell}>
+            <Link
+              to={`/audiobook/${book.id}`}
+              className={styles.link}
+              aria-label={`${book.title} by ${book.author}`}
+            >
+              <img
+                className={styles.cover}
+                src={toCoverSrc(book.cover)}
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )
+}

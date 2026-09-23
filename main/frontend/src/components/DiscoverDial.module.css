@@ -1,0 +1,385 @@
+.section {
+  padding: 3.5rem 1rem 4rem;
+  border-y: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(10, 14, 26, 0.38);
+  backdrop-filter: blur(2px);
+}
+
+.inner {
+  width: min(1120px, 94%);
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.eyebrow {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #d4a84b;
+}
+
+.title {
+  margin-top: 0.6rem;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+  color: #f5f0e8;
+}
+
+.panel {
+  display: flex;
+  gap: 1.5rem;
+  align-items: stretch;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: rgba(245, 240, 232, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.dialCol {
+  flex: 0 0 auto;
+  width: min(280px, 32%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.dial {
+  position: relative;
+  width: min(260px, 72vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #d4a84b, #a67824);
+  overflow: hidden;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.35),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.15);
+}
+
+.ticks {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  color: #fafafa;
+  pointer-events: none;
+}
+
+.ring {
+  position: absolute;
+  inset: 8%;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  display: grid;
+  place-items: center;
+}
+
+.hex {
+  width: 100%;
+  height: 100%;
+}
+
+.ringLabel {
+  position: absolute;
+  top: 18%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  text-align: center;
+  font-size: 0.55rem;
+  letter-spacing: 0.18em;
+  color: rgba(245, 240, 232, 0.75);
+  font-family: 'DM Sans', system-ui, sans-serif;
+  pointer-events: none;
+}
+
+.hub {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 28%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #1a2236;
+  display: grid;
+  place-items: center;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hubNum {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+  color: #f5f0e8;
+  letter-spacing: -0.04em;
+  animation: hubPop 0.35s ease;
+}
+
+@keyframes hubPop {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.dialControls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navBtn {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 168, 75, 0.45);
+  color: #e8c06a;
+  background: transparent;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.navBtn:hover {
+  background: #d4a84b;
+  color: #05070f;
+}
+
+.dots {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.22);
+  border: none;
+  padding: 0;
+  transition: width 0.25s ease, background 0.25s ease;
+}
+
+.dotActive {
+  width: 1.35rem;
+  background: #d4a84b;
+}
+
+.stage {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.9rem;
+  min-height: 340px;
+}
+
+.card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.35rem 1.35rem 1.1rem;
+  background: #111827;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 0.9rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.enterNext {
+  animation: slideInUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.enterPrev {
+  animation: slideInDown 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px) rotateX(8deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotateX(0);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-28px) rotateX(-8deg);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) rotateX(0);
+  }
+}
+
+.cardTop {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.copy {
+  flex: 1 1 58%;
+  min-width: 0;
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 0.65rem;
+  padding: 0.15rem 0.45rem;
+  border-radius: 0.25rem;
+  background: #d4a84b;
+  color: #05070f;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.cardTitle {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.6rem, 2.6vw, 2.15rem);
+  color: #f5f0e8;
+  line-height: 1.15;
+}
+
+.cardDesc {
+  margin-top: 0.55rem;
+  max-width: 28rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #8b93a7;
+}
+
+.cta {
+  display: inline-flex;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #e8c06a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.cta:hover {
+  color: #f2d89a;
+}
+
+.tags {
+  flex: 0 1 38%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: flex-end;
+  align-content: flex-start;
+}
+
+.tag {
+  padding: 0.3rem 0.55rem;
+  border-radius: 0.3rem;
+  background: #1a2236;
+  color: #c8cdd8;
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.marqueeWrap {
+  overflow: hidden;
+  mask-image: linear-gradient(
+    90deg,
+    transparent,
+    #000 6%,
+    #000 94%,
+    transparent
+  );
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+
+.marqueeTrack:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.coverCard {
+  position: relative;
+  flex: 0 0 auto;
+  width: 5.75rem;
+  aspect-ratio: 2 / 3;
+  margin-right: 0.75rem;
+  border-radius: 0.55rem;
+  overflow: hidden;
+  background: #1a2236;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  transition: transform 0.35s ease;
+}
+
+.coverCard:hover {
+  transform: translateY(-4px) scale(1.03);
+}
+
+.coverCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .panel {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dialCol {
+    width: 100%;
+  }
+
+  .stage {
+    width: 100%;
+    min-height: 420px;
+  }
+
+  .card {
+    position: relative;
+  }
+
+  .cardTop {
+    flex-direction: column;
+  }
+
+  .tags {
+    justify-content: flex-start;
+  }
+
+  .coverCard {
+    width: 6.5rem;
+  }
+}
