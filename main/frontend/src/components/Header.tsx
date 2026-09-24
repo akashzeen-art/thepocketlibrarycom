@@ -1,4 +1,4 @@
-import { Headphones, Menu, X } from 'lucide-react'
+import { BookOpen, Headphones, Menu, X } from 'lucide-react'
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { Button } from '@/components/ui/Button'
@@ -9,6 +9,14 @@ const navLinkClass = ({ isActive }: { isActive: boolean }) =>
     'text-sm font-medium transition-colors hover:text-gold-200',
     isActive ? 'text-gold-300' : 'text-text-muted',
   )
+
+const navItems = [
+  { to: '/', label: 'Home', end: true, testId: 'header-home-nav-link' },
+  { to: '/audiobooks', label: 'Audiobooks', end: false, testId: 'header-audiobooks-link' },
+  { to: '/ebooks', label: 'Ebooks', end: false, testId: 'header-ebook-link' },
+  { to: '/favorites', label: 'Favorites', end: false, testId: 'header-favorites-link' },
+  { to: '/mix', label: 'Mix', end: false, testId: 'header-mix-link' },
+] as const
 
 export function Header() {
   const [open, setOpen] = useState(false)
@@ -23,36 +31,38 @@ export function Header() {
           to="/"
           className="group flex items-center gap-2.5"
           data-testid="header-home-link"
-          aria-label="Audiobooks home"
+          aria-label="Audiobooks and ebooks home"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/25 transition-colors group-hover:bg-gold-400/25">
-            <Headphones className="h-4 w-4" aria-hidden />
+          <span className="relative flex h-9 w-9 items-center justify-center rounded-lg bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/25 transition-colors group-hover:bg-gold-400/25">
+            <Headphones className="h-3.5 w-3.5 -translate-x-0.5" aria-hidden />
+            <BookOpen
+              className="absolute bottom-1.5 right-1.5 h-2.5 w-2.5"
+              aria-hidden
+            />
           </span>
-          <span className="font-playfair text-xl tracking-wide text-text-heading transition-colors group-hover:text-gold-200">
+          <span className="font-playfair text-lg tracking-wide text-text-heading transition-colors group-hover:text-gold-200 sm:text-xl">
             Audiobooks
+            <span className="text-gold-300/55"> &amp; </span>
+            Ebooks
           </span>
         </Link>
 
         <nav
-          className="hidden items-center gap-8 md:flex"
+          className="hidden items-center gap-7 md:flex"
           aria-label="Primary"
           data-testid="header-desktop-nav"
         >
-          <NavLink
-            to="/"
-            end
-            className={navLinkClass}
-            data-testid="header-home-nav-link"
-          >
-            Home
-          </NavLink>
-          <NavLink
-            to="/audiobooks"
-            className={navLinkClass}
-            data-testid="header-audiobooks-link"
-          >
-            Library
-          </NavLink>
+          {navItems.map((item) => (
+            <NavLink
+              key={item.to}
+              to={item.to}
+              end={item.end}
+              className={navLinkClass}
+              data-testid={item.testId}
+            >
+              {item.label}
+            </NavLink>
+          ))}
         </nav>
 
         <Button
@@ -77,23 +87,18 @@ export function Header() {
           data-testid="header-mobile-nav"
         >
           <div className="flex flex-col gap-3">
-            <NavLink
-              to="/"
-              end
-              className={navLinkClass}
-              onClick={() => setOpen(false)}
-              data-testid="header-mobile-home-link"
-            >
-              Home
-            </NavLink>
-            <NavLink
-              to="/audiobooks"
-              className={navLinkClass}
-              onClick={() => setOpen(false)}
-              data-testid="header-mobile-audiobooks-link"
-            >
-              Library
-            </NavLink>
+            {navItems.map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.end}
+                className={navLinkClass}
+                onClick={() => setOpen(false)}
+                data-testid={`header-mobile-${item.testId}`}
+              >
+                {item.label}
+              </NavLink>
+            ))}
           </div>
         </nav>
       ) : null}

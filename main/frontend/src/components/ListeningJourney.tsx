@@ -112,6 +112,7 @@ export function ListeningJourney() {
           start: 'top top',
           end: () => `+=${getMax()}`,
           pin: true,
+          pinSpacing: true,
           scrub: 0.85,
           anticipatePin: 1,
           invalidateOnRefresh: true,
@@ -193,9 +194,9 @@ export function ListeningJourney() {
       data-testid="listening-journey-section"
     >
       <div className={styles.intro}>
-        <p className={styles.eyebrow}>How listening flows</p>
+        <p className={styles.eyebrow}>How stories flow</p>
         <h2 id="listening-journey-heading" className={styles.heading}>
-          From shelf to sound
+          From shelf to sound — or page
         </h2>
       </div>
 
@@ -341,6 +342,7 @@ function JourneyCard({
         <p className={styles.cardStep}>{step.title}</p>
       </div>
       <div className={styles.cardFoot}>
+        <p className={styles.cardStepInline}>{step.title}</p>
         <p className={styles.cardTitle}>{cover.title}</p>
         <p className={styles.cardHint}>{step.hint}</p>
       </div>

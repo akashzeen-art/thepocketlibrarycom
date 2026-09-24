@@ -4,6 +4,8 @@ import { Link } from 'react-router-dom'
 import type { Audiobook } from '@/data/audiobooks'
 import { useAudioPlayer } from '@/context/AudioPlayerContext'
 import { CoverImage } from '@/components/CoverImage'
+import { FavoriteButton } from '@/components/FavoriteButton'
+import { getEbookForAudiobook } from '@/utils/crossFormat'
 import { cn } from '@/utils/cn'
 
 interface AudiobookCardProps {
@@ -14,6 +16,10 @@ interface AudiobookCardProps {
 export function AudiobookCard({ audiobook, className }: AudiobookCardProps) {
   const { playChapter, currentAudiobook, isPlaying } = useAudioPlayer()
   const isActive = currentAudiobook?.id === audiobook.id && isPlaying
+  const matchingEbook = getEbookForAudiobook(audiobook)
+  const href = matchingEbook
+    ? `/choose/audio/${audiobook.id}`
+    : `/audiobook/${audiobook.id}`
 
   const handlePlay = (e: MouseEvent) => {
     e.preventDefault()
@@ -29,11 +35,23 @@ export function AudiobookCard({ audiobook, className }: AudiobookCardProps) {
       className={cn('group relative animate-fade-in', className)}
       data-testid={`audiobook-card-${audiobook.id}`}
     >
+      <div className="absolute right-2 top-2 z-20">
+        <FavoriteButton
+          kind="audiobook"
+          id={audiobook.id}
+          title={audiobook.title}
+          size="sm"
+        />
+      </div>
       <Link
-        to={`/audiobook/${audiobook.id}`}
+        to={href}
         className="block focus-visible:rounded-xl"
         data-testid={`audiobook-card-${audiobook.id}-link`}
-        aria-label={`View ${audiobook.title} by ${audiobook.author}`}
+        aria-label={
+          matchingEbook
+            ? `Choose format for ${audiobook.title}`
+            : `View ${audiobook.title} by ${audiobook.author}`
+        }
       >
         <div
           className={cn(
@@ -52,7 +70,7 @@ export function AudiobookCard({ audiobook, className }: AudiobookCardProps) {
             <div className="absolute inset-0 bg-gradient-to-t from-navy-950/95 via-navy-950/20 to-transparent opacity-90" />
             <div className="absolute inset-x-0 bottom-0 p-3">
               <p className="line-clamp-1 text-[10px] uppercase tracking-[0.14em] text-gold-300/90">
-                {audiobook.category}
+                {matchingEbook ? 'Audio + Ebook' : audiobook.category}
               </p>
             </div>
             <button

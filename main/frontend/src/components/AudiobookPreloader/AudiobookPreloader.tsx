@@ -15,10 +15,23 @@ function prefersReducedMotion() {
 }
 
 export function AudiobookPreloader({ onComplete }: AudiobookPreloaderProps) {
-  const [phase, setPhase] = useState<'story' | 'leaving' | 'done'>('story')
+  const [phase, setPhase] = useState<'story' | 'leaving' | 'done'>(() => {
+    if (typeof window === 'undefined') return 'story'
+    try {
+      if (sessionStorage.getItem('ab-preloader-seen') === '1') return 'done'
+    } catch {
+      /* ignore */
+    }
+    return 'story'
+  })
   const reduced = prefersReducedMotion()
 
   useEffect(() => {
+    if (phase === 'done') {
+      document.body.style.overflow = ''
+      return
+    }
+
     document.body.style.overflow = 'hidden'
 
     const storyTimer = window.setTimeout(
@@ -30,7 +43,7 @@ export function AudiobookPreloader({ onComplete }: AudiobookPreloaderProps) {
       window.clearTimeout(storyTimer)
       document.body.style.overflow = ''
     }
-  }, [reduced])
+  }, [reduced, phase])
 
   useEffect(() => {
     if (phase !== 'leaving') return
@@ -38,10 +51,18 @@ export function AudiobookPreloader({ onComplete }: AudiobookPreloaderProps) {
     const fadeTimer = window.setTimeout(() => {
       setPhase('done')
       document.body.style.overflow = ''
+      try {
+        sessionStorage.setItem('ab-preloader-seen', '1')
+      } catch {
+        /* ignore */
+      }
       onComplete?.()
     }, FADE_MS)
 
-    return () => window.clearTimeout(fadeTimer)
+    return () => {
+      window.clearTimeout(fadeTimer)
+      document.body.style.overflow = ''
+    }
   }, [phase, onComplete])
 
   if (phase === 'done') return null
@@ -69,7 +90,7 @@ export function AudiobookPreloader({ onComplete }: AudiobookPreloaderProps) {
           A Story Awaits...
         </p>
         <p className="ab-preloader__line ab-preloader__line--secondary">
-          Listen. Imagine. Discover.
+          Listen. Read. Discover.
         </p>
 
         <div className="ab-preloader__book-wrap" aria-hidden>

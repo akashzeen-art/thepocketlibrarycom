@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { AudioPlayerProvider } from '@/context/AudioPlayerContext'
+import { FavoritesProvider } from '@/context/FavoritesContext'
 import App from '@/App'
 import './index.css'
 
@@ -20,7 +21,9 @@ createRoot(document.getElementById('root')!).render(
     <QueryClientProvider client={queryClient}>
       <BrowserRouter>
         <AudioPlayerProvider>
-          <App />
+          <FavoritesProvider>
+            <App />
+          </FavoritesProvider>
         </AudioPlayerProvider>
       </BrowserRouter>
     </QueryClientProvider>

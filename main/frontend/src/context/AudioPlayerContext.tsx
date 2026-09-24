@@ -10,9 +10,10 @@ import {
 } from 'react'
 import type { Audiobook, Chapter } from '@/data/audiobooks'
 import {
-  clearListeningState,
   getListeningState,
+  getPlayerPrefs,
   saveListeningState,
+  savePlayerPrefs,
 } from '@/utils/storage'
 
 export const PLAYBACK_RATES = [0.75, 1, 1.25, 1.5, 2] as const
@@ -83,9 +84,11 @@ export function AudioPlayerProvider({ children }: { children: ReactNode }) {
   const [hasError, setHasError] = useState(false)
   const [currentTime, setCurrentTime] = useState(0)
   const [duration, setDuration] = useState(0)
-  const [volume, setVolumeState] = useState(1)
-  const [isMuted, setIsMuted] = useState(false)
-  const [playbackRate, setPlaybackRateState] = useState(1)
+  const [volume, setVolumeState] = useState(() => getPlayerPrefs().volume)
+  const [isMuted, setIsMuted] = useState(() => getPlayerPrefs().muted)
+  const [playbackRate, setPlaybackRateState] = useState(
+    () => getPlayerPrefs().playbackRate,
+  )
 
   useEffect(() => {
     audiobookRef.current = currentAudiobook
@@ -96,8 +99,12 @@ export function AudioPlayerProvider({ children }: { children: ReactNode }) {
   }, [currentChapter])
 
   useEffect(() => {
+    const saved = getPlayerPrefs()
     const audio = new Audio()
     audio.preload = 'metadata'
+    audio.volume = saved.volume
+    audio.muted = saved.muted
+    audio.playbackRate = saved.playbackRate
     audioRef.current = audio
 
     const onLoadStart = () => {
@@ -349,6 +356,9 @@ export function AudioPlayerProvider({ children }: { children: ReactNode }) {
     if (clamped > 0 && audio.muted) {
       audio.muted = false
       setIsMuted(false)
+      savePlayerPrefs({ volume: clamped, muted: false })
+    } else {
+      savePlayerPrefs({ volume: clamped })
     }
   }, [])
 
@@ -357,6 +367,7 @@ export function AudioPlayerProvider({ children }: { children: ReactNode }) {
     if (!audio) return
     audio.muted = !audio.muted
     setIsMuted(audio.muted)
+    savePlayerPrefs({ muted: audio.muted })
   }, [])
 
   const setPlaybackRate = useCallback((rate: number) => {
@@ -364,6 +375,7 @@ export function AudioPlayerProvider({ children }: { children: ReactNode }) {
     if (!audio) return
     audio.playbackRate = rate
     setPlaybackRateState(rate)
+    savePlayerPrefs({ playbackRate: rate })
     persist(
       audiobookRef.current,
       chapterRef.current,
@@ -401,7 +413,7 @@ export function AudioPlayerProvider({ children }: { children: ReactNode }) {
     setHasError(false)
     setCurrentTime(0)
     setDuration(0)
-    clearListeningState()
+    // Keep listening cookie so Continue Listening / recommendations still work
   }, [])
 
   const value = useMemo<AudioPlayerContextValue>(

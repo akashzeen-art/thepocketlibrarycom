@@ -1,21 +1,20 @@
 .section {
   position: relative;
-  z-index: 10;
+  z-index: 1;
   border-block: 1px solid rgba(255, 255, 255, 0.05);
-  background: rgba(5, 7, 15, 0.55);
+  background: rgba(5, 7, 15, 0.96);
 }
 
 .intro {
   max-width: 72rem;
   margin: 0 auto;
-  padding: 2.75rem 1rem 0.75rem;
+  padding: 1.5rem 1rem 0.5rem;
   text-align: center;
 }
 
 @media (min-width: 640px) {
   .intro {
-    padding-left: 1.5rem;
-    padding-right: 1.5rem;
+    padding: 2.75rem 1.5rem 0.75rem;
   }
 }
 
@@ -38,9 +37,16 @@
 .scrollWrapper {
   position: relative;
   width: 100%;
-  height: 100vh;
-  min-height: 680px;
+  height: min(100vh, 720px);
+  min-height: 420px;
   overflow: hidden;
+}
+
+@media (min-width: 769px) {
+  .scrollWrapper {
+    height: 100vh;
+    min-height: 680px;
+  }
 }
 
 .instruction {
@@ -290,6 +296,14 @@
   color: #8b93a7;
 }
 
+.cardStepInline {
+  display: none;
+  margin: 0;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 0.95rem;
+  color: #e8c06a;
+}
+
 @media (max-width: 768px) {
   .scrollWrapper {
     height: auto;
@@ -312,8 +326,8 @@
     height: auto;
     display: flex;
     flex-direction: column;
-    gap: 1rem;
-    padding: 1rem 1rem 2rem;
+    gap: 0.65rem;
+    padding: 0.75rem 1rem 1.5rem;
     transform: none !important;
   }
 
@@ -326,12 +340,14 @@
     left: auto !important;
     top: auto !important;
     transform: none;
-    margin: 0 auto;
+    margin: 0;
+    width: 100%;
   }
 
   .reveal {
     opacity: 1 !important;
     transform: none !important;
+    width: 100%;
   }
 
   .dot,
@@ -340,7 +356,76 @@
   }
 
   .card {
-    width: min(100%, 22rem);
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 0.85rem;
+  }
+
+  .cardMedia {
+    width: 4.75rem;
+    flex-shrink: 0;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    align-self: stretch;
+  }
+
+  .cardMedia img {
+    object-fit: cover;
+    object-position: center top;
+  }
+
+  .cardBadges {
+    top: 0.35rem;
+    left: 0.35rem;
+    right: 0.35rem;
+  }
+
+  .stepBadge,
+  .iconBadge {
+    min-width: 1.25rem;
+    height: 1.25rem;
+    padding: 0 0.3rem;
+    font-size: 0.62rem;
+  }
+
+  .iconBadge svg {
+    width: 0.7rem;
+    height: 0.7rem;
+  }
+
+  .cardStep {
+    display: none;
+  }
+
+  .cardStepInline {
+    display: block;
+  }
+
+  .cardFoot {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.15rem;
+    padding: 0.65rem 0.75rem;
+  }
+
+  .cardTitle {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    font-size: 0.85rem;
+    line-height: 1.25;
+  }
+
+  .cardHint {
+    margin: 0;
+    font-size: 0.62rem;
   }
 }
 

@@ -13,4 +13,24 @@ export default defineConfig({
       '@': path.resolve(__dirname, './src'),
     },
   },
+  // Proxy PDF CDN in local dev (BunnyCDN has no CORS; force inline PDF).
+  server: {
+    proxy: {
+      '/ebook-proxy': {
+        target: 'https://ebooksnew.b-cdn.net',
+        changeOrigin: true,
+        rewrite: (p) => p.replace(/^\/ebook-proxy/, ''),
+        configure: (proxy) => {
+          proxy.on('proxyRes', (proxyRes, req) => {
+            const path = req.url?.toLowerCase() ?? ''
+            if (!path.includes('.pdf')) return
+            proxyRes.headers['content-type'] = 'application/pdf'
+            proxyRes.headers['content-disposition'] = 'inline'
+            delete proxyRes.headers['x-frame-options']
+            delete proxyRes.headers['content-security-policy']
+          })
+        },
+      },
+    },
+  },
 })

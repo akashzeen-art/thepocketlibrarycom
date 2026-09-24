@@ -117,17 +117,27 @@ export function DiscoverDial() {
   const slides = useMemo(() => buildSlides(categories), [categories])
   const [index, setIndex] = useState(0)
   const [direction, setDirection] = useState<'next' | 'prev'>('next')
+  const [dialDeg, setDialDeg] = useState(0)
   const wheelLock = useRef(false)
 
   const active = slides[index]!
   const covers = useMemo(() => {
     const list = getAudiobooksByCategory(active.category)
-    const pool = list.length >= 6 ? list : [...list, ...getAudiobooksByCategory(slides[0]?.category ?? active.category)]
+    const pool =
+      list.length >= 6
+        ? list
+        : [
+            ...list,
+            ...getAudiobooksByCategory(slides[0]?.category ?? active.category),
+          ]
     return pool.slice(0, 10)
   }, [active.category, slides])
 
+  const step = 360 / Math.max(slides.length, 1)
+
   const go = (dir: 'next' | 'prev') => {
     setDirection(dir)
+    setDialDeg((deg) => deg + (dir === 'next' ? step : -step))
     setIndex((i) =>
       dir === 'next'
         ? (i + 1) % slides.length
@@ -153,8 +163,6 @@ export function DiscoverDial() {
 
   if (slides.length === 0) return null
 
-  const dialDeg = index * (360 / slides.length)
-
   return (
     <section
       className={styles.section}
@@ -172,39 +180,39 @@ export function DiscoverDial() {
         <div className={styles.panel}>
           <div className={styles.dialCol}>
             <div className={styles.dial}>
-              <svg
-                className={styles.ticks}
-                viewBox="0 0 200 200"
+              <div
+                className={styles.spinner}
+                style={{ transform: `rotate(${dialDeg}deg)` }}
                 aria-hidden
               >
-                {Array.from({ length: 24 }).map((_, i) => {
-                  const a = (i / 24) * Math.PI * 2
-                  const outer = 94
-                  const inner = i % 6 === 0 ? 78 : 86
-                  const x1 = 100 + Math.cos(a) * inner
-                  const y1 = 100 + Math.sin(a) * inner
-                  const x2 = 100 + Math.cos(a) * outer
-                  const y2 = 100 + Math.sin(a) * outer
-                  return (
-                    <line
-                      key={i}
-                      x1={x1}
-                      y1={y1}
-                      x2={x2}
-                      y2={y2}
-                      stroke="currentColor"
-                      strokeOpacity={i % 6 === 0 ? 1 : 0.25}
-                      strokeWidth={i % 6 === 0 ? 2 : 1.2}
-                      strokeLinecap="round"
-                    />
-                  )
-                })}
-              </svg>
-              <div
-                className={styles.ring}
-                style={{ transform: `rotate(${dialDeg}deg)` }}
-              >
-                <svg viewBox="0 0 200 200" className={styles.hex} aria-hidden>
+                <svg
+                  className={styles.ticks}
+                  viewBox="0 0 200 200"
+                >
+                  {Array.from({ length: 24 }).map((_, i) => {
+                    const a = (i / 24) * Math.PI * 2
+                    const outer = 94
+                    const inner = i % 6 === 0 ? 78 : 86
+                    const x1 = 100 + Math.cos(a) * inner
+                    const y1 = 100 + Math.sin(a) * inner
+                    const x2 = 100 + Math.cos(a) * outer
+                    const y2 = 100 + Math.sin(a) * outer
+                    return (
+                      <line
+                        key={i}
+                        x1={x1}
+                        y1={y1}
+                        x2={x2}
+                        y2={y2}
+                        stroke="currentColor"
+                        strokeOpacity={i % 6 === 0 ? 1 : 0.25}
+                        strokeWidth={i % 6 === 0 ? 2 : 1.2}
+                        strokeLinecap="round"
+                      />
+                    )
+                  })}
+                </svg>
+                <svg viewBox="0 0 200 200" className={styles.hex}>
                   <path
                     d="M145 42C149 42 153 44 155 48L188 105C190 109 190 114 188 118L155 175C153 179 149 181 145 181H55C51 181 47 179 45 175L12 118C10 114 10 109 12 105L45 48C47 44 51 42 55 42H145Z"
                     fill="#0a0e1a"
@@ -212,8 +220,10 @@ export function DiscoverDial() {
                     strokeWidth="1"
                   />
                 </svg>
-                <p className={styles.ringLabel}>LISTEN · CHAPTERS · LIBRARY</p>
               </div>
+
+              <p className={styles.ringLabel}>LISTEN · READ · LIBRARY</p>
+
               <div className={styles.hub}>
                 <span key={index} className={styles.hubNum}>
                   {String(index + 1).padStart(2, '0')}
@@ -240,7 +250,13 @@ export function DiscoverDial() {
                     aria-label={slide.title}
                     className={cn(styles.dot, i === index && styles.dotActive)}
                     onClick={() => {
-                      setDirection(i > index ? 'next' : 'prev')
+                      const dir = i > index ? 'next' : 'prev'
+                      const jumps =
+                        dir === 'next'
+                          ? i - index
+                          : index - i
+                      setDirection(dir)
+                      setDialDeg((deg) => deg + (dir === 'next' ? step : -step) * jumps)
                       setIndex(i)
                     }}
                   />

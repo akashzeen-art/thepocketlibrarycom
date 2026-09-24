@@ -19,6 +19,9 @@ export function BookShelfShowcase() {
         <h2 id="bookshelf-heading" className={styles.title}>
           A wall of stories
         </h2>
+        <p className={styles.subtitle}>
+          Covers from the library — tap one to listen, or find the ebook twin in Mix.
+        </p>
       </div>
 
       <ul className={styles.shelf} data-testid="bookshelf-showcase-grid">

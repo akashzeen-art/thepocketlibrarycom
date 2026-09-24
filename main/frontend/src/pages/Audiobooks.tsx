@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import {
   getCategories,
   searchAudiobooks,
@@ -54,6 +54,23 @@ export function Audiobooks() {
           >
             All audiobooks
           </h1>
+          <p className="mt-3 max-w-xl text-sm text-text-muted">
+            Chapter-by-chapter listening. Prefer to read instead? Browse{' '}
+            <Link
+              to="/ebooks"
+              className="text-gold-300 underline-offset-2 hover:underline"
+            >
+              ebooks
+            </Link>{' '}
+            or dual-format titles in{' '}
+            <Link
+              to="/mix"
+              className="text-gold-300 underline-offset-2 hover:underline"
+            >
+              Mix
+            </Link>
+            .
+          </p>
         </div>
       </div>
 

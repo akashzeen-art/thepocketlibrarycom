@@ -10,13 +10,14 @@ import { CoverImage } from '@/components/CoverImage'
 import { ChapterList } from '@/components/ChapterList'
 import { ContinueListening } from '@/components/ContinueListening'
 import { AudiobookGrid } from '@/components/AudiobookGrid'
+import { FavoriteButton } from '@/components/FavoriteButton'
 import { Button } from '@/components/ui/Button'
 import { EmptyState } from '@/components/EmptyState'
 import { getListeningState } from '@/utils/storage'
 import { toCoverSrc } from '@/utils/cover'
 import { useChapterDurations } from '@/hooks/useChapterDurations'
 
-const DEFAULT_TITLE = 'Audiobooks — Listen to Your Favorite Stories'
+const DEFAULT_TITLE = 'Audiobooks & Ebooks — Listen and Read'
 
 export function AudiobookDetail() {
   const { id } = useParams<{ id: string }>()
@@ -164,7 +165,7 @@ export function AudiobookDetail() {
               {audiobook.description}
             </p>
 
-            <div className="mt-8 flex flex-wrap gap-3">
+            <div className="mt-8 flex flex-wrap items-center gap-3">
               <Button
                 size="lg"
                 onClick={handlePlay}
@@ -182,6 +183,11 @@ export function AudiobookDetail() {
                 )}
                 {isThisPlaying ? 'Pause' : savedForThis ? 'Continue' : 'Play'}
               </Button>
+              <FavoriteButton
+                kind="audiobook"
+                id={audiobook.id}
+                title={audiobook.title}
+              />
               <Link
                 to="/audiobooks"
                 className="inline-flex h-12 items-center rounded-lg border border-white/15 px-5 text-sm text-text-heading transition-colors hover:border-gold-400/50 hover:text-gold-200"

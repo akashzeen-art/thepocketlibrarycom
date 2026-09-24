@@ -68,10 +68,10 @@ export function ListeningFeatures() {
       aria-labelledby="listening-features-heading"
       data-testid="listening-features-section"
     >
-      <div className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-20">
+      <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <p className="text-xs font-medium uppercase tracking-[0.18em] text-gold-400">
-            Built for listening
+            Built for listening &amp; reading
           </p>
           <h2
             id="listening-features-heading"
@@ -80,12 +80,12 @@ export function ListeningFeatures() {
             Features in your player
           </h2>
           <p className="mt-3 text-sm text-text-muted sm:text-base">
-            Speed, chapters, auto-resume, and volume — all available when you hit
-            play.
+            Speed, chapters, auto-resume, and volume when you listen — plus a
+            full ebook library when you want to read.
           </p>
         </div>
 
-        <ul className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+        <ul className="grid grid-cols-2 gap-x-3 gap-y-8 sm:gap-x-6 sm:gap-y-10 lg:grid-cols-4 lg:gap-8">
           {FEATURES.map((feature, index) => {
             const book = covers[index % covers.length]!
             return (
@@ -100,10 +100,10 @@ export function ListeningFeatures() {
                   chapterLabel={feature.chapterLabel}
                   highlight={feature.highlight}
                 />
-                <h3 className="mt-6 font-playfair text-xl text-text-heading">
+                <h3 className="mt-4 font-playfair text-base text-text-heading sm:mt-6 sm:text-xl">
                   {feature.title}
                 </h3>
-                <p className="mt-2 max-w-[16rem] text-sm leading-relaxed text-text-muted">
+                <p className="mt-1.5 max-w-[16rem] text-xs leading-relaxed text-text-muted sm:mt-2 sm:text-sm">
                   {feature.description}
                 </p>
               </li>
@@ -128,10 +128,10 @@ function PhoneMock({
 }) {
   return (
     <div
-      className="group relative w-[12rem] shrink-0 transition-transform duration-500 hover:-translate-y-1 sm:w-[13rem]"
+      className="group relative w-[9.5rem] shrink-0 transition-transform duration-500 hover:-translate-y-1 sm:w-[13rem]"
       aria-hidden
     >
-      <div className="relative rounded-[1.65rem] border border-white/15 bg-navy-950 pb-1 shadow-[0_24px_50px_rgba(0,0,0,0.45)] ring-1 ring-white/5">
+      <div className="relative rounded-[1.35rem] border border-white/15 bg-navy-950 pb-1 shadow-[0_24px_50px_rgba(0,0,0,0.45)] ring-1 ring-white/5 sm:rounded-[1.65rem]">
         <div className="mx-auto mt-2.5 h-1.5 w-16 rounded-full bg-white/10" />
 
         <div className="flex items-center justify-between px-3.5 pb-1 pt-3 text-text-muted">
