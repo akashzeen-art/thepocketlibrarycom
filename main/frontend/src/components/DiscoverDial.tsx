@@ -212,15 +212,24 @@ export function DiscoverDial() {
                     )
                   })}
                 </svg>
-                <svg viewBox="0 0 200 200" className={styles.hex}>
-                  <path
-                    d="M145 42C149 42 153 44 155 48L188 105C190 109 190 114 188 118L155 175C153 179 149 181 145 181H55C51 181 47 179 45 175L12 118C10 114 10 109 12 105L45 48C47 44 51 42 55 42H145Z"
-                    fill="#0a0e1a"
-                    stroke="rgba(245,240,232,0.12)"
-                    strokeWidth="1"
-                  />
-                </svg>
               </div>
+
+              <svg viewBox="0 0 200 200" className={styles.hex} aria-hidden>
+                <polygon
+                  points="100,22 167.5,61 167.5,139 100,178 32.5,139 32.5,61"
+                  fill="#0a0e1a"
+                  stroke="#0a0e1a"
+                  strokeWidth="14"
+                  strokeLinejoin="round"
+                />
+                <polygon
+                  points="100,22 167.5,61 167.5,139 100,178 32.5,139 32.5,61"
+                  fill="none"
+                  stroke="rgba(245,240,232,0.12)"
+                  strokeWidth="1"
+                  strokeLinejoin="round"
+                />
+              </svg>
 
               <p className={styles.ringLabel}>LISTEN · READ · LIBRARY</p>
 
