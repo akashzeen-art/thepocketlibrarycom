@@ -1668,26 +1668,6 @@ export const ebooks: Ebook[] = [
     "fileUrl": "https://ebooksnew.b-cdn.net/ebboksnew/Young%20Robin%20Hood.pdf",
     "format": "pdf",
     "cover": "/ebooksthumbnails/Young Robin Hood.jpg"
-  },
-  {
-    "id": "ebook-51jgtn",
-    "title": "Συμπόσιον ή περί έρωτος",
-    "author": "Classic Library",
-    "category": "Ebook",
-    "description": "Read Συμπόσιον ή περί έρωτος as a PDF ebook.",
-    "fileUrl": "https://ebooksnew.b-cdn.net/ebboksnew/%CE%A3%CF%85%CE%BC%CF%80%CF%8C%CF%83%CE%B9%CE%BF%CE%BD%20_%20%CE%AE%20%CF%80%CE%B5%CF%81%CE%AF%20%CE%AD%CF%81%CF%89%CF%84%CE%BF%CF%82.pdf",
-    "format": "pdf",
-    "cover": "/ebooksthumbnails/Συμπόσιον _ ή περί έρωτος.jpg"
-  },
-  {
-    "id": "ebook-8d43gy",
-    "title": "雞肋編",
-    "author": "Classic Library",
-    "category": "Ebook",
-    "description": "Read 雞肋編 as a PDF ebook.",
-    "fileUrl": "https://ebooksnew.b-cdn.net/ebboksnew/%E9%9B%9E%E8%82%8B%E7%B7%A8.pdf",
-    "format": "pdf",
-    "cover": "/ebooksthumbnails/雞肋編.jpg"
   }
 ]
 
