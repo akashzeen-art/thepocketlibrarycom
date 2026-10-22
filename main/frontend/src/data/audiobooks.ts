@@ -30,7 +30,7 @@ function chapter(
     id: `${bookId}-chapter-${padded}`,
     number,
     title,
-    duration: '—',
+    duration: 'â€”',
     audio,
   }
 }
@@ -72,52 +72,52 @@ function treasureIslandChapters(): Chapter[] {
       `${base}/09%20Powder%20and%20Arms%20-%2010%20The%20Voyage.mp3`,
     ],
     [
-      '11 What I heard in the Apple Barrel – 12 Council of War',
-      `${base}/11%20What%20I%20heard%20in%20the%20Apple%20Barell%20–%2012%20Council%20of%20War.mp3`,
+      '11 What I heard in the Apple Barrel â€“ 12 Council of War',
+      `${base}/11%20What%20I%20heard%20in%20the%20Apple%20Barell%20â€“%2012%20Council%20of%20War.mp3`,
     ],
     [
-      '13 How my Shore Adventure Happened – 14...',
-      `${base}/13%20How%20my%20Shore%20Adventure%20Happened%20–%2014....mp3`,
+      '13 How my Shore Adventure Happened â€“ 14...',
+      `${base}/13%20How%20my%20Shore%20Adventure%20Happened%20â€“%2014....mp3`,
     ],
     [
       '15 The Man of the Island - 16 Narrative Continued by...',
       `${base}/15%20The%20Man%20of%20the%20Island%20-%2016%20Narrative%20Continued%20by....mp3`,
     ],
     [
-      '17 Narrative Continued by the Doctor – 18 Narrative...',
-      `${base}/17%20Narrative%20Continued%20by%20the%20Doctor%20–%2018%20Narrative%20....mp3`,
+      '17 Narrative Continued by the Doctor â€“ 18 Narrative...',
+      `${base}/17%20Narrative%20Continued%20by%20the%20Doctor%20â€“%2018%20Narrative%20....mp3`,
     ],
     [
-      "19 Narrative resumed by Jim Hawkins – 20 Silver's...",
-      `${base}/19%20Narrative%20resumed%20by%20Jim%20Hawkins%20–%2020%20Silver's%20....mp3`,
+      "19 Narrative resumed by Jim Hawkins â€“ 20 Silver's...",
+      `${base}/19%20Narrative%20resumed%20by%20Jim%20Hawkins%20â€“%2020%20Silver's%20....mp3`,
     ],
     [
-      '21 The Attack – 22 How My Sea Adventure Began',
-      `${base}/21%20The%20Attack%20–%2022%20How%20My%20Sea%20Adventure%20Began.mp3`,
+      '21 The Attack â€“ 22 How My Sea Adventure Began',
+      `${base}/21%20The%20Attack%20â€“%2022%20How%20My%20Sea%20Adventure%20Began.mp3`,
     ],
     [
-      '23 The Ebb-Tide Runs – 24 The Cruise of the Coracle',
-      `${base}/23%20The%20Ebb-Tide%20Runs%20–%2024%20The%20Cruise%20of%20the%20Coracle.mp3`,
+      '23 The Ebb-Tide Runs â€“ 24 The Cruise of the Coracle',
+      `${base}/23%20The%20Ebb-Tide%20Runs%20â€“%2024%20The%20Cruise%20of%20the%20Coracle.mp3`,
     ],
     [
-      '25 I Strike the Jolly Roger – 26 Israel Hands',
-      `${base}/25%20I%20Strike%20the%20Jolly%20Roger%20–%2026%20Israel%20Hands.mp3`,
+      '25 I Strike the Jolly Roger â€“ 26 Israel Hands',
+      `${base}/25%20I%20Strike%20the%20Jolly%20Roger%20â€“%2026%20Israel%20Hands.mp3`,
     ],
     [
-      "27 Pieces of Eight – 28 In the Enemy's Camp",
-      `${base}/27%20Pieces%20of%20Eight%20–%2028%20In%20the%20Enemy's%20Camp.mp3`,
+      "27 Pieces of Eight â€“ 28 In the Enemy's Camp",
+      `${base}/27%20Pieces%20of%20Eight%20â€“%2028%20In%20the%20Enemy's%20Camp.mp3`,
     ],
     [
-      '29 The Black Spot Again – 30 On Parole',
-      `${base}/29%20The%20Black%20Spot%20Again%20–%2030%20On%20Parole.mp3`,
+      '29 The Black Spot Again â€“ 30 On Parole',
+      `${base}/29%20The%20Black%20Spot%20Again%20â€“%2030%20On%20Parole.mp3`,
     ],
     [
-      "31 The Treasure Hunt, Flint's Pointer – 32 The Tr...",
-      `${base}/31%20The%20Treasure%20Hunt,%20Flint's%20Pointer%20–%2032%20The%20Tr....mp3`,
+      "31 The Treasure Hunt, Flint's Pointer â€“ 32 The Tr...",
+      `${base}/31%20The%20Treasure%20Hunt,%20Flint's%20Pointer%20â€“%2032%20The%20Tr....mp3`,
     ],
     [
-      '33 The Fall of a Chieftain – 34 And Last',
-      `${base}/33%20The%20Fall%20of%20a%20Chieftan%20–%2034%20And%20Last.mp3`,
+      '33 The Fall of a Chieftain â€“ 34 And Last',
+      `${base}/33%20The%20Fall%20of%20a%20Chieftan%20â€“%2034%20And%20Last.mp3`,
     ],
   ]
 
@@ -454,79 +454,79 @@ function mindAndTheBrainChapters(): Chapter[] {
     'https://audiobooks11.b-cdn.net/1977f563cc5e971efdd941e0e4894960'
   const items: Array<[string, string]> = [
     [
-      'Book 1 — The Definition of Matter — Chapter 1: Introduction',
+      'Book 1 â€” The Definition of Matter â€” Chapter 1: Introduction',
       `${base}/Book%201%20The%20Definition%20of%20Matter%20-%20Chapter%201%20-%20Introd....mp3`,
     ],
     [
-      'Book 1 Chapter 2 — Our Knowledge of External Objects...',
+      'Book 1 Chapter 2 â€” Our Knowledge of External Objects...',
       `${base}/Book%201%20Chapter%202%20-%20Our%20Knowledge%20of%20External%20Obj....mp3`,
     ],
     [
-      'Book 1 Chapter 3 — The Mechanical Theories of Matter...',
+      'Book 1 Chapter 3 â€” The Mechanical Theories of Matter...',
       `${base}/Book%201%20Chapter%203%20-%20The%20Mechanical%20Theories%20of%20M....mp3`,
     ],
     [
-      'Book 1 Chapter 4 — Answers to some Objections...',
+      'Book 1 Chapter 4 â€” Answers to some Objections...',
       `${base}/Book%201%20Chapter%204%20-%20Answers%20to%20some%20Objections,%20and%20S....mp3`,
     ],
     [
-      'Book 2 — The Definition of Mind — Chapter 1',
+      'Book 2 â€” The Definition of Mind â€” Chapter 1',
       `${base}/Book%202%20-%20The%20Defnition%20of%20Mind%20-%20Chapter%201%20-%20The%20Dis....mp3`,
     ],
     [
-      'Book 2 Chapter 2 — Definition of Sensation',
+      'Book 2 Chapter 2 â€” Definition of Sensation',
       `${base}/Book%202%20Chapter%202%20-%20Definition%20of%20Sensation.mp3`,
     ],
     [
-      'Book 2 Chapter 3 — Definition of the Image',
+      'Book 2 Chapter 3 â€” Definition of the Image',
       `${base}/Book%202%20Chapter%203%20-%20Definition%20of%20the%20Image.mp3`,
     ],
     [
-      'Book 2 Chapter 4 — Definition of the Emotions',
+      'Book 2 Chapter 4 â€” Definition of the Emotions',
       `${base}/Book%202%20Chapter%204%20-%20Definition%20of%20the%20Emotions.mp3`,
     ],
     [
-      'Book 2 Chapter 5 — Definition of the Consciousness...',
+      'Book 2 Chapter 5 â€” Definition of the Consciousness...',
       `${base}/Book%202%20Chapter%205%20-%20Definition%20of%20the%20Consciou....mp3`,
     ],
     [
-      'Book 2 Chapter 6 — Definition of the Consciousness...',
-      `${base}/Book%202%20Chapter%206-%20Definition%20of%20the%20Consciousness—Ca....mp3`,
+      'Book 2 Chapter 6 â€” Definition of the Consciousness...',
+      `${base}/Book%202%20Chapter%206-%20Definition%20of%20the%20Consciousnessâ€”Ca....mp3`,
     ],
     [
-      'Book 2 Chapter 7 — Definition of the Consciousness...',
+      'Book 2 Chapter 7 â€” Definition of the Consciousness...',
       `${base}/Book%202%20Chapter%207%20-%20Definition%20of%20the%20Consciou....mp3`,
     ],
     [
-      'Book 2 Chapter 8 — Definition of the Consciousness...',
+      'Book 2 Chapter 8 â€” Definition of the Consciousness...',
       `${base}/Book%202%20Chapter%208%20-%20Definition%20of%20the%20Consciou....mp3`,
     ],
     [
-      'Book 2 Chapter 9 — Definitions of Psychology',
+      'Book 2 Chapter 9 â€” Definitions of Psychology',
       `${base}/Book%202%20Chapter%209%20-%20Definitions%20of%20Psychology.mp3`,
     ],
     [
-      'Book 3 — The Union of the Soul and the Body — Chapter 1',
+      'Book 3 â€” The Union of the Soul and the Body â€” Chapter 1',
       `${base}/Book%203%20-%20The%20Union%20of%20the%20Soul%20and%20the%20Body%20-%20Chapt....mp3`,
     ],
     [
-      'Book 3 Chapter 2 — Spiritualism and Idealism',
+      'Book 3 Chapter 2 â€” Spiritualism and Idealism',
       `${base}/Book%203%20Chapter%202%20-%20Spiritualism%20and%20Idealism.mp3`,
     ],
     [
-      'Book 3 Chapter 3 — Materialism and Parallelism',
+      'Book 3 Chapter 3 â€” Materialism and Parallelism',
       `${base}/Book%203%20Chapter%203%20-%20Materialism%20and%20Parallelism.mp3`,
     ],
     [
-      'Book 3 Chapter 4 — Modern Theories',
+      'Book 3 Chapter 4 â€” Modern Theories',
       `${base}/Book%203%20Chapter%204%20-%20Modern%20Theories.mp3`,
     ],
     [
-      'Book 3 Chapter 5 — Conclusion',
+      'Book 3 Chapter 5 â€” Conclusion',
       `${base}/Book%203%20Chapter%205%20-%20Conclusion.mp3`,
     ],
     [
-      'Book 3 Chapter 6 — Recapitulation',
+      'Book 3 Chapter 6 â€” Recapitulation',
       `${base}/Book%203%20Chapter%206%20-%20Recapitulation.mp3`,
     ],
   ]
@@ -538,33 +538,26 @@ function mindAndTheBrainChapters(): Chapter[] {
 
 function plagueShipChapters(): Chapter[] {
   const bookId = 'plague-ship'
-  const base =
-    'https://audiobooks11.b-cdn.net/1c84a017bdbd07a9b01972ad763c64a6'
+  const base = 'https://Tushar.b-cdn.net/Plague%20Ship'
   const items: Array<[string, string]> = [
-    ['Perfumed Planet', `${base}/01%20Perfumed%20Planet.mp3`],
-    ['Rivals', `${base}/02%20Rivals.mp3`],
-    ['Contact at Last', `${base}/03%20Contact%20at%20Last.mp3`],
-    ['Gorp Hunt', `${base}/04%20Gorp%20Hunt.mp3`],
-    ['The Perilous Seas', `${base}/05%20The%20Perilous%20Seas.mp3`],
-    ["Duellist's Challenge", `${base}/06%20Duellist's%20Challenge.mp3`],
-    ['Barring Accident', `${base}/07%20Barring%20Accident.mp3`],
-    ['Headaches', `${base}/08%20Headaches.mp3`],
-    ['Plague!', `${base}/09%20Plague!.mp3`],
-    ['E Stat Landing', `${base}/10%20E%20Stat%20Landing.mp3`],
-    ['Desperate Measures', `${base}/11%20Desparate%20Measures.mp3`],
-    [
-      'Strange Behavior of a Hoobat',
-      `${base}/12%20Strange%20Behavior%20of%20a%20Hoobat.mp3`,
-    ],
-    ['Off the Map', `${base}/13%20Off%20the%20Map.mp3`],
-    ['Special Mission', `${base}/14%20Special%20Mission.mp3`],
-    ['Medic Hovan Reports', `${base}/15%20Medic%20Hovan%20Reports.mp3`],
-    [
-      'The Battle of the Video',
-      `${base}/16%20The%20Battle%20of%20the%20Video.mp3`,
-    ],
-    ['In Custody', `${base}/17%20In%20Custody.mp3`],
-    ['Bargain Concluded', `${base}/18%20Bargain%20Concluded.mp3`],
+    ['Perfumed Planet', `${base}/01%20Perfumed%20Planet.MP3`],
+    ['Rivals', `${base}/02%20Rivals.MP3`],
+    ['Contact at Last', `${base}/03%20Contact%20at%20Last.MP3`],
+    ['Gorp Hunt', `${base}/04%20Gorp%20Hunt.MP3`],
+    ['The Perilous Seas', `${base}/05%20The%20Perilous%20Seas.MP3`],
+    ["Duellist's Challenge", `${base}/06%20Duellist%27s%20Challenge.MP3`],
+    ['Barring Accident', `${base}/07%20Barring%20Accident.MP3`],
+    ['Headaches', `${base}/08%20Headaches.MP3`],
+    ['Plague!', `${base}/09%20Plague!.MP3`],
+    ['E Stat Landing', `${base}/10%20E%20Stat%20Landing.MP3`],
+    ['Desperate Measures', `${base}/11%20Desparate%20Measures.MP3`],
+    ['Strange Behavior of a Hoobat', `${base}/12%20Strange%20Behavior%20of%20a%20Hoobat.MP3`],
+    ['Off the Map', `${base}/13%20Off%20the%20Map.MP3`],
+    ['Special Mission', `${base}/14%20Special%20Mission.MP3`],
+    ['Medic Hovan Reports', `${base}/15%20Medic%20Hovan%20Reports.MP3`],
+    ['The Battle of the Video', `${base}/16%20The%20Battle%20of%20the%20Video.MP3`],
+    ['In Custody', `${base}/17%20In%20Custody.MP3`],
+    ['Bargain Concluded', `${base}/18%20Bargain%20Concluded.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -574,45 +567,44 @@ function plagueShipChapters(): Chapter[] {
 
 function itHappenedInEgyptChapters(): Chapter[] {
   const bookId = 'it-happened-in-egypt'
-  const base =
-    'https://audiobooks11.b-cdn.net/1edb1bb4d051c75b3c49cb688f5deaae'
+  const base = 'https://Tushar.b-cdn.net/It%20Happened%20in%20Egypt'
   const items: Array<[string, string]> = [
-    ['Chapter I', `${base}/01%20-%20Chapter%20I.mp3`],
-    ['Chapter II', `${base}/02%20-%20Chapter%20II.mp3`],
-    ['Chapter III', `${base}/03%20-%20Chapter%20III.mp3`],
-    ['Chapter IV', `${base}/04%20-%20Chapter%20IV.mp3`],
-    ['Chapter V', `${base}/05%20-%20Chapter%20V.mp3`],
-    ['Chapter VI', `${base}/06%20-%20Chapter%20VI.mp3`],
-    ['Chapter VII', `${base}/07%20-%20Chapter%20VII.mp3`],
-    ['Chapter VIII', `${base}/08%20-%20Chapter%20VIII.mp3`],
-    ['Chapter IX', `${base}/09%20-%20Chapter%20IX.mp3`],
-    ['Chapter X', `${base}/10%20-%20Chapter%20X.mp3`],
-    ['Chapter XI', `${base}/11%20-%20Chapter%20XI.mp3`],
-    ['Chapter XII', `${base}/12%20-%20Chapter%20XII.mp3`],
-    ['Chapter XIII', `${base}/13%20-%20Chapter%20XIII.mp3`],
-    ['Chapter XIV, part 1', `${base}/14%20-%20Chapter%20XIV,%20part%201.mp3`],
-    ['Chapter XIV, part 2', `${base}/15%20-%20Chapter%20XIV,%20part%202.mp3`],
-    ['Chapter XV, part 1', `${base}/16%20-%20Chapter%20XV,%20part%201.mp3`],
-    ['Chapter XV, part 2', `${base}/17%20-%20Chapter%20XV,%20part%202.mp3`],
-    ['Chapter XVI', `${base}/18%20-%20Chapter%20XVI.mp3`],
-    ['Chapter XVII', `${base}/19%20-%20Chapter%20XVII.mp3`],
-    ['Chapter XVIII', `${base}/20%20-%20Chapter%20XVIII.mp3`],
-    ['Chapter XIX, part 1', `${base}/21%20-%20Chapter%20XIX,%20part%201.mp3`],
-    ['Chapter XIX, part 2', `${base}/22%20-%20Chapter%20XIX,%20part%202.mp3`],
-    ['Chapter XX', `${base}/23%20-%20Chapter%20XX.mp3`],
-    ['Chapter XXI', `${base}/24%20-%20Chapter%20XXI.mp3`],
-    ['Chapter XXII', `${base}/25%20-%20Chapter%20XXII.mp3`],
-    ['Chapter XXIII', `${base}/26%20-%20Chapter%20XXIII.mp3`],
-    ['Chapter XXIV', `${base}/27%20-%20Chapter%20XXIV.mp3`],
-    ['Chapter XXV, part 1', `${base}/28%20-%20Chapter%20XXV,%20part%201.mp3`],
-    ['Chapter XXV, part 2', `${base}/29%20-%20Chapter%20XXV,%20part%202.mp3`],
-    ['Chapter XXVI', `${base}/30%20-%20Chapter%20XXVI.mp3`],
-    ['Chapter XXVII', `${base}/31%20-%20Chapter%20XXVII.mp3`],
-    ['Chapter XXVIII', `${base}/32%20-%20Chapter%20XXVIII.mp3`],
-    ['Chapter XXIX', `${base}/33%20-%20Chapter%20XXIX.mp3`],
-    ['Chapter XXX', `${base}/34%20-%20Chapter%20XXX.mp3`],
-    ['Chapter XXXI', `${base}/35%20-%20Chapter%20XXXI.mp3`],
-    ['Chapter XXXII', `${base}/36%20-%20Chapter%20XXXII.mp3`],
+    ['Chapter I', `${base}/01%20-%20Chapter%20I.MP3`],
+    ['Chapter II', `${base}/02%20-%20Chapter%20II.MP3`],
+    ['Chapter III', `${base}/03%20-%20Chapter%20III.MP3`],
+    ['Chapter IV', `${base}/04%20-%20Chapter%20IV.MP3`],
+    ['Chapter V', `${base}/05%20-%20Chapter%20V.MP3`],
+    ['Chapter VI', `${base}/06%20-%20Chapter%20VI.MP3`],
+    ['Chapter VII', `${base}/07%20-%20Chapter%20VII.MP3`],
+    ['Chapter VIII', `${base}/08%20-%20Chapter%20VIII.MP3`],
+    ['Chapter IX', `${base}/09%20-%20Chapter%20IX.MP3`],
+    ['Chapter X', `${base}/10%20-%20Chapter%20X.MP3`],
+    ['Chapter XI', `${base}/11%20-%20Chapter%20XI.MP3`],
+    ['Chapter XII', `${base}/12%20-%20Chapter%20XII.MP3`],
+    ['Chapter XIII', `${base}/13%20-%20Chapter%20XIII.MP3`],
+    ['Chapter XIV, part 1', `${base}/14%20-%20Chapter%20XIV%2C%20part%201.MP3`],
+    ['Chapter XIV, part 2', `${base}/15%20-%20Chapter%20XIV%2C%20part%202.MP3`],
+    ['Chapter XV, part 1', `${base}/16%20-%20Chapter%20XV%2C%20part%201.MP3`],
+    ['Chapter XV, part 2', `${base}/17%20-%20Chapter%20XV%2C%20part%202.MP3`],
+    ['Chapter XVI', `${base}/18%20-%20Chapter%20XVI.MP3`],
+    ['Chapter XVII', `${base}/19%20-%20Chapter%20XVII.MP3`],
+    ['Chapter XVIII', `${base}/20%20-%20Chapter%20XVIII.MP3`],
+    ['Chapter XIX, part 1', `${base}/21%20-%20Chapter%20XIX%2C%20part%201.MP3`],
+    ['Chapter XIX, part 2', `${base}/22%20-%20Chapter%20XIX%2C%20part%202.MP3`],
+    ['Chapter XX', `${base}/23%20-%20Chapter%20XX.MP3`],
+    ['Chapter XXI', `${base}/24%20-%20Chapter%20XXI.MP3`],
+    ['Chapter XXII', `${base}/25%20-%20Chapter%20XXII.MP3`],
+    ['Chapter XXIII', `${base}/26%20-%20Chapter%20XXIII.MP3`],
+    ['Chapter XXIV', `${base}/27%20-%20Chapter%20XXIV.MP3`],
+    ['Chapter XXV, part 1', `${base}/28%20-%20Chapter%20XXV%2C%20part%201.MP3`],
+    ['Chapter XXV, part 2', `${base}/29%20-%20Chapter%20XXV%2C%20part%202.MP3`],
+    ['Chapter XXVI', `${base}/30%20-%20Chapter%20XXVI.MP3`],
+    ['Chapter XXVII', `${base}/31%20-%20Chapter%20XXVII.MP3`],
+    ['Chapter XXVIII', `${base}/32%20-%20Chapter%20XXVIII.MP3`],
+    ['Chapter XXIX', `${base}/33%20-%20Chapter%20XXIX.MP3`],
+    ['Chapter XXX', `${base}/34%20-%20Chapter%20XXX.MP3`],
+    ['Chapter XXXI', `${base}/35%20-%20Chapter%20XXXI.MP3`],
+    ['Chapter XXXII', `${base}/36%20-%20Chapter%20XXXII.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -642,122 +634,122 @@ function postHasteChapters(): Chapter[] {
   const items: Array<[string, string]> = [
     ['Prologue', `${base}/Prologue.mp3`],
     [
-      'Chapter 1 — A Hero and His Worshipper',
+      'Chapter 1 â€” A Hero and His Worshipper',
       `${base}/Chapter%201-%20A%20Hero%20and%20His%20Worshipper.mp3`,
     ],
     [
-      "Chapter 2 — Tells of Woman's Work, and Some of Woman...",
+      "Chapter 2 â€” Tells of Woman's Work, and Some of Woman...",
       `${base}/Chapter%202-%20Tells%20of%20Woman's%20Work,%20and%20Some%20of%20Woma....mp3`,
     ],
     [
-      'Chapter 3 — Brilliant Prospects',
+      'Chapter 3 â€” Brilliant Prospects',
       `${base}/Chapter%203-%20Brilliant%20Prospects.mp3`,
     ],
     [
-      'Chapter 4 — The Royal Mail Steamer',
+      'Chapter 4 â€” The Royal Mail Steamer',
       `${base}/Chapter%204-%20The%20Royal%20Mail%20Steamer.mp3`,
     ],
     [
-      'Chapter 5 — Wreck and Rescue',
+      'Chapter 5 â€” Wreck and Rescue',
       `${base}/Chapter%205-%20Wreck%20and%20Rescue.mp3`,
     ],
     [
-      'Chapter 6 — Treats of Poverty, Pride and Fidelity',
+      'Chapter 6 â€” Treats of Poverty, Pride and Fidelity',
       `${base}/Chapter%206-%20Treats%20of%20Poverty,%20Pride%20and%20Fidelity.mp3`,
     ],
     [
-      'Chapter 7 — Phil Begins Life, and Makes a Friend',
+      'Chapter 7 â€” Phil Begins Life, and Makes a Friend',
       `${base}/Chapter%207-%20Phil%20Begins%20Life,%20and%20Makes%20a%20Friend.mp3`,
     ],
     [
-      'Chapter 8 — Downward — Deeper and Deeper',
+      'Chapter 8 â€” Downward â€” Deeper and Deeper',
       `${base}/Chapter%208-%20Downward-%20Deeper%20and%20Deeper.mp3`,
     ],
     [
-      'Chapter 9 — Mr. Blurt and George Aspel in Peculiar...',
+      'Chapter 9 â€” Mr. Blurt and George Aspel in Peculiar...',
       `${base}/Chapter%209-%20Mr.%20Blurt%20and%20George%20Aspel%20in%20Peculiar%20....mp3`,
     ],
     [
-      'Chapter 10 — A Mystery Cleared Up',
+      'Chapter 10 â€” A Mystery Cleared Up',
       `${base}/Chapter%2010-%20A%20Mystery%20Cleared%20Up.mp3`,
     ],
     [
-      'Chapter 11 — The Letter-Carrier Goes His Rounds...',
+      'Chapter 11 â€” The Letter-Carrier Goes His Rounds...',
       `${base}/Chapter%2011-%20The%20Letter-Carrier%20Goes%20His%20Rounds,%20....mp3`,
     ],
     [
-      'Chapter 12 — In Which a Bosom Friend is Introduced...',
+      'Chapter 12 â€” In Which a Bosom Friend is Introduced...',
       `${base}/Chapter%2012-%20In%20Which%20a%20Bosom%20Friend%20is%20Introduce....mp3`,
     ],
     [
-      'Chapter 13 — Miss Lillycrop Gets a Series of Surprises',
+      'Chapter 13 â€” Miss Lillycrop Gets a Series of Surprises',
       `${base}/Chapter%2013-%20Miss%20Lillycrop%20Gets%20a%20Series%20of%20Surprises.mp3`,
     ],
     [
-      'Chapter 14 — Formation of the Pegaway Literary Association...',
+      'Chapter 14 â€” Formation of the Pegaway Literary Association...',
       `${base}/Chapter%2014-%20Formation%20of%20the%20Pegaway%20Literary%20Ass....mp3`,
     ],
     [
-      'Chapter 15 — George Aspel Receives Various Visitors...',
+      'Chapter 15 â€” George Aspel Receives Various Visitors...',
       `${base}/Chapter%2015-%20George%20Aspel%20Receives%20Various%20Visitors%20....mp3`,
     ],
     [
-      'Chapter 16 — Begins with Juvenile Flirtation, and Ends...',
+      'Chapter 16 â€” Begins with Juvenile Flirtation, and Ends...',
       `${base}/Chapter%2016-%20Begins%20with%20Juvenile%20Flirtation,%20and%20En....mp3`,
     ],
     [
-      'Chapter 17 — Tottie and Mrs Bones in Difficulty',
+      'Chapter 17 â€” Tottie and Mrs Bones in Difficulty',
       `${base}/Chapter%2017-%20Tottie%20and%20Mrs%20Bones%20in%20Difficulty.mp3`,
     ],
     [
-      'Chapter 18 — Business Interfered with in a Remarkable...',
+      'Chapter 18 â€” Business Interfered with in a Remarkable...',
       `${base}/Chapter%2018-%20Business%20Interfered%20with%20in%20a%20Remar....mp3`,
     ],
     [
-      'Chapter 19 — Deep-Laid Plans for Checkmating Mr....',
+      'Chapter 19 â€” Deep-Laid Plans for Checkmating Mr....',
       `${base}/Chapter%2019-%20Deep-Laid%20Plans%20for%20Checkmating%20Mr....mp3`,
     ],
     [
-      'Chapter 20 — The Post of the Olden Time',
+      'Chapter 20 â€” The Post of the Olden Time',
       `${base}/Chapter%2020-%20The%20Post%20of%20the%20Olden%20Time.mp3`,
     ],
     [
-      'Chapter 21 — Tells of a Series of Terrible Surprises',
+      'Chapter 21 â€” Tells of a Series of Terrible Surprises',
       `${base}/Chapter%2021-%20Tells%20of%20a%20Series%20of%20Terrible%20Surprises.mp3`,
     ],
     [
-      'Chapter 22 — Shows How One Thing Leads to Another...',
+      'Chapter 22 â€” Shows How One Thing Leads to Another...',
       `${base}/Chapter%2022-%20Shows%20How%20One%20Thing%20Leads%20to%20Anoth....mp3`,
     ],
     [
-      'Chapter 23 — The Turning Point',
+      'Chapter 23 â€” The Turning Point',
       `${base}/Chapter%2023-%20The%20Turning%20Point.mp3`,
     ],
     [
-      'Chapter 24 — Plans and Counter Plans',
+      'Chapter 24 â€” Plans and Counter Plans',
       `${base}/Chapter%2024-%20Plans%20and%20Counter%20Plans.mp3`,
     ],
     [
-      'Chapter 25 — Light Shining in Dark Places',
+      'Chapter 25 â€” Light Shining in Dark Places',
       `${base}/Chapter%2025-%20Light%20Shining%20in%20Dark%20Places.mp3`,
     ],
     [
-      'Chapter 26 — Tells of a Sham Fight, and a Real Battle',
+      'Chapter 26 â€” Tells of a Sham Fight, and a Real Battle',
       `${base}/Chapter%2026-%20Tells%20of%20a%20Sham%20Fight,%20and%20a%20Real%20Battle.mp3`,
     ],
     [
-      'Chapter 27 — The Greatest Battle of All',
+      'Chapter 27 â€” The Greatest Battle of All',
       `${base}/Chapter%2027-%20The%20Greatest%20Battle%20of%20All.mp3`,
     ],
     [
-      'Chapter 28 — The Storming of Rocky Cottage and Other...',
+      'Chapter 28 â€” The Storming of Rocky Cottage and Other...',
       `${base}/Chapter%2028-%20The%20Storming%20of%20Rocky%20Cottage%20and%20Oth....mp3`,
     ],
     [
-      'Chapter 29 — Describes an Interview and a Rencontre',
+      'Chapter 29 â€” Describes an Interview and a Rencontre',
       `${base}/Chapter%2029-%20Describes%20an%20Interview%20and%20a%20Rencontre.mp3`,
     ],
-    ['Chapter 30 — The Last', `${base}/Chapter%2030-%20The%20Last.mp3`],
+    ['Chapter 30 â€” The Last', `${base}/Chapter%2030-%20The%20Last.mp3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -1077,7 +1069,7 @@ function theRosaryChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/247d9ef35b4c00fe8ffb5db0bed90e3b/16%20-%20The%20Doctor%20Finds%20a%20Way.mp3",
     ],
     [
-      "Enter — Nurse Rosemary",
+      "Enter â€” Nurse Rosemary",
       "https://audiobooks11.b-cdn.net/247d9ef35b4c00fe8ffb5db0bed90e3b/17%20-%20Enter%20-%20Nurse%20Rosemary.mp3",
     ],
     [
@@ -1245,8 +1237,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Andrea%20Cavalcanti.mp3",
     ],
     [
-      "At the Office of the King’s Attorney",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/At%20the%20Office%20of%20the%20King’s%20Attorney.mp3",
+      "At the Office of the Kingâ€™s Attorney",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/At%20the%20Office%20of%20the%20Kingâ€™s%20Attorney.mp3",
     ],
     [
       "Beauchamp",
@@ -1289,8 +1281,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Haidee.mp3",
     ],
     [
-      "How a Gardener…",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/How%20a%20Gardener….mp3",
+      "How a Gardenerâ€¦",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/How%20a%20Gardenerâ€¦.mp3",
     ],
     [
       "In the Lucerne Patch",
@@ -1313,8 +1305,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Locusta.mp3",
     ],
     [
-      "Luigi Vampa’s Bill of Fare",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Luigi%20Vampa’s%20Bill%20of%20Fare.mp3",
+      "Luigi Vampaâ€™s Bill of Fare",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Luigi%20Vampaâ€™s%20Bill%20of%20Fare.mp3",
     ],
     [
       "M. Noirtier de Villefort",
@@ -1329,8 +1321,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Major%20Cavalcanti.mp3",
     ],
     [
-      "Marseilles–The Arrival",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Marseilles–The%20Arrival.mp3",
+      "Marseillesâ€“The Arrival",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Marseillesâ€“The%20Arrival.mp3",
     ],
     [
       "Matrimonial Projects",
@@ -1341,12 +1333,12 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Maximilian.mp3",
     ],
     [
-      "Maximilian’s Avowal, alternate version",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Maximilian’s%20Avowal,%20alternate%20version.mp3",
+      "Maximilianâ€™s Avowal, alternate version",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Maximilianâ€™s%20Avowal,%20alternate%20version.mp3",
     ],
     [
-      "Maximilian’s Avowal",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Maximilian’s%20Avowal.mp3",
+      "Maximilianâ€™s Avowal",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Maximilianâ€™s%20Avowal.mp3",
     ],
     [
       "Monsieur Bertuccio",
@@ -1381,8 +1373,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/Roman%20Bandits.mp3",
     ],
     [
-      "The Abbe’s Chamb",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Abbe’s%20Chamb.mp3",
+      "The Abbeâ€™s Chamb",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Abbeâ€™s%20Chamb.mp3",
     ],
     [
       "The Accusation",
@@ -1429,8 +1421,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Catalans.mp3",
     ],
     [
-      "The Cemetary of Chateau D’If",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Cemetary%20of%20Chateau%20D’If.mp3",
+      "The Cemetary of Chateau Dâ€™If",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Cemetary%20of%20Chateau%20Dâ€™If.mp3",
     ],
     [
       "The Cemetery of Pere-la-Chaise",
@@ -1441,8 +1433,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Challenge.mp3",
     ],
     [
-      "The Chateau D’If",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Chateau%20D’If.mp3",
+      "The Chateau Dâ€™If",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Chateau%20Dâ€™If.mp3",
     ],
     [
       "The Colosseum part 1",
@@ -1557,8 +1549,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Judge.mp3",
     ],
     [
-      "The King’s Closet at the Tuileries",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20King’s%20Closet%20at%20the%20Tuileries.mp3",
+      "The Kingâ€™s Closet at the Tuileries",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Kingâ€™s%20Closet%20at%20the%20Tuileries.mp3",
     ],
     [
       "The Law",
@@ -1569,8 +1561,8 @@ function countOfMonteCristoChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Lemonade.mp3",
     ],
     [
-      "The Lions’ Den",
-      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Lions’%20Den.mp3",
+      "The Lionsâ€™ Den",
+      "https://audiobooks11.b-cdn.net/265fc84cac183f2e3a6212a63913692/The%20Lionsâ€™%20Den.mp3",
     ],
     [
       "The Marriage-Feast",
@@ -1607,187 +1599,187 @@ function characterBySamuelSmilesChapters(): Chapter[] {
   const bookId = 'character-by-samuel-smiles'
   const items: Array<[string, string]> = [
     [
-      "Ch 1a — Influence of Character",
+      "Ch 1a â€” Influence of Character",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%201a%20-%20Influence%20of%20Character.mp3",
     ],
     [
-      "Ch 1b — Influence of Character, cont.",
+      "Ch 1b â€” Influence of Character, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%201b%20-%20Influence%20of%20Character,%20cont.mp3",
     ],
     [
-      "Ch 1c — Influence of Character, cont.",
+      "Ch 1c â€” Influence of Character, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%201c%20-%20Influence%20of%20Character,%20cont.mp3",
     ],
     [
-      "Ch 1d — Influence of Character, cont.",
+      "Ch 1d â€” Influence of Character, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%201d%20-%20Influence%20of%20Character,%20cont.mp3",
     ],
     [
-      "Ch 2a — Home Power",
+      "Ch 2a â€” Home Power",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%202a%20-%20Home%20Power.mp3",
     ],
     [
-      "Ch 2b — Home Power, cont.",
+      "Ch 2b â€” Home Power, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%202b%20-%20Home%20Power,%20cont.mp3",
     ],
     [
-      "Ch 2c — Home Power, cont.",
+      "Ch 2c â€” Home Power, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%202c%20-%20Home%20Power,%20cont.mp3",
     ],
     [
-      "Ch 2d — Home Power, cont.",
+      "Ch 2d â€” Home Power, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%202d%20-%20Home%20Power,%20cont.mp3",
     ],
     [
-      "Ch 3a — Companionship and Examples",
+      "Ch 3a â€” Companionship and Examples",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%203a%20-%20Companionship%20and%20Examples.mp3",
     ],
     [
-      "Ch 3b — Companionship and Examples, cont.",
+      "Ch 3b â€” Companionship and Examples, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%203b%20-%20Companionship%20and%20Examples,%20cont.mp3",
     ],
     [
-      "Ch 3c — Companionship and Examples, cont.",
+      "Ch 3c â€” Companionship and Examples, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%203c%20-%20Companionship%20and%20Examples,%20cont.mp3",
     ],
     [
-      "Ch 4a — Work",
+      "Ch 4a â€” Work",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%204a%20-%20Work.mp3",
     ],
     [
-      "Ch 4b — Work, cont.",
+      "Ch 4b â€” Work, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%204b%20-%20Work,%20cont.mp3",
     ],
     [
-      "Ch 4c — Work, cont.",
+      "Ch 4c â€” Work, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%204c%20-%20Work,%20cont.mp3",
     ],
     [
-      "Ch 4d — Work, cont.",
+      "Ch 4d â€” Work, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%204d%20-%20Work,%20cont.mp3",
     ],
     [
-      "Ch 5a — Courage",
+      "Ch 5a â€” Courage",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%205a%20-%20Courage.mp3",
     ],
     [
-      "Ch 5b — Courage, cont.",
+      "Ch 5b â€” Courage, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%205b%20-%20Courage,%20cont.mp3",
     ],
     [
-      "Ch 5c — Courage, cont.",
+      "Ch 5c â€” Courage, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%205c%20-%20Courage,%20cont.mp3",
     ],
     [
-      "Ch 5d — Courage, cont.",
+      "Ch 5d â€” Courage, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%205d%20-%20Courage,%20cont.mp3",
     ],
     [
-      "Ch 6a — Self-Control",
+      "Ch 6a â€” Self-Control",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%206a%20-%20Self-Control.mp3",
     ],
     [
-      "Ch 6b — Self-Control, cont.",
+      "Ch 6b â€” Self-Control, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%206b%20-%20Self-Control,%20cont.mp3",
     ],
     [
-      "Ch 6c — Self-Control, cont.",
+      "Ch 6c â€” Self-Control, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%206c%20-%20Self-Control,%20cont.mp3",
     ],
     [
-      "Ch 6d — Self-Control, cont.",
+      "Ch 6d â€” Self-Control, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%206d%20-%20Self-Control,%20cont.mp3",
     ],
     [
-      "Ch 7a — Duty—Truthfulness",
+      "Ch 7a â€” Dutyâ€”Truthfulness",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%207a%20-%20Duty--Truthfulness.mp3",
     ],
     [
-      "Ch 7b — Duty—Truthfulness, cont.",
+      "Ch 7b â€” Dutyâ€”Truthfulness, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%207b%20-%20Duty--Truthfulness,%20cont.mp3",
     ],
     [
-      "Ch 7c — Duty—Truthfulness, cont.",
+      "Ch 7c â€” Dutyâ€”Truthfulness, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%207c%20-%20Duty--Truthfulness,%20cont.mp3",
     ],
     [
-      "Ch 7d — Duty—Truthfulness, cont.",
+      "Ch 7d â€” Dutyâ€”Truthfulness, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%207d%20-%20Duty--Truthfulness,%20cont.mp3",
     ],
     [
-      "Ch 8a — Temper",
+      "Ch 8a â€” Temper",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%208a%20-%20Temper.mp3",
     ],
     [
-      "Ch 8b — Temper, cont.",
+      "Ch 8b â€” Temper, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%208b%20-%20Temper,%20cont.mp3",
     ],
     [
-      "Ch 9a — Manner—Art",
+      "Ch 9a â€” Mannerâ€”Art",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%209a%20-%20Manner--Art.mp3",
     ],
     [
-      "Ch 9b — Manner—Art, cont.",
+      "Ch 9b â€” Mannerâ€”Art, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%209b%20-%20Manner--Art,%20cont.mp3",
     ],
     [
-      "Ch 9c — Manner—Art, cont.",
+      "Ch 9c â€” Mannerâ€”Art, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%209c%20-%20Manner--Art,%20cont.mp3",
     ],
     [
-      "Ch 9d — Manner—Art, cont.",
+      "Ch 9d â€” Mannerâ€”Art, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%209d%20-%20Manner--Art,%20cont.mp3",
     ],
     [
-      "Ch 10a — Companionship of Books",
+      "Ch 10a â€” Companionship of Books",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2010a%20-%20Companionship%20of%20Books.mp3",
     ],
     [
-      "Ch 10b — Companionship of Books, cont.",
+      "Ch 10b â€” Companionship of Books, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2010b%20-%20Companionship%20of%20Books,%20cont.mp3",
     ],
     [
-      "Ch 10c — Companionship of Books, cont.",
+      "Ch 10c â€” Companionship of Books, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2010c%20-%20Companionship%20of%20Books,%20cont.mp3",
     ],
     [
-      "Ch 10d — Companionship of Books, cont.",
+      "Ch 10d â€” Companionship of Books, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2010d%20-%20Companionship%20of%20Books,%20cont.mp3",
     ],
     [
-      "Ch 11a — Companionship in Marriage",
+      "Ch 11a â€” Companionship in Marriage",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2011a%20-%20Companionship%20in%20Marriage.mp3",
     ],
     [
-      "Ch 11b — Companionship in Marriage, cont.",
+      "Ch 11b â€” Companionship in Marriage, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2011b%20-%20Companionship%20in%20Marriage,%20cont.mp3",
     ],
     [
-      "Ch 11c — Companionship in Marriage, cont.",
+      "Ch 11c â€” Companionship in Marriage, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2011c%20-%20Companionship%20in%20Marriage,%20cont.mp3",
     ],
     [
-      "Ch 11d — Companionship in Marriage, cont.",
+      "Ch 11d â€” Companionship in Marriage, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2011d%20-%20Companionship%20in%20Marriage,%20cont.mp3",
     ],
     [
-      "Ch 11e — Companionship in Marriage, cont.",
+      "Ch 11e â€” Companionship in Marriage, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch%2011e%20-%20Companionship%20in%20Marriage,%20cont.mp3",
     ],
     [
-      "Ch 12a — The Discipline of Experience",
+      "Ch 12a â€” The Discipline of Experience",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch12a%20-%20The%20Discipline%20of%20Experience.mp3",
     ],
     [
-      "Ch 12b — The Discipline of Experience, cont.",
+      "Ch 12b â€” The Discipline of Experience, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch12b%20-%20The%20Discipline%20of%20Experience,%20cont.mp3",
     ],
     [
-      "Ch 12c — The Discipline of Experience, cont.",
+      "Ch 12c â€” The Discipline of Experience, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch12c%20-%20The%20Discipline%20of%20Experience,%20cont.mp3",
     ],
     [
-      "Ch 12d — The Discipline of Experience, cont.",
+      "Ch 12d â€” The Discipline of Experience, cont.",
       "https://audiobooks11.b-cdn.net/28dccc37431bb4388dec485ecf65789d/Ch12d%20-%20The%20Discipline%20of%20Experience,%20cont.mp3",
     ],
   ]
@@ -1799,51 +1791,19 @@ function characterBySamuelSmilesChapters(): Chapter[] {
 
 function briefGrammarPortugueseChapters(): Chapter[] {
   const bookId = 'brief-grammar-of-the-portuguese'
+  const base = 'https://Tushar.b-cdn.net/A%20brief%20grammar%20of%20the%20Portuguese%20language'
   const items: Array<[string, string]> = [
-    [
-      "Preface",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/00%20-%20Preface.mp3",
-    ],
-    [
-      "Sounds and Accents",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/01%20-%20Sounds%20and%20Accents.mp3",
-    ],
-    [
-      "Articles",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/02%20-%20Articles.mp3",
-    ],
-    [
-      "Nouns",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/03%20-%20Nouns.mp3",
-    ],
-    [
-      "Adjectives",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/04%20-%20Adjectives.mp3",
-    ],
-    [
-      "Numerals",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/05%20-%20Numerals.mp3",
-    ],
-    [
-      "Pronouns",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/06%20-%20Pronouns.mp3",
-    ],
-    [
-      "Verbs, part 1",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/07%20-%20Verbs,%20part%201.mp3",
-    ],
-    [
-      "Verbs part 2",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/08%20-%20Verbs%20part%202.mp3",
-    ],
-    [
-      "Verbs, part 3",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/09%20-%20Verbs,%20part%203.mp3",
-    ],
-    [
-      "The Indeclinables",
-      "https://audiobooks11.b-cdn.net/2b3e4cace6c0d51ab832d0f7f0aa19ee/10%20-%20The%20Indeclinables.mp3",
-    ],
+    ['Preface', `${base}/00%20-%20Preface.MP3`],
+    ['Sounds and Accents', `${base}/01%20-%20Sounds%20and%20Accents.MP3`],
+    ['Articles', `${base}/02%20-%20Articles.MP3`],
+    ['Nouns', `${base}/03%20-%20Nouns.MP3`],
+    ['Adjectives', `${base}/04%20-%20Adjectives.MP3`],
+    ['Numerals', `${base}/05%20-%20Numerals.MP3`],
+    ['Pronouns', `${base}/06%20-%20Pronouns.MP3`],
+    ['Verbs, part 1', `${base}/07%20-%20Verbs%2C%20part%201.MP3`],
+    ['Verbs part 2', `${base}/08%20-%20Verbs%20part%202.MP3`],
+    ['Verbs, part 3', `${base}/09%20-%20Verbs%2C%20part%203.MP3`],
+    ['The Indeclinables', `${base}/10%20-%20The%20Indeclinables.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -1853,67 +1813,23 @@ function briefGrammarPortugueseChapters(): Chapter[] {
 
 function shakespearesSonnetsChapters(): Chapter[] {
   const bookId = 'shakespeares-sonnets'
+  const base = 'https://Tushar.b-cdn.net/Shakespeare%27s%20Sonnets'
   const items: Array<[string, string]> = [
-    [
-      "Sonnets 1-10",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%201-10.mp3",
-    ],
-    [
-      "Sonnets 11-20",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2011-20.mp3",
-    ],
-    [
-      "Sonnets 21-30",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2021-30.mp3",
-    ],
-    [
-      "Sonnets 31-40",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2031-40.mp3",
-    ],
-    [
-      "Sonnets 41-50",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2041-50.mp3",
-    ],
-    [
-      "Sonnets 51-60",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2051-60.mp3",
-    ],
-    [
-      "Sonnets 61-70",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2061-70.mp3",
-    ],
-    [
-      "Sonnets 71-80",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2071-80.mp3",
-    ],
-    [
-      "Sonnets 81-90",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2081-90.mp3",
-    ],
-    [
-      "Sonnets 91-100",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%2091-100.mp3",
-    ],
-    [
-      "Sonnets 101-110",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%20101-110.mp3",
-    ],
-    [
-      "Sonnets 111-120",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%20111-120.mp3",
-    ],
-    [
-      "Sonnets 121-130",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%20121-130.mp3",
-    ],
-    [
-      "Sonnets 131-140",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%20131-140.mp3",
-    ],
-    [
-      "Sonnets 141-154",
-      "https://audiobooks11.b-cdn.net/2bfac948288d80bea6d2f2ac221e65d9/Sonnets%20141-154.mp3",
-    ],
+    ['Sonnets 1-10', `${base}/Sonnets%201-10.MP3`],
+    ['Sonnets 11-20', `${base}/Sonnets%2011-20.MP3`],
+    ['Sonnets 21-30', `${base}/Sonnets%2021-30.MP3`],
+    ['Sonnets 31-40', `${base}/Sonnets%2031-40.MP3`],
+    ['Sonnets 41-50', `${base}/Sonnets%2041-50.MP3`],
+    ['Sonnets 51-60', `${base}/Sonnets%2051-60.MP3`],
+    ['Sonnets 61-70', `${base}/Sonnets%2061-70.MP3`],
+    ['Sonnets 71-80', `${base}/Sonnets%2071-80.MP3`],
+    ['Sonnets 81-90', `${base}/Sonnets%2081-90.MP3`],
+    ['Sonnets 91-100', `${base}/Sonnets%2091-100.MP3`],
+    ['Sonnets 101-110', `${base}/Sonnets%20101-110.MP3`],
+    ['Sonnets 111-120', `${base}/Sonnets%20111-120.MP3`],
+    ['Sonnets 121-130', `${base}/Sonnets%20121-130.MP3`],
+    ['Sonnets 131-140', `${base}/Sonnets%20131-140.MP3`],
+    ['Sonnets 141-154', `${base}/Sonnets%20141-154.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -2199,95 +2115,120 @@ function greatGatsbyChapters(): Chapter[] {
 
 function augustusCaesarChapters(): Chapter[] {
   const bookId = 'augustus-caesar'
+  const base = 'https://Tushar.b-cdn.net/Augustus%20Caesar%20and%20the%20Organisation%20of%20the%20Empire%20of%20Rome'
   const items: Array<[string, string]> = [
-    [
-      "Preface",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Preface.mp3",
-    ],
-    [
-      "Introduction",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Introduction.mp3",
-    ],
-    [
-      "Chapter I",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20I.mp3",
-    ],
-    [
-      "Chapter II",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20II.mp3",
-    ],
-    [
-      "Chapter III",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20III.mp3",
-    ],
-    [
-      "Chapter IV",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20IV.mp3",
-    ],
-    [
-      "Chapter V",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20V.mp3",
-    ],
-    [
-      "Chapter VI",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20VI.mp3",
-    ],
-    [
-      "Chapter VII",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20VII.mp3",
-    ],
-    [
-      "Chapter VIII",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20VIII.mp3",
-    ],
-    [
-      "Chapter IX",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20IX.mp3",
-    ],
-    [
-      "Chapter X",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20X.mp3",
-    ],
-    [
-      "Chapter XI",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XI.mp3",
-    ],
-    [
-      "Chapter XII",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XII.mp3",
-    ],
-    [
-      "Chapter XIII",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XIII.mp3",
-    ],
-    [
-      "Chapter XIV",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XIV.mp3",
-    ],
-    [
-      "Chapter XV",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XV.mp3",
-    ],
-    [
-      "Chapter XVI",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XVI.mp3",
-    ],
-    [
-      "Chapter XVII",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XVII.mp3",
-    ],
-    [
-      "Chapter XVIII",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XVIII.mp3",
-    ],
-    [
-      "Chapter XIX",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XIX.mp3",
-    ],
-    [
-      "Chapter XX",
-      "https://audiobooks11.b-cdn.net/2ead318cbd5e33368c202923995b8dbb/Chapter%20XX.mp3",
-    ],
+    ['Preface', `${base}/Preface.MP3`],
+    ['Introduction', `${base}/Introduction.MP3`],
+    ['Chapter I', `${base}/Chapter%20I.MP3`],
+    ['Chapter II', `${base}/Chapter%20II.MP3`],
+    ['Chapter III', `${base}/Chapter%20III.MP3`],
+    ['Chapter IV', `${base}/Chapter%20IV.MP3`],
+    ['Chapter V', `${base}/Chapter%20V.MP3`],
+    ['Chapter VI', `${base}/Chapter%20VI.MP3`],
+    ['Chapter VII', `${base}/Chapter%20VII.MP3`],
+    ['Chapter VIII', `${base}/Chapter%20VIII.MP3`],
+    ['Chapter IX', `${base}/Chapter%20IX.MP3`],
+    ['Chapter X', `${base}/Chapter%20X.MP3`],
+    ['Chapter XI', `${base}/Chapter%20XI.MP3`],
+    ['Chapter XII', `${base}/Chapter%20XII.MP3`],
+    ['Chapter XIII', `${base}/Chapter%20XIII.MP3`],
+    ['Chapter XIV', `${base}/Chapter%20XIV.MP3`],
+    ['Chapter XV', `${base}/Chapter%20XV.MP3`],
+    ['Chapter XVI', `${base}/Chapter%20XVI.MP3`],
+    ['Chapter XVII', `${base}/Chapter%20XVII.MP3`],
+    ['Chapter XVIII', `${base}/Chapter%20XVIII.MP3`],
+    ['Chapter XIX', `${base}/Chapter%20XIX.MP3`],
+    ['Chapter XX', `${base}/Chapter%20XX.MP3`],
+  ]
+
+  return items.map(([title, audio], index) =>
+    chapter(bookId, index + 1, title, audio),
+  )
+}
+
+function bhagavadGitaChapters(): Chapter[] {
+  const bookId = 'bhagavad-gita'
+  const base = 'https://Tushar.b-cdn.net/Bhagavad%20Gita'
+  const items: Array<[string, string]> = [
+    ['Introduction', `${base}/Introduction.MP3`],
+    ['Chapter 1: Of the Distress of Arjuna', `${base}/Chapter%201_%20Of%20the%20Distress%20of%20Arjuna.MP3`],
+    ['Chapter 2: Of Doctrines', `${base}/Chapter%202_%20Of%20Doctrines.MP3`],
+    ['Chapter 3: Virtue in Work', `${base}/Chapter%203_%20Virtue%20in%20Work.MP3`],
+    ['Chapter 4: Of the Religion of Knowledge', `${base}/Chapter%204_%20Of%20the%20Religion%20of%20Knowledge.MP3`],
+    ['Chapter 5: Of Religion by Renouncing Fruit of Work', `${base}/Chapter%205_%20Of%20Religion%20by%20Renouncing%20Fruit%20of%20Work.MP3`],
+    ['Chapter 6: Of Religion of Self-Restraint', `${base}/Chapter%206_%20Of%20Religion%20of%20Self-Restraint.MP3`],
+    ['Chapter 7: Of Religion by Discernment', `${base}/Chapter%207_%20Of%20Religion%20by%20Discernment.MP3`],
+    ['Chapter 8: Of Religion by Devotion to the One Supr.', `${base}/Chapter%208_%20Of%20Religion%20by%20Devotion%20to%20the%20One%20Supr.MP3`],
+    ['Chapter 9: Of Religion by the Kingly Knowledge and.', `${base}/Chapter%209_%20Of%20Religion%20by%20the%20Kingly%20Knowledge%20and.MP3`],
+    ['Chapter 10: Of Religion by the Heavenly Perfection', `${base}/Chapter%2010_%20Of%20Religion%20by%20the%20Heavenly%20Perfection.MP3`],
+    ['Chapter 11: Of the Manifesting of the One an....', `${base}/Chapter%2011_%20Of%20the%20Manifesting%20of%20the%20One%20an....MP3`],
+    ['Chapter 12: Of the Religion of Faith', `${base}/Chapter%2012_%20Of%20the%20Religion%20of%20Faith.MP3`],
+    ['Chapter 13: Of Religion by Separation of Matter an.', `${base}/Chapter%2013_%20Of%20Religion%20by%20Separation%20of%20Matter%20an.MP3`],
+    ['Chapter 14: Of Religion by Separation from the Qua.', `${base}/Chapter%2014_%20Of%20Religion%20by%20Separation%20from%20the%20Qua.MP3`],
+    ['Chapter 15: Of Religion by Attaining the Supreme', `${base}/Chapter%2015_%20Of%20Religion%20by%20Attaining%20the%20Supreme.MP3`],
+    ['Chapter 16: Of the Separateness of the Divin....', `${base}/Chapter%2016_%20Of%20the%20Separateness%20of%20the%20Divin....MP3`],
+    ['Chapter 17: Of Religion by the Threefold Kinds of .', `${base}/Chapter%2017_%20Of%20Religion%20by%20the%20Threefold%20Kinds%20of%20.MP3`],
+    ['Chapter 18: Of Religion by Deliverance and Renunci.', `${base}/Chapter%2018_%20Of%20Religion%20by%20Deliverance%20and%20Renunci.MP3`],
+  ]
+
+  return items.map(([title, audio], index) =>
+    chapter(bookId, index + 1, title, audio),
+  )
+}
+
+function blackBeautyChapters(): Chapter[] {
+  const bookId = 'black-beauty'
+  const base = 'https://Tushar.b-cdn.net/Black%20Beauty'
+  const items: Array<[string, string]> = [
+    ['My Early Home', `${base}/01%20-%20My%20Early%20Home.MP3`],
+    ['The Hunt', `${base}/02%20-%20The%20Hunt.MP3`],
+    ['My Breaking In', `${base}/03%20-%20My%20Breaking%20In.MP3`],
+    ['Birtwick Park', `${base}/04%20-%20Birtwick%20Park.MP3`],
+    ['A Fair Start', `${base}/05%20-%20A%20Fair%20Start.MP3`],
+    ['Liberty', `${base}/06%20-%20Liberty.MP3`],
+    ['Ginger', `${base}/07%20-%20Ginger.MP3`],
+    ["Ginger's Story Continued", `${base}/08%20-%20Ginger%27s%20Story%20Continued.MP3`],
+    ['Merrylegs', `${base}/09%20-%20Merrylegs.MP3`],
+    ['A Talk in the Orchard', `${base}/10%20-%20A%20Talk%20in%20the%20Orchard.MP3`],
+    ['Plain Speaking', `${base}/11%20-%20Plain%20Speaking.MP3`],
+    ['A Stormy Day', `${base}/12%20-%20A%20Stormy%20Day.MP3`],
+    ["The Devil's Trade Mark", `${base}/13%20-%20The%20Devil%27s%20Trade%20Mark.MP3`],
+    ['James Howard', `${base}/14%20-%20James%20Howard.MP3`],
+    ['The Old Ostler', `${base}/15%20-%20The%20Old%20Ostler.MP3`],
+    ['The Fire', `${base}/16%20-%20The%20Fire.MP3`],
+    ["John Manly's Talk", `${base}/17%20-%20John%20Manly%27s%20Talk.MP3`],
+    ['Going for the Doctor', `${base}/18%20-%20Going%20for%20the%20Doctor.MP3`],
+    ['Only Ignorance', `${base}/19%20-%20Only%20Ignorance.MP3`],
+    ['Joe Green', `${base}/20%20-%20Joe%20Green.MP3`],
+    ['The Parting', `${base}/21%20-%20The%20Parting.MP3`],
+    ['Earlshall', `${base}/22%20-%20Earlshall.MP3`],
+    ['A Strike for Liberty', `${base}/23%20-%20A%20Strike%20for%20Liberty.MP3`],
+    ['The Lady Anne, or a Runaway Horse', `${base}/24%20-%20The%20Lady%20Anne%2C%20or%20a%20Runaway%20Horse.MP3`],
+    ['Reuben Smith', `${base}/25%20-%20Reuben%20Smith.MP3`],
+    ['How it Ended', `${base}/26%20-%20How%20it%20Ended.MP3`],
+    ['Ruined and Going Downhill', `${base}/27%20-%20Ruined%20and%20Going%20Downhill.MP3`],
+    ['A Job Horse and His Drivers', `${base}/28%20-%20A%20Job%20Horse%20and%20His%20Drivers.MP3`],
+    ['Cockneys', `${base}/29%20-%20Cockneys.MP3`],
+    ['A Thief', `${base}/30%20-%20A%20Thief.MP3`],
+    ['A Humbug', `${base}/31%20-%20A%20Humbug.MP3`],
+    ['A Horse Fair', `${base}/32%20-%20A%20Horse%20Fair.MP3`],
+    ['A London Cab Horse', `${base}/33%20-%20A%20London%20Cab%20Horse.MP3`],
+    ['An Old War Horse', `${base}/34%20-%20An%20Old%20War%20Horse.MP3`],
+    ['Jerry Barker', `${base}/35%20-%20Jerry%20Barker.MP3`],
+    ['The Sunday Cab', `${base}/092536%20-%20The%20Sunday%20Cab.MP3`],
+    ['The Golden Rule', `${base}/37%20-%20The%20Golden%20Rule.MP3`],
+    ['Dolly and a Real Gentleman', `${base}/38%20-%20Dolly%20and%20a%20Real%20Gentleman.MP3`],
+    ['Seedy Sam', `${base}/39%20-%20Seedy%20Sam.MP3`],
+    ['Poor Ginger', `${base}/40%20-%20Poor%20Ginger.MP3`],
+    ['The Butcher', `${base}/41%20-%20The%20Butcher.MP3`],
+    ['The Election', `${base}/42%20-%20The%20Election.MP3`],
+    ['A Friend in Need', `${base}/43%20-%20A%20Friend%20in%20Need.MP3`],
+    ['Old Captain and His Successor', `${base}/44%20-%20Old%20Captain%20and%20His%20Successor.MP3`],
+    ["Jerry's New Year", `${base}/45%20-%20Jerry%27s%20New%20Year.MP3`],
+    ['Jakes and the Lady', `${base}/46%20-%20Jakes%20and%20the%20Lady.MP3`],
+    ['Hard Times', `${base}/47%20-%20Hard%20Times.MP3`],
+    ['Farmer Thoroughgood and His Grandson Willie', `${base}/48%20-%20Farmer%20Thoroughgood%20and%20His%20Grandson%20Willie.MP3`],
+    ['My Last Home', `${base}/49%20-%20My%20Last%20Home.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -2409,79 +2350,79 @@ function ourMrWrennChapters(): Chapter[] {
   const bookId = 'our-mr-wrenn'
   const items: Array<[string, string]> = [
     [
-      "Chap. 01 — MR. WRENN IS LONELY",
+      "Chap. 01 â€” MR. WRENN IS LONELY",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2001,%20MR.%20WRENN%20IS%20LONELY.mp3",
     ],
     [
-      "Chap. 02 — HE WALKS WITH MISS THERESA",
+      "Chap. 02 â€” HE WALKS WITH MISS THERESA",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2002,%20HE%20WALKS%20WITH%20MISS%20THERESA.mp3",
     ],
     [
-      "Chap. 03 — HE STARTS FOR THE LAND OF ELSEWHERE",
+      "Chap. 03 â€” HE STARTS FOR THE LAND OF ELSEWHERE",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2003,%20HE%20STARTS%20FOR%20THE%20LAND%20OF%20ELSEWHERE.mp3",
     ],
     [
-      "Chap. 04 — HE BECOMES THE GREAT LITTLE BILL...",
+      "Chap. 04 â€” HE BECOMES THE GREAT LITTLE BILL...",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2004,%20HE%20BECOMES%20THE%20GREAT%20LITTLE%20BILL%20....mp3",
     ],
     [
-      "Chap. 05 — HE FINDS MUCH QUAINT ENGLISH FLAVOR",
+      "Chap. 05 â€” HE FINDS MUCH QUAINT ENGLISH FLAVOR",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2005,%20HE%20FINDS%20MUCH%20QUAINT%20ENGLISH%20FLAVOR.mp3",
     ],
     [
-      "Chap. 06 — HE IS AN ORPHAN",
+      "Chap. 06 â€” HE IS AN ORPHAN",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2006,%20HE%20IS%20AN%20ORPHAN.mp3",
     ],
     [
-      "Chap. 07 — HE MEETS A TEMPERAMENT",
+      "Chap. 07 â€” HE MEETS A TEMPERAMENT",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2007,%20HE%20MEETS%20A%20TEMPERAMENT.mp3",
     ],
     [
-      "Chap. 08 — HE TIFFINS",
+      "Chap. 08 â€” HE TIFFINS",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2008,%20HE%20TIFFINS.mp3",
     ],
     [
-      "Chap. 09 — HE ENCOUNTERS THE INTELLECTUALS",
+      "Chap. 09 â€” HE ENCOUNTERS THE INTELLECTUALS",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2009,%20HE%20ENCOUNTERS%20THE%20INTELLECTUALS.mp3",
     ],
     [
-      "Chap. 10 — HE GOES GIPSYING",
+      "Chap. 10 â€” HE GOES GIPSYING",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2010,%20HE%20GOES%20GIPSYING.mp3",
     ],
     [
-      "Chap. 11 — HE BUYS AN ORANGE TIE",
+      "Chap. 11 â€” HE BUYS AN ORANGE TIE",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2011,%20HE%20BUYS%20AN%20ORANGE%20TIE.mp3",
     ],
     [
-      "Chap. 12 — HE DISCOVERS AMERICA",
+      "Chap. 12 â€” HE DISCOVERS AMERICA",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2012,%20HE%20DISCOVERS%20AMERICA.mp3",
     ],
     [
-      "Chap. 13 — HE IS 'OUR MR. WRENN'",
+      "Chap. 13 â€” HE IS 'OUR MR. WRENN'",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2013,%20HE%20IS%20'OUR%20MR.%20WRENN'.mp3",
     ],
     [
-      "Chap. 14 — HE ENTERS SOCIETY",
+      "Chap. 14 â€” HE ENTERS SOCIETY",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2014,%20HE%20ENTERS%20SOCIETY.mp3",
     ],
     [
-      "Chap. 15 — HE STUDIES FIVE HUNDRED, SAVOIUR FAIR...",
+      "Chap. 15 â€” HE STUDIES FIVE HUNDRED, SAVOIUR FAIR...",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2015,%20HE%20STUDIES%20FIVE%20HUNDRED,%20SAVOIUR%20FAIR....mp3",
     ],
     [
-      "Chap. 16 — HE BECOMES MILDLY RELIGIOUS AND H...",
+      "Chap. 16 â€” HE BECOMES MILDLY RELIGIOUS AND H...",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2016,%20HE%20BECOMES%20MILDLY%20RELIGIOUS%20AND%20H....mp3",
     ],
     [
-      "Chap. 17 — HE IS BLOWN BY THE WHIRLWIND",
+      "Chap. 17 â€” HE IS BLOWN BY THE WHIRLWIND",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2017,%20HE%20IS%20BLOWN%20BY%20THE%20WHIRLWIND.mp3",
     ],
     [
-      "Chap. 18 — AND FOLLOWS A WANDERING FLAME THR...",
+      "Chap. 18 â€” AND FOLLOWS A WANDERING FLAME THR...",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2018,%20AND%20FOLLOWS%20A%20WANDERING%20FLAME%20THR....mp3",
     ],
     [
-      "Chap. 19 — TO A HAPPY SHORE",
+      "Chap. 19 â€” TO A HAPPY SHORE",
       "https://audiobooks11.b-cdn.net/30e6511507eaa8c599e37fffa1c1614f/Chap.%2019,%20TO%20A%20HAPPY%20SHORE.mp3",
     ],
   ]
@@ -3745,7 +3686,7 @@ function charlieToTheRescueChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/39dbd485622c7b274cd8049994d2dc3f/15%20Lost%20and%20Found.mp3",
     ],
     [
-      "Friends and Foes—Plots and Counterplots—The Ranch i...",
+      "Friends and Foesâ€”Plots and Counterplotsâ€”The Ranch i...",
       "https://audiobooks11.b-cdn.net/39dbd485622c7b274cd8049994d2dc3f/16%20Friends%20and%20Foes--Plots%20and%20Counterplots--The%20Ranch%20i....mp3",
     ],
     [
@@ -3829,191 +3770,69 @@ function charlieToTheRescueChapters(): Chapter[] {
 
 function werewolfFivePiecesChapters(): Chapter[] {
   const bookId = 'werewolf-five-pieces'
+  const base = 'https://Tushar.b-cdn.net/Werewolf%20--%20Five%20Pieces'
   const items: Array<[string, string]> = [
-    [
-      "How To Become A Werwolf by Elliott O'Donnell",
-      "https://audiobooks11.b-cdn.net/3a069981a40425f9960abc3783e9c688/1%20How%20To%20Become%20A%20Werwolf%20by%20Elliott%20O'Donnell.mp3",
-    ],
-    [
-      "The Spirits Of Werwolves by Elliott O'Donnell",
-      "https://audiobooks11.b-cdn.net/3a069981a40425f9960abc3783e9c688/2%20The%20Spirits%20Of%20Werwolves%20by%20Elliott%20O'Donnell.mp3",
-    ],
-    [
-      "The Were-Wolf by Clemence Housman Part 1",
-      "https://audiobooks11.b-cdn.net/3a069981a40425f9960abc3783e9c688/3%20The%20Were-Wolf%20by%20Clemence%20Housman%20Part%201.mp3",
-    ],
-    [
-      "The Were-Wolf by Clemence Housman Part 2",
-      "https://audiobooks11.b-cdn.net/3a069981a40425f9960abc3783e9c688/4%20The%20Were-Wolf%20by%20Clemence%20Housman%20Part%202.mp3",
-    ],
-    [
-      "The Origin Of The Werewolf Superstition by Caroline T...",
-      "https://audiobooks11.b-cdn.net/3a069981a40425f9960abc3783e9c688/5%20The%20Origin%20Of%20The%20Werewolf%20Superstition%20by%20Caroline%20T....mp3",
-    ],
-    [
-      "The She-Wolf by Saki",
-      "https://audiobooks11.b-cdn.net/3a069981a40425f9960abc3783e9c688/6%20The%20She-Wolf%20by%20Saki.mp3",
-    ],
+    ["How To Become A Werwolf by Elliott O'Donnell",          `${base}/1%20How%20To%20Become%20A%20Werwolf%20by%20Elliott%20O%27Donnell.MP3`],
+    ["The Spirits Of Werwolves by Elliott O'Donnell",         `${base}/2%20The%20Spirits%20Of%20Werwolves%20by%20Elliott%20O%27Donnell.MP3`],
+    ['The Were-Wolf by Clemence Housman Part 1',              `${base}/3%20The%20Were-Wolf%20by%20Clemence%20Housman%20Part%201.MP3`],
+    ['The Were-Wolf by Clemence Housman Part 2',              `${base}/4%20The%20Were-Wolf%20by%20Clemence%20Housman%20Part%202.MP3`],
+    ['The Origin Of The Werewolf Superstition by Carol',      `${base}/5%20The%20Origin%20Of%20The%20Werewolf%20Superstition%20by%20Carol.MP3`],
+    ['The She-Wolf by Saki',                                  `${base}/6%20The%20She-Wolf%20by%20Saki.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function windInTheWillowsChapters(): Chapter[] {
   const bookId = 'wind-in-the-willows'
+  const base = 'https://Tushar.b-cdn.net/The%20Wind%20in%20the%20Willows'
   const items: Array<[string, string]> = [
-    [
-      "The River Bank",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/01%20-%20The%20River%20Bank.mp3",
-    ],
-    [
-      "The Open Road",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/02%20-%20The%20Open%20Road.mp3",
-    ],
-    [
-      "The Wild Wood",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/03%20-%20The%20Wild%20Wood.mp3",
-    ],
-    [
-      "Mr. Badger",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/04%20-%20Mr.%20Badger.mp3",
-    ],
-    [
-      "Dolce Domum",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/05%20-%20Dolce%20Dolmum.mp3",
-    ],
-    [
-      "Mr. Toad",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/06%20-%20Mr.%20Toad.mp3",
-    ],
-    [
-      "The Piper at the Gates of Dawn",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/07%20-%20The%20Piper%20at%20the%20Gates%20of%20Dawn.mp3",
-    ],
-    [
-      "Toad's Adventures",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/08%20-%20Toad's%20Adventures.mp3",
-    ],
-    [
-      "Wayfarers All",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/09%20-%20Wayfarers%20All.mp3",
-    ],
-    [
-      "The Further Adventures of Toad",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/10%20-%20The%20Further%20Adventures%20of%20Toad.mp3",
-    ],
-    [
-      "'Like Summer Tempests Came His Tears'",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/11%20-%20'Like%20Summer%20Tempests%20Came%20His%20Tears'.mp3",
-    ],
-    [
-      "The Return of Ulysses",
-      "https://audiobooks11.b-cdn.net/3a17e7a662e5f1bb206b8f1cf8c6db65/12%20-%20The%20Return%20of%20Ulysses.mp3",
-    ],
+    ['The River Bank',                        `${base}/01%20-%20The%20River%20Bank.MP3`],
+    ['The Open Road',                         `${base}/02%20-%20The%20Open%20Road.MP3`],
+    ['The Wild Wood',                         `${base}/03%20-%20The%20Wild%20Wood.MP3`],
+    ['Mr. Badger',                            `${base}/04%20-%20Mr.%20Badger.MP3`],
+    ['Dolce Dolmum',                          `${base}/05%20-%20Dolce%20Dolmum.MP3`],
+    ['Mr. Toad',                              `${base}/06%20-%20Mr.%20Toad.MP3`],
+    ['The Piper at the Gates of Dawn',        `${base}/07%20-%20The%20Piper%20at%20the%20Gates%20of%20Dawn.MP3`],
+    ["Toad's Adventures",                     `${base}/08%20-%20Toad%27s%20Adventures.MP3`],
+    ['Wayfarers All',                         `${base}/09%20-%20Wayfarers%20All.MP3`],
+    ['The Further Adventures of Toad',        `${base}/10%20-%20The%20Further%20Adventures%20of%20Toad.MP3`],
+    ["'Like Summer Tempests Came His Tears'", `${base}/11%20-%20%27Like%20Summer%20Tempests%20Came%20His%20Tears%27.MP3`],
+    ['The Return of Ulysses',                 `${base}/12%20-%20The%20Return%20of%20Ulysses.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function kimChapters(): Chapter[] {
   const bookId = 'kim'
+  const base = 'https://Tushar.b-cdn.net/Kim'
   const items: Array<[string, string]> = [
-    [
-      "Chapter 1 Part 1",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%201%20Part%201.mp3",
-    ],
-    [
-      "Chapter 1 Part 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%201%20Part%202.mp3",
-    ],
-    [
-      "Chapter 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%202.mp3",
-    ],
-    [
-      "Chapter 3",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%203.mp3",
-    ],
-    [
-      "Chapter 4 Part 1",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%204%20Part%201.mp3",
-    ],
-    [
-      "Chapter 4 Part 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%204%20Part%202.mp3",
-    ],
-    [
-      "Chapter 5 Part 1",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%205%20Part%201.mp3",
-    ],
-    [
-      "Chapter 5 Part 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%205%20Part%202.mp3",
-    ],
-    [
-      "Chapter 6",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%206.mp3",
-    ],
-    [
-      "Chapter 7",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%207.mp3",
-    ],
-    [
-      "Chapter 8",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%208.mp3",
-    ],
-    [
-      "Chapter 9 Part 1",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%209%20Part%201.mp3",
-    ],
-    [
-      "Chapter 9 Part 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%209%20Part%202.mp3",
-    ],
-    [
-      "Chapter 10",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2010.mp3",
-    ],
-    [
-      "Chapter 11 Part 1",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2011%20Part%201.mp3",
-    ],
-    [
-      "Chapter 11 Part 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2011%20Part%202.mp3",
-    ],
-    [
-      "Chapter 12 Part 1",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2012%20Part%201.mp3",
-    ],
-    [
-      "Chapter 12 Part 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2012%20Part%202.mp3",
-    ],
-    [
-      "Chapter 13 Part 1",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2013%20Part%201.mp3",
-    ],
-    [
-      "Chapter 13 Part 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2013%20Part%202.mp3",
-    ],
-    [
-      "Chapter 14",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2014.mp3",
-    ],
-    [
-      "Chapter 15 Part 1",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2015%20Part%201.mp3",
-    ],
-    [
-      "Chapter 15 Part 2",
-      "https://audiobooks11.b-cdn.net/3d4da22b029c4cca91bb9646f23e5204/Chapter%2015%20Part%202.mp3",
-    ],
+    ['Chapter 1 Part 1', `${base}/Chapter%201%20Part%201.MP3`],
+    ['Chapter 1 Part 2', `${base}/Chapter%201%20Part%202.MP3`],
+    ['Chapter 2', `${base}/Chapter%202.MP3`],
+    ['Chapter 3', `${base}/Chapter%203.MP3`],
+    ['Chapter 4 Part 1', `${base}/Chapter%204%20Part%201.MP3`],
+    ['Chapter 4 Part 2', `${base}/Chapter%204%20Part%202.MP3`],
+    ['Chapter 5 Part 1', `${base}/Chapter%205%20Part%201.MP3`],
+    ['Chapter 5 Part 2', `${base}/Chapter%205%20Part%202.MP3`],
+    ['Chapter 6', `${base}/Chapter%206.MP3`],
+    ['Chapter 7', `${base}/Chapter%207.MP3`],
+    ['Chapter 8', `${base}/Chapter%208.MP3`],
+    ['Chapter 9 Part 1', `${base}/Chapter%209%20Part%201.MP3`],
+    ['Chapter 9 Part 2', `${base}/Chapter%209%20Part%202.MP3`],
+    ['Chapter 10', `${base}/Chapter%2010.MP3`],
+    ['Chapter 11 Part 1', `${base}/Chapter%2011%20Part%201.MP3`],
+    ['Chapter 11 Part 2', `${base}/Chapter%2011%20Part%202.MP3`],
+    ['Chapter 12 Part 1', `${base}/Chapter%2012%20Part%201.MP3`],
+    ['Chapter 12 Part 2', `${base}/Chapter%2012%20Part%202.MP3`],
+    ['Chapter 13 Part 1', `${base}/Chapter%2013%20Part%201.MP3`],
+    ['Chapter 13 Part 2', `${base}/Chapter%2013%20Part%202.MP3`],
+    ['Chapter 14', `${base}/Chapter%2014.MP3`],
+    ['Chapter 15 Part 1', `${base}/Chapter%2015%20Part%201.MP3`],
+    ['Chapter 15 Part 2', `${base}/Chapter%2015%20Part%202.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -4023,71 +3842,24 @@ function kimChapters(): Chapter[] {
 
 function carmillaChapters(): Chapter[] {
   const bookId = 'carmilla'
+  const base = 'https://Tushar.b-cdn.net/Carmilla'
   const items: Array<[string, string]> = [
-    [
-      "Chapter 1",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%201.mp3",
-    ],
-    [
-      "Chapter 2",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%202.mp3",
-    ],
-    [
-      "Chapter 3",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%203.mp3",
-    ],
-    [
-      "Chapter 4",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%204.mp3",
-    ],
-    [
-      "Chapter 5",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%205.mp3",
-    ],
-    [
-      "Chapter 6",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%206.mp3",
-    ],
-    [
-      "Chapter 7",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%207.mp3",
-    ],
-    [
-      "Chapter 8",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%208.mp3",
-    ],
-    [
-      "Chapter 9",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%209.mp3",
-    ],
-    [
-      "Chapter 10",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%2010.mp3",
-    ],
-    [
-      "Chapter 11",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%2011.mp3",
-    ],
-    [
-      "Chapter 12",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%2012.mp3",
-    ],
-    [
-      "Chapter 13",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%2013.mp3",
-    ],
-    [
-      "Chapter 14",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%2014.mp3",
-    ],
-    [
-      "Chapter 15",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%2015.mp3",
-    ],
-    [
-      "Chapter 16",
-      "https://audiobooks11.b-cdn.net/3fd10633483cc60c80d6e52f198d061b/Chapter%2016.mp3",
-    ],
+    ['Chapter 1', `${base}/Chapter%201.MP3`],
+    ['Chapter 2', `${base}/Chapter%202.MP3`],
+    ['Chapter 3', `${base}/Chapter%203.MP3`],
+    ['Chapter 4', `${base}/Chapter%204.MP3`],
+    ['Chapter 5', `${base}/Chapter%205.MP3`],
+    ['Chapter 6', `${base}/Chapter%206.MP3`],
+    ['Chapter 7', `${base}/Chapter%207.MP3`],
+    ['Chapter 8', `${base}/Chapter%208.MP3`],
+    ['Chapter 9', `${base}/Chapter%209.MP3`],
+    ['Chapter 10', `${base}/Chapter%2010.MP3`],
+    ['Chapter 11', `${base}/Chapter%2011.MP3`],
+    ['Chapter 12', `${base}/Chapter%2012.MP3`],
+    ['Chapter 13', `${base}/Chapter%2013.MP3`],
+    ['Chapter 14', `${base}/Chapter%2014.MP3`],
+    ['Chapter 15', `${base}/Chapter%2015.MP3`],
+    ['Chapter 16', `${base}/Chapter%2016.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -4097,313 +3869,103 @@ function carmillaChapters(): Chapter[] {
 
 function wutheringHeightsChapters(): Chapter[] {
   const bookId = 'wuthering-heights'
+  const base = 'https://Tushar.b-cdn.net/Wuthering%20Heights'
   const items: Array<[string, string]> = [
-    [
-      "Chapter I",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20I.mp3",
-    ],
-    [
-      "Chapter II",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20II.mp3",
-    ],
-    [
-      "Chapter III",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20III.mp3",
-    ],
-    [
-      "Chapter IV",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20IV.mp3",
-    ],
-    [
-      "Chapter V",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20V.mp3",
-    ],
-    [
-      "Chapter VI",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20VI.mp3",
-    ],
-    [
-      "Chapter VII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20VII.mp3",
-    ],
-    [
-      "Chapter VIII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20VIII.mp3",
-    ],
-    [
-      "Chapter IX",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20IX.mp3",
-    ],
-    [
-      "Chapter X",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20X.mp3",
-    ],
-    [
-      "Chapter XI",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XI.mp3",
-    ],
-    [
-      "Chapter XII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XII.mp3",
-    ],
-    [
-      "Chapter XIII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XIII.mp3",
-    ],
-    [
-      "Chapter XIV",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XIV.mp3",
-    ],
-    [
-      "Chapter XV",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XV.mp3",
-    ],
-    [
-      "Chapter XVI",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XVI.mp3",
-    ],
-    [
-      "Chapter XVII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XVII.mp3",
-    ],
-    [
-      "Chapter XVIII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XVIII.mp3",
-    ],
-    [
-      "Chapter XIX",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XIX.mp3",
-    ],
-    [
-      "Chapter XX",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XX.mp3",
-    ],
-    [
-      "Chapter XXI",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXI.mp3",
-    ],
-    [
-      "Chapter XXII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXII.mp3",
-    ],
-    [
-      "Chapter XXIII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXIII.mp3",
-    ],
-    [
-      "Chapter XXIV",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXIV.mp3",
-    ],
-    [
-      "Chapter XXV",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXV.mp3",
-    ],
-    [
-      "Chapter XXVI",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXVI.mp3",
-    ],
-    [
-      "Chapter XXVII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXVII.mp3",
-    ],
-    [
-      "Chapter XXVIII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXVIII.mp3",
-    ],
-    [
-      "Chapter XXIX",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXIX.mp3",
-    ],
-    [
-      "Chapter XXX",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXX.mp3",
-    ],
-    [
-      "Chapter XXXI",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXXI.mp3",
-    ],
-    [
-      "Chapter XXXII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXXII.mp3",
-    ],
-    [
-      "Chapter XXXIII",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXXIII.mp3",
-    ],
-    [
-      "Chapter XXXIV",
-      "https://audiobooks11.b-cdn.net/3fea473de08da411a9b0afba60538456/Chapter%20XXXIV.mp3",
-    ],
+    ['Chapter I',      `${base}/Chapter%20I.MP3`],
+    ['Chapter II',     `${base}/Chapter%20II.MP3`],
+    ['Chapter III',    `${base}/Chapter%20III.MP3`],
+    ['Chapter IV',     `${base}/Chapter%20IV.MP3`],
+    ['Chapter V',      `${base}/Chapter%20V.MP3`],
+    ['Chapter VI',     `${base}/Chapter%20VI.MP3`],
+    ['Chapter VII',    `${base}/Chapter%20VII.MP3`],
+    ['Chapter VIII',   `${base}/Chapter%20VIII.MP3`],
+    ['Chapter IX',     `${base}/Chapter%20IX.MP3`],
+    ['Chapter X',      `${base}/Chapter%20X.MP3`],
+    ['Chapter XI',     `${base}/Chapter%20XI.MP3`],
+    ['Chapter XII',    `${base}/Chapter%20XII.MP3`],
+    ['Chapter XIII',   `${base}/Chapter%20XIII.MP3`],
+    ['Chapter XIV',    `${base}/Chapter%20XIV.MP3`],
+    ['Chapter XV',     `${base}/Chapter%20XV.MP3`],
+    ['Chapter XVI',    `${base}/Chapter%20XVI.MP3`],
+    ['Chapter XVII',   `${base}/Chapter%20XVII.MP3`],
+    ['Chapter XVIII',  `${base}/Chapter%20XVIII.MP3`],
+    ['Chapter XIX',    `${base}/Chapter%20XIX.MP3`],
+    ['Chapter XX',     `${base}/Chapter%20XX.MP3`],
+    ['Chapter XXI',    `${base}/Chapter%20XXI.MP3`],
+    ['Chapter XXII',   `${base}/Chapter%20XXII.MP3`],
+    ['Chapter XXIII',  `${base}/Chapter%20XXIII.MP3`],
+    ['Chapter XXIV',   `${base}/Chapter%20XXIV.MP3`],
+    ['Chapter XXV',    `${base}/Chapter%20XXV.MP3`],
+    ['Chapter XXVI',   `${base}/Chapter%20XXVI.MP3`],
+    ['Chapter XXVII',  `${base}/Chapter%20XXVII.MP3`],
+    ['Chapter XXVIII', `${base}/Chapter%20XXVIII.MP3`],
+    ['Chapter XXIX',   `${base}/Chapter%20XXIX.MP3`],
+    ['Chapter XXX',    `${base}/Chapter%20XXX.MP3`],
+    ['Chapter XXXI',   `${base}/Chapter%20XXXI.MP3`],
+    ['Chapter XXXII',  `${base}/Chapter%20XXXII.MP3`],
+    ['Chapter XXXIII', `${base}/Chapter%20XXXIII.MP3`],
+    ['Chapter XXXIV',  `${base}/Chapter%20XXXIV.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function crimeAndPunishmentChapters(): Chapter[] {
   const bookId = 'crime-and-punishment'
+  const base = 'https://Tushar.b-cdn.net/Crime%20and%20Punishment'
   const items: Array<[string, string]> = [
-    [
-      "Part 1 Chapter 1",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/01%20-%20Part%201%20Chapter%201.mp3",
-    ],
-    [
-      "Part 1 Chapter 2",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/02%20-%20Part%201%20Chapter%202.mp3",
-    ],
-    [
-      "Part 1 Chapter 3",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/03%20-%20Part%201%20Chapter%203.mp3",
-    ],
-    [
-      "Part 1 Chapter 4",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/04%20-%20Part%201%20Chapter%204.mp3",
-    ],
-    [
-      "Part 1 Chapter 5",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/05%20-%20Part%201%20Chapter%205.mp3",
-    ],
-    [
-      "Part 1 Chapter 6",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/06%20-%20Part%201%20Chapter%206.mp3",
-    ],
-    [
-      "Part 1 Chapter 7",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/07%20-%20Part%201%20Chapter%207.mp3",
-    ],
-    [
-      "Part 2 Chapter 1",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/08%20-%20Part%202%20Chapter%201.mp3",
-    ],
-    [
-      "Part 2 Chapter 2",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/09%20-%20Part%202%20Chapter%202.mp3",
-    ],
-    [
-      "Part 2 Chapter 3",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/10%20-%20Part%202%20Chapter%203.mp3",
-    ],
-    [
-      "Part 2 Chapter 4",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/11%20-%20Part%202%20Chapter%204.mp3",
-    ],
-    [
-      "Part 2 Chapter 5",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/12%20-%20Part%202%20Chapter%205.mp3",
-    ],
-    [
-      "Part 2 Chapter 6",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/13%20-%20Part%202%20Chapter%206.mp3",
-    ],
-    [
-      "Part 2 Chapter 7",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/14%20-%20Part%202%20Chapter%207.mp3",
-    ],
-    [
-      "Part 3 Chapter 1",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/15%20-%20Part%203%20Chapter%201.mp3",
-    ],
-    [
-      "Part 3 Chapter 2",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/16%20-%20Part%203%20Chapter%202.mp3",
-    ],
-    [
-      "Part 3 Chapter 3",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/17%20-%20Part%203%20Chapter%203.mp3",
-    ],
-    [
-      "Part 3 Chapter 4",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/18%20-%20Part%203%20Chapter%204.mp3",
-    ],
-    [
-      "Part 3 Chapter 5",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/19%20-%20Part%203%20Chapter%205.mp3",
-    ],
-    [
-      "Part 3 Chapter 6",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/20%20-%20Part%203%20Chapter%206.mp3",
-    ],
-    [
-      "Part 4 Chapter 1",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/21%20-%20Part%204%20Chapter%201.mp3",
-    ],
-    [
-      "Part 4 Chapter 2",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/22%20-%20Part%204%20Chapter%202.mp3",
-    ],
-    [
-      "Part 4 Chapter 3",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/23%20-%20Part%204%20Chapter%203.mp3",
-    ],
-    [
-      "Part 4 Chapter 4",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/24%20-%20Part%204%20Chapter%204.mp3",
-    ],
-    [
-      "Part 4 Chapter 5",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/25%20-%20Part%204%20Chapter%205.mp3",
-    ],
-    [
-      "Part 4 Chapter 6",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/26%20-%20Part%204%20Chapter%206.mp3",
-    ],
-    [
-      "Part 5 Chapter 1",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/27%20-%20Part%205%20Chapter%201.mp3",
-    ],
-    [
-      "Part 5 Chapter 2",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/28%20-%20Part%205%20Chapter%202.mp3",
-    ],
-    [
-      "Part 5 Chapter 3",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/29%20-%20Part%205%20Chapter%203.mp3",
-    ],
-    [
-      "Part 5 Chapter 4",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/30%20-%20Part%205%20Chapter%204.mp3",
-    ],
-    [
-      "Part 5 Chapter 5",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/31%20-%20Part%205%20Chapter%205.mp3",
-    ],
-    [
-      "Part 6 Chapter 1",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/32%20-%20Part%206%20Chapter%201.mp3",
-    ],
-    [
-      "Part 6 Chapter 2",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/33%20-%20Part%206%20Chapter%202.mp3",
-    ],
-    [
-      "Part 6 Chapter 3",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/34%20-%20Part%206%20Chapter%203.mp3",
-    ],
-    [
-      "Part 6 Chapter 4",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/35%20-%20Part%206%20Chapter%204.mp3",
-    ],
-    [
-      "Part 6 Chapter 5",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/36%20-%20Part%206%20Chapter%205.mp3",
-    ],
-    [
-      "Part 6 Chapter 6",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/37%20-%20Part%206%20Chapter%206.mp3",
-    ],
-    [
-      "Part 6 Chapter 7",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/38%20-%20Part%206%20Chapter%207.mp3",
-    ],
-    [
-      "Part 6 Chapter 8",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/39%20-%20Part%206%20Chapter%208.mp3",
-    ],
-    [
-      "Epilogue",
-      "https://audiobooks11.b-cdn.net/40ef7a4f7524e743252e208f2bece293/40%20-%20Epilogue.mp3",
-    ],
+    ['Preface', `${base}/Preface.MP3`],
+    ['Part I, Chapter 01', `${base}/Part%20I%2C%20Chapter%2001.MP3`],
+    ['Part I, Chapter 02a', `${base}/Part%20I%2C%20Chapter%2002a.MP3`],
+    ['Part I, Chapter 02b', `${base}/Part%20I%2C%20Chapter%2002b.MP3`],
+    ['Part I, Chapter 03', `${base}/Part%20I%2C%20Chapter%2003.MP3`],
+    ['Part I, Chapter 04', `${base}/Part%20I%2C%20Chapter%2004.MP3`],
+    ['Part I, Chapter 05', `${base}/Part%20I%2C%20Chapter%2005.MP3`],
+    ['Part I, Chapter 06', `${base}/Part%20I%2C%20Chapter%2006.MP3`],
+    ['Part I, Chapter 07', `${base}/Part%20I%2C%20Chapter%2007.MP3`],
+    ['Part II, Chapter 01a', `${base}/Part%20II%2C%20Chapter%2001a.MP3`],
+    ['Part II, Chapter 01b', `${base}/Part%20II%2C%20Chapter%2001b.MP3`],
+    ['Part II, Chapter 02', `${base}/Part%20II%2C%20Chapter%2002.MP3`],
+    ['Part II, Chapter 03', `${base}/Part%20II%2C%20Chapter%2003.MP3`],
+    ['Part II, Chapter 04', `${base}/Part%20II%2C%20Chapter%2004.MP3`],
+    ['Part II, Chapter 05', `${base}/Part%20II%2C%20Chapter%2005.MP3`],
+    ['Part II, Chapter 06a', `${base}/Part%20II%2C%20Chapter%2006a.MP3`],
+    ['Part II, Chapter 06b', `${base}/Part%20II%2C%20Chapter%2006b.MP3`],
+    ['Part II, Chapter 07a', `${base}/Part%20II%2C%20Chapter%2007a.MP3`],
+    ['Part II, Chapter 07b', `${base}/Part%20II%2C%20Chapter%2007b.MP3`],
+    ['Part III, Chapter 01', `${base}/Part%20III%2C%20Chapter%2001.MP3`],
+    ['Part III, Chapter 02', `${base}/Part%20III%2C%20Chapter%2002.MP3`],
+    ['Part III, Chapter 03', `${base}/Part%20III%2C%20Chapter%2003.MP3`],
+    ['Part III, Chapter 04', `${base}/Part%20III%2C%20Chapter%2004.MP3`],
+    ['Part III, Chapter 05a', `${base}/Part%20III%2C%20Chapter%2005a.MP3`],
+    ['Part III, Chapter 05b', `${base}/Part%20III%2C%20Chapter%2005b.MP3`],
+    ['Part III, Chapter 06', `${base}/Part%20III%2C%20Chapter%2006.MP3`],
+    ['Part IV, Chapter 01', `${base}/Part%20IV%2C%20Chapter%2001.MP3`],
+    ['Part IV, Chapter 02', `${base}/Part%20IV%2C%20Chapter%2002.MP3`],
+    ['Part IV, Chapter 03', `${base}/Part%20IV%2C%20Chapter%2003.MP3`],
+    ['Part IV, Chapter 04a', `${base}/Part%20IV%2C%20Chapter%2004a.MP3`],
+    ['Part IV, Chapter 04b', `${base}/Part%20IV%2C%20Chapter%2004b.MP3`],
+    ['Part IV, Chapter 05a', `${base}/Part%20IV%2C%20Chapter%2005a.MP3`],
+    ['Part IV, Chapter 05b', `${base}/Part%20IV%2C%20Chapter%2005b.MP3`],
+    ['Part IV, Chapter 06', `${base}/Part%20IV%2C%20Chapter%2006.MP3`],
+    ['Part V, Chapter 01a', `${base}/Part%20V%2C%20Chapter%2001a.MP3`],
+    ['Part V, Chapter 01b', `${base}/Part%20V%2C%20Chapter%2001b.MP3`],
+    ['Part V, Chapter 02', `${base}/Part%20V%2C%20Chapter%2002.MP3`],
+    ['Part V, Chapter 03', `${base}/Part%20V%2C%20Chapter%2003.MP3`],
+    ['Part V, Chapter 04a', `${base}/Part%20V%2C%20Chapter%2004a.MP3`],
+    ['Part V, Chapter 04b', `${base}/Part%20V%2C%20Chapter%2004b.MP3`],
+    ['Part V, Chapter 05', `${base}/Part%20V%2C%20Chapter%2005.MP3`],
+    ['Part VI, Chapter 01', `${base}/Part%20VI%2C%20Chapter%2001.MP3`],
+    ['Part VI, Chapter 02', `${base}/Part%20VI%2C%20Chapter%2002.MP3`],
+    ['Part VI, Chapter 03', `${base}/Part%20VI%2C%20Chapter%2003.MP3`],
+    ['Part VI, Chapter 04', `${base}/Part%20VI%2C%20Chapter%2004.MP3`],
+    ['Part VI, Chapter 05', `${base}/Part%20VI%2C%20Chapter%2005.MP3`],
+    ['Part VI, Chapter 06', `${base}/Part%20VI%2C%20Chapter%2006.MP3`],
+    ['Part VI, Chapter 07', `${base}/Part%20VI%2C%20Chapter%2007.MP3`],
+    ['Part VI, Chapter 08', `${base}/Part%20VI%2C%20Chapter%2008.MP3`],
+    ['Epilogue, Chapter 01', `${base}/Epilogue%2C%20Chapter%2001.MP3`],
+    ['Epilogue, Chapter 02', `${base}/Epilogue%2C%20Chapter%2002.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -4509,83 +4071,83 @@ function robinsonCrusoeChapters(): Chapter[] {
   const bookId = 'robinson-crusoe'
   const items: Array<[string, string]> = [
     [
-      "Chapter 1 – Start in Life",
+      "Chapter 1 â€“ Start in Life",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%201%20%E2%80%93%20Start%20in%20Life.mp3",
     ],
     [
-      "Chapter 2 – Slavery and Escape",
+      "Chapter 2 â€“ Slavery and Escape",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%202%20%E2%80%93%20Slavery%20and%20Escape.mp3",
     ],
     [
-      "Chapter 3 – Wrecked on a Desert Island",
+      "Chapter 3 â€“ Wrecked on a Desert Island",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%203%20%E2%80%93%20Wrecked%20on%20a%20Desert%20Island.mp3",
     ],
     [
-      "Chapter 4 – First Weeks on the Island",
+      "Chapter 4 â€“ First Weeks on the Island",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%204%20%E2%80%93%20First%20Weeks%20on%20the%20Island.mp3",
     ],
     [
-      "Chapter 5 – Builds a House",
+      "Chapter 5 â€“ Builds a House",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%205%20%E2%80%93%20Builds%20a%20House.mp3",
     ],
     [
-      "Chapter 6 – Ill and Conscience Stricken",
+      "Chapter 6 â€“ Ill and Conscience Stricken",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%206%20%E2%80%93%20Ill%20and%20Conscience%20Stricken.mp3",
     ],
     [
-      "Chapter 7 – Agricultural Experience",
+      "Chapter 7 â€“ Agricultural Experience",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%207%20%E2%80%93%20Agricultural%20Experience.mp3",
     ],
     [
-      "Chapter 8 – Surveys his Position",
+      "Chapter 8 â€“ Surveys his Position",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%208%20%E2%80%93%20Surveys%20his%20Position.mp3",
     ],
     [
-      "Chapter 9 – A Boat",
+      "Chapter 9 â€“ A Boat",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%209%20%E2%80%93%20A%20Boat.mp3",
     ],
     [
-      "Chapter 10 – Tames Goats",
+      "Chapter 10 â€“ Tames Goats",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2010%20%E2%80%93%20Tames%20Goats.mp3",
     ],
     [
-      "Chapter 11 – Finds Print of Mans Foot on the Sand",
+      "Chapter 11 â€“ Finds Print of Mans Foot on the Sand",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2011%20%E2%80%93%20Finds%20Print%20of%20Mans%20Foot%20on%20the%20Sand.mp3",
     ],
     [
-      "Chapter 12 – The Cave Retreat",
+      "Chapter 12 â€“ The Cave Retreat",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2012%20%E2%80%93%20The%20Cave%20Retreat.mp3",
     ],
     [
-      "Chapter 13 – Wreck of a Spanish Ship",
+      "Chapter 13 â€“ Wreck of a Spanish Ship",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2013%20%E2%80%93%20Wreck%20of%20a%20Spanish%20Ship.mp3",
     ],
     [
-      "Chapter 14 – A Dream Realised",
+      "Chapter 14 â€“ A Dream Realised",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2014%20%E2%80%93%20A%20Dream%20Realised.mp3",
     ],
     [
-      "Chapter 15 – Friday's Education",
-      "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2015%20%E2%80%93%20Friday’s%20Education.mp3",
+      "Chapter 15 â€“ Friday's Education",
+      "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2015%20%E2%80%93%20Fridayâ€™s%20Education.mp3",
     ],
     [
-      "Chapter 16 – Rescue of Prisoners from Cannibals",
+      "Chapter 16 â€“ Rescue of Prisoners from Cannibals",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2016%20%E2%80%93%20Rescue%20of%20Prisoners%20from%20Cannibals.mp3",
     ],
     [
-      "Chapter 17 – Visit of Mutineers",
+      "Chapter 17 â€“ Visit of Mutineers",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2017%20%E2%80%93%20Visit%20of%20Mutineers.mp3",
     ],
     [
-      "Chapter 18 – The Ship Recovered",
+      "Chapter 18 â€“ The Ship Recovered",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2018%20%E2%80%93%20The%20Ship%20Recovered.mp3",
     ],
     [
-      "Chapter 19 – Return to England",
+      "Chapter 19 â€“ Return to England",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2019%20%E2%80%93%20Return%20to%20England.mp3",
     ],
     [
-      "Chapter 20 – Fight Between Friday and a Bear",
+      "Chapter 20 â€“ Fight Between Friday and a Bear",
       "https://audiobooks11.b-cdn.net/41a124e9f0d4aef119e97551b4bc5ac4/Chapter%2020%20%E2%80%93%20Fight%20Between%20Friday%20and%20a%20Bear.mp3",
     ],
   ]
@@ -5547,31 +5109,14 @@ function oddWomenChapters(): Chapter[] {
 
 function midsummerNightsDreamChapters(): Chapter[] {
   const bookId = 'midsummer-nights-dream'
+  const base = "https://Tushar.b-cdn.net/A%20Midsummer%20Night's%20Dream"
   const items: Array<[string, string]> = [
-    [
-      "Dramatis Personae",
-      "https://audiobooks11.b-cdn.net/4b292c59e975f516447861ac4c4e3dfb/Dramatis%20Personae.mp3",
-    ],
-    [
-      "Act I",
-      "https://audiobooks11.b-cdn.net/4b292c59e975f516447861ac4c4e3dfb/Act%20I.mp3",
-    ],
-    [
-      "Act II",
-      "https://audiobooks11.b-cdn.net/4b292c59e975f516447861ac4c4e3dfb/Act%20II.mp3",
-    ],
-    [
-      "Act III",
-      "https://audiobooks11.b-cdn.net/4b292c59e975f516447861ac4c4e3dfb/Act%20III.mp3",
-    ],
-    [
-      "Act IV",
-      "https://audiobooks11.b-cdn.net/4b292c59e975f516447861ac4c4e3dfb/Act%20IV.mp3",
-    ],
-    [
-      "Act V",
-      "https://audiobooks11.b-cdn.net/4b292c59e975f516447861ac4c4e3dfb/Act%20V.mp3",
-    ],
+    ['Dramatis Personae', `${base}/Dramatis%20Personae.MP3`],
+    ['Act I', `${base}/Act%20I.MP3`],
+    ['Act II', `${base}/Act%20II.MP3`],
+    ['Act III', `${base}/Act%20III.MP3`],
+    ['Act IV', `${base}/Act%20IV.MP3`],
+    ['Act V', `${base}/Act%20V.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -5579,85 +5124,85 @@ function midsummerNightsDreamChapters(): Chapter[] {
   )
 }
 
-function bhagavadGitaChapters(): Chapter[] {
-  const bookId = 'bhagavad-gita'
+function aLittlePrincessChapters(): Chapter[] {
+  const bookId = 'a-little-princess'
+  const base = 'https://Tushar.b-cdn.net/A%20Little%20Princess'
   const items: Array<[string, string]> = [
-    [
-      "Introduction",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Introduction.mp3",
-    ],
-    [
-      "Chapter 1 — Of the Distress of Arjuna",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%201_%20Of%20the%20Distress%20of%20Arjuna.mp3",
-    ],
-    [
-      "Chapter 2 — Of Doctrines",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%202_%20Of%20Doctrines.mp3",
-    ],
-    [
-      "Chapter 3 — Virtue in Work",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%203_%20Virtue%20in%20Work.mp3",
-    ],
-    [
-      "Chapter 4 — Of the Religion of Knowledge",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%204_%20Of%20the%20Religion%20of%20Knowledge.mp3",
-    ],
-    [
-      "Chapter 5 — Of Religion by Renouncing Fruit of Works",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%205_%20Of%20Religion%20by%20Renouncing%20Fruit%20of%20Works.mp3",
-    ],
-    [
-      "Chapter 6 — Of Religion of Self-Restraint",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%206_%20Of%20Religion%20of%20Self-Restraint.mp3",
-    ],
-    [
-      "Chapter 7 — Of Religion by Discernment",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%207_%20Of%20Religion%20by%20Discernment.mp3",
-    ],
-    [
-      "Chapter 8 — Of Religion by Devotion to the One Supreme...",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%208_%20Of%20Religion%20by%20Devotion%20to%20the%20One%20Supre....mp3",
-    ],
-    [
-      "Chapter 9 — Of Religion by the Kingly Knowledge and...",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%209_%20Of%20Religion%20by%20the%20Kingly%20Knowledge%20and%20....mp3",
-    ],
-    [
-      "Chapter 10 — Of Religion by the Heavenly Perfections",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2010_%20Of%20Religion%20by%20the%20Heavenly%20Perfections.mp3",
-    ],
-    [
-      "Chapter 11 — Of the Manifesting of the One and...",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2011_%20Of%20the%20Manifesting%20of%20the%20One%20an....mp3",
-    ],
-    [
-      "Chapter 12 — Of the Religion of Faith",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2012_%20Of%20the%20Religion%20of%20Faith.mp3",
-    ],
-    [
-      "Chapter 13 — Of Religion by Separation of Matter and...",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2013_%20Of%20Religion%20by%20Separation%20of%20Matter%20and%20....mp3",
-    ],
-    [
-      "Chapter 14 — Of Religion by Separation from the Qualities...",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2014_%20Of%20Religion%20by%20Separation%20from%20the%20Qualit....mp3",
-    ],
-    [
-      "Chapter 15 — Of Religion by Attaining the Supreme",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2015_%20Of%20Religion%20by%20Attaining%20the%20Supreme.mp3",
-    ],
-    [
-      "Chapter 16 — Of the Separateness of the Divine...",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2016_%20Of%20the%20Separateness%20of%20the%20Divin....mp3",
-    ],
-    [
-      "Chapter 17 — Of Religion by the Threefold Kinds of Faith",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2017_%20Of%20Religion%20by%20the%20Threefold%20Kinds%20of%20Faith.mp3",
-    ],
-    [
-      "Chapter 18 — Of Religion by Deliverance and Renunciation...",
-      "https://audiobooks11.b-cdn.net/4ce8d082b484700855caaafb5205b06a/Chapter%2018_%20Of%20Religion%20by%20Deliverance%20and%20Renuncia....mp3",
-    ],
+    ['Chapter 1 - Sara', `${base}/Chapter%201%20-%20Sara.MP3`],
+    ['Chapter 2 - A French Lesson', `${base}/Chapter%202%20-%20A%20French%20Lesson.MP3`],
+    ['Chapter 3 - Ermengarde', `${base}/Chapter%203%20-%20Ermengarde.MP3`],
+    ['Chapter 4 - Lottie', `${base}/Chapter%204%20-%20Lottie.MP3`],
+    ['Chapter 5 - Becky', `${base}/Chapter%205%20-%20Becky.MP3`],
+    ['Chapter 6 - The Diamond Mines', `${base}/Chapter%206%20-%20The%20Diamond%20Mines.MP3`],
+    ['Chapter 7 - The Diamond Mines Again', `${base}/Chapter%207%20-%20The%20Diamond%20Mines%20Again.MP3`],
+    ['Chapter 8 - In the Attic', `${base}/Chapter%208%20-%20In%20the%20Attic.MP3`],
+    ['Chapter 9 - Melchisedec', `${base}/Chapter%209%20-%20Melchisedec.MP3`],
+    ['Chapter 10 - The Indian Gentleman', `${base}/Chapter%2010%20-%20The%20Indian%20Gentleman.MP3`],
+    ['Chapter 11 - Ram Dass', `${base}/Chapter%2011%20-%20Ram%20Dass.MP3`],
+    ['Chapter 12 - The Other Side of the Wall', `${base}/Chapter%2012%20-%20The%20Other%20Side%20of%20the%20Wall.MP3`],
+    ['Chapter 13 - One of the Populace', `${base}/Chapter%2013%20-%20One%20of%20the%20Populace.MP3`],
+    ['Chapter 14 - What Melchisedec Heard and S....', `${base}/Chapter%2014%20-%20What%20Melchisedec%20Heard%20and%20S....MP3`],
+    ['Chapter 15 - The Magic', `${base}/Chapter%2015%20-%20The%20Magic.MP3`],
+    ['Chapter 16 - The Visitor', `${base}/Chapter%2016%20-%20The%20Visitor.MP3`],
+    ['Chapter 17 - "It is the Child!"', `${base}/Chapter%2017%20-%20_It%20is%20the%20Child!_.MP3`],
+    ['Chapter 18 - "I Tried Not to Be"', `${base}/Chapter%2018%20-%20_I%20Tried%20Not%20to%20Be_.MP3`],
+    ['Chapter 19 - Anne', `${base}/Chapter%2019%20-%20Anne.MP3`],
+  ]
+
+  return items.map(([title, audio], index) =>
+    chapter(bookId, index + 1, title, audio),
+  )
+}
+
+function taleOfTwoCitiesChapters(): Chapter[] {
+  const bookId = 'tale-of-two-cities'
+  const base = 'https://Tushar.b-cdn.net/A%20Tale%20of%20Two%20Cities'
+  const items: Array<[string, string]> = [
+    ['I.I: The Period', `${base}/I.I_%20The%20Period.MP3`],
+    ['I.II: The Mail', `${base}/I.II_%20The%20Mail.MP3`],
+    ['I.III: The Night Shadows', `${base}/I.III_%20The%20Night%20Shadows.MP3`],
+    ['I.IV: The Preparation', `${base}/I.IV_%20The%20Preparation.MP3`],
+    ['I.V: The Wineshop', `${base}/I.V_%20The%20Wineshop.MP3`],
+    ['I.VI: The Shoemaker', `${base}/I.VI_%20The%20Shoemaker.MP3`],
+    ['II.I: Five Years Later', `${base}/II.I_%20Five%20Years%20Later.MP3`],
+    ['II.II: A Sight', `${base}/II.II_%20A%20Sight.MP3`],
+    ['II.III: A Disappointment', `${base}/II.III_%20A%20Disappointment.MP3`],
+    ['II.IV: Congratulatory', `${base}/II.IV_%20Congratulatory.MP3`],
+    ['II.V: The Jackal', `${base}/II.V_%20The%20Jackal.MP3`],
+    ['II.VI: Hundreds of People', `${base}/II.VI_%20Hundreds%20of%20People.MP3`],
+    ['II.VII: Monseigneur in Town', `${base}/II.VII_%20Monseigneur%20in%20Town.MP3`],
+    ['II.VIII: Monseigneur in the Country', `${base}/II.VIII_%20Monseigneur%20in%20the%20Country.MP3`],
+    ["II.IX: The Gorgon's Head", `${base}/II.IX_%20The%20Gorgon's%20Head.MP3`],
+    ['II.X: Two Promises', `${base}/II.X_%20Two%20Promises.MP3`],
+    ['II.XI: A Companion Picture', `${base}/II.XI_%20A%20Companion%20Picture.MP3`],
+    ['II.XII: The Fellow of Delicacy', `${base}/II.XII_%20The%20Fellow%20of%20Delicacy.MP3`],
+    ['II.XIII: The Fellow of no Delicacy', `${base}/II.XIII_%20The%20Fellow%20of%20no%20Delicacy.MP3`],
+    ['II.XIV: The Honest Tradesman', `${base}/II.XIV_%20The%20Honest%20Tradesman.MP3`],
+    ['II.XV: Knitting', `${base}/II.XV_%20Knitting.MP3`],
+    ['II.XVI: Still Knitting', `${base}/II.XVI_%20Still%20Knitting.MP3`],
+    ['II.XVII: One Night', `${base}/II.XVII_%20One%20Night.MP3`],
+    ['II.XVIII: Nine Days', `${base}/II.XVIII_%20Nine%20Days.MP3`],
+    ['II.XIX: An Opinion', `${base}/II.XIX_%20An%20Opinion.MP3`],
+    ['II.XX: A Plea', `${base}/II.XX_%20A%20Plea.MP3`],
+    ['II.XXI: Echoing Footsteps', `${base}/II.XXI_%20Echoing%20Footsteps.MP3`],
+    ['II.XXII: The Sea Still Rises', `${base}/II.XXII_%20The%20Sea%20Still%20Rises.MP3`],
+    ['II.XXIII: Fire Rises', `${base}/II.XXIII_%20Fire%20Rises.MP3`],
+    ['II.XXIV: Drawn to the Loadstone Rock', `${base}/II.XXIV_%20Drawn%20to%20the%20Loadstone%20Rock.MP3`],
+    ['III.I: In Secret', `${base}/III.I_%20In%20Secret.MP3`],
+    ['III.II: The Grindstone', `${base}/III.II_%20The%20Grindstone.MP3`],
+    ['III.III: The Shadow', `${base}/III.III_%20The%20Shadow.MP3`],
+    ['III.IV: Calm in Storm', `${base}/III.IV_%20Calm%20in%20Storm.MP3`],
+    ['III.V: The Woodsawyer', `${base}/III.V_%20The%20Woodsawyer.MP3`],
+    ['III.VI: Triumph', `${base}/III.VI_%20Triumph.MP3`],
+    ['III.VII: A Knock at the Door', `${base}/III.VII_%20A%20Knock%20at%20the%20Door.MP3`],
+    ['III.VIII: A Hand at Cards', `${base}/III.VIII_%20A%20Hand%20at%20Cards.MP3`],
+    ['III.IX: The Game Made', `${base}/III.IX_%20The%20Game%20Made.MP3`],
+    ['III.X: The Substance of the Shadow', `${base}/III.X_%20The%20Substance%20of%20the%20Shadow.MP3`],
+    ['III.XI: Dusk', `${base}/III.XI_%20Dusk.MP3`],
+    ['III.XII: Darkness', `${base}/III.XII_%20Darkness.MP3`],
+    ['III.XIII: Fiftytwo', `${base}/III.XIII_%20Fiftytwo.MP3`],
+    ['III.XIV: The Knitting Done', `${base}/1016III.XIV_%20The%20Knitting%20Done.MP3`],
+    ['III.XV: The Footsteps Die Out For Ever', `${base}/III.XV_%20The%20Footsteps%20Die%20Out%20For%20Ever.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -5667,62 +5212,26 @@ function bhagavadGitaChapters(): Chapter[] {
 
 function widdershinsChapters(): Chapter[] {
   const bookId = 'widdershins'
+  const base = 'https://Tushar.b-cdn.net/Widdershins'
   const items: Array<[string, string]> = [
-    [
-      "Section 01 — The Beckoning Fair One, Parts...",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/01%20--%20Section%2001,%20The%20Beckoning%20Fair%20One,%20Parts....mp3",
-    ],
-    [
-      "Section 02 — The Beckoning Fair One, Parts...",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/02%20--%20Section%2002,%20The%20Beckoning%20Fair%20One,%20Parts....mp3",
-    ],
-    [
-      "Section 03 — The Beckoning Fair One, Parts...",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/03%20--%20Section%2003,%20The%20Beckoning%20Fair%20One,%20Parts....mp3",
-    ],
-    [
-      "Section 04 — Phantas",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/04%20--%20Section%2004,%20Phantas.mp3",
-    ],
-    [
-      "Section 05 — Rooum",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/05%20--%20Section%2005,%20Rooum.mp3",
-    ],
-    [
-      "Section 06 — Benlian",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/06%20--%20Section%2006,%20Benlian.mp3",
-    ],
-    [
-      "Section 07 — Io",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/07%20--%20Section%2007,%20Io.mp3",
-    ],
-    [
-      "Section 08 — The Accident",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/08%20--%20Section%2008,%20The%20Accident.mp3",
-    ],
-    [
-      "Section 09 — The Cigarette Case",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/09%20--%20Section%2009,%20The%20Cigarette%20Case.mp3",
-    ],
-    [
-      "Section 10 — The Rocker",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/10%20--%20Section%2010,%20The%20Rocker.mp3",
-    ],
-    [
-      "Section 11 — Hic Jacet, Introduction–Part III",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/11%20--%20Section%2011,%20Hic%20Jacet,%20Introduction-Part%20III.mp3",
-    ],
-    [
-      "Section 12 — Hic Jacet, Parts IV–VI",
-      "https://audiobooks11.b-cdn.net/4e994ea4d4c565efed733cacf740df3/12%20--%20Section%2012,%20Hic%20Jacet,%20Parts%20IV-VI.mp3",
-    ],
+    ['Section 01, The Beckoning Fair One, Parts...',    `${base}/01%20--%20Section%2001%2C%20The%20Beckoning%20Fair%20One%2C%20Parts.MP3`],
+    ['Section 02, The Beckoning Fair One, Parts...',    `${base}/02%20--%20Section%2002%2C%20The%20Beckoning%20Fair%20One%2C%20Parts....MP3`],
+    ['Section 03, The Beckoning Fair One, Parts...',    `${base}/03%20--%20Section%2003%2C%20The%20Beckoning%20Fair%20One%2C%20Parts....MP3`],
+    ['Section 04, Phantas',                             `${base}/04%20--%20Section%2004%2C%20Phantas.MP3`],
+    ['Section 05, Rooum',                               `${base}/05%20--%20Section%2005%2C%20Rooum.MP3`],
+    ['Section 06, Benlian',                             `${base}/06%20--%20Section%2006%2C%20Benlian.MP3`],
+    ['Section 07, Io',                                  `${base}/07%20--%20Section%2007%2C%20Io.MP3`],
+    ['Section 08, The Accident',                        `${base}/08%20--%20Section%2008%2C%20The%20Accident.MP3`],
+    ['Section 09, The Cigarette Case',                  `${base}/09%20--%20Section%2009%2C%20The%20Cigarette%20Case.MP3`],
+    ['Section 10, The Rocker',                          `${base}/10%20--%20Section%2010%2C%20The%20Rocker.MP3`],
+    ['Section 11, Hic Jacet, Introduction-Part III',    `${base}/11%20--%20Section%2011%2C%20Hic%20Jacet%2C%20Introduction-Part%20III.MP3`],
+    ['Section 12, Hic Jacet, Parts IV-VI',              `${base}/12%20--%20Section%2012%2C%20Hic%20Jacet%2C%20Parts%20IV-VI.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function gameOfLifeChapters(): Chapter[] {
   const bookId = 'game-of-life'
   const items: Array<[string, string]> = [
@@ -5781,67 +5290,67 @@ function whiteNightsChapters(): Chapter[] {
   const bookId = 'white-nights'
   const items: Array<[string, string]> = [
     [
-      "White Nights — Part 1",
+      "White Nights â€” Part 1",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/01%20-%20White%20Nights,%20A%20Sentimental%20Story%20from%20th....mp3",
     ],
     [
-      "White Nights — Part 2",
+      "White Nights â€” Part 2",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/02%20-%20White%20Nights,%20A%20Sentimental%20Story%20from%20th....mp3",
     ],
     [
-      "White Nights — Part 3",
+      "White Nights â€” Part 3",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/03%20-%20White%20Nights,%20A%20Sentimental%20Story%20from%20th....mp3",
     ],
     [
-      "White Nights — Part 4",
+      "White Nights â€” Part 4",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/04%20-%20White%20Nights,%20A%20Sentimental%20Story%20from%20th....mp3",
     ],
     [
-      "White Nights — Part 5",
+      "White Nights â€” Part 5",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/05%20-%20White%20Nights,%20A%20Sentimental%20Story%20from%20th....mp3",
     ],
     [
-      "Notes from Underground, Part I — 1",
+      "Notes from Underground, Part I â€” 1",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/06%20-%20Notes%20from%20Underground,%20Part%20I.%20Unde....mp3",
     ],
     [
-      "Notes from Underground, Part I — 2",
+      "Notes from Underground, Part I â€” 2",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/07%20-%20Notes%20from%20Underground,%20Part%20I.%20Unde....mp3",
     ],
     [
-      "Notes from Underground, Part I — 3",
+      "Notes from Underground, Part I â€” 3",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/08%20-%20Notes%20from%20Underground,%20Part%20I.%20Unde....mp3",
     ],
     [
-      "Notes from Underground, Part I — 4",
+      "Notes from Underground, Part I â€” 4",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/09%20-%20Notes%20from%20Underground,%20Part%20I.%20Unde....mp3",
     ],
     [
-      "Notes from Underground, Part II — 1",
+      "Notes from Underground, Part II â€” 1",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/10%20-%20Notes%20from%20Underground,%20Part%20II.%20A%20Pr....mp3",
     ],
     [
-      "Notes from Underground, Part II — 2",
+      "Notes from Underground, Part II â€” 2",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/11%20-%20Notes%20from%20Underground,%20Part%20II.%20A%20Pr....mp3",
     ],
     [
-      "Notes from Underground, Part II — 3",
+      "Notes from Underground, Part II â€” 3",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/12%20-%20Notes%20from%20Underground,%20Part%20II.%20A%20Pr....mp3",
     ],
     [
-      "Notes from Underground, Part II — 4",
+      "Notes from Underground, Part II â€” 4",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/13%20-%20Notes%20from%20Underground,%20Part%20II.%20A%20Pr....mp3",
     ],
     [
-      "Notes from Underground, Part II — 5",
+      "Notes from Underground, Part II â€” 5",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/14%20-%20Notes%20from%20Underground,%20Part%20II.%20A%20Pr....mp3",
     ],
     [
-      "Notes from Underground, Part II — 6",
+      "Notes from Underground, Part II â€” 6",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/15%20-%20Notes%20from%20Underground,%20Part%20II.%20A%20Pr....mp3",
     ],
     [
-      "Notes from Underground, Part II — 7",
+      "Notes from Underground, Part II â€” 7",
       "https://audiobooks11.b-cdn.net/54272bb2b2839a3e2c1c4328af4b0871/16%20-%20Notes%20from%20Underground,%20Part%20II.%20A%20Pr....mp3",
     ],
     [
@@ -6279,435 +5788,130 @@ function diaryOfANobodyChapters(): Chapter[] {
 
 function sonnetsFromThePortugueseChapters(): Chapter[] {
   const bookId = 'sonnets-from-the-portuguese'
+  const base = 'https://Tushar.b-cdn.net/Sonnets%20from%20the%20Portugese'
   const items: Array<[string, string]> = [
-    [
-      "I thought once how Theocritus had sung",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/1%20I%20thought%20once%20how%20Theocritus%20had%20sung.mp3",
-    ],
-    [
-      "But only three in all God's universe",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/2%20But%20only%20three%20in%20all%20God’s%20universe.mp3",
-    ],
-    [
-      "Unlike are we, unlike, o princely heart",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/3%20Unlike%20are%20we,%20unlike,%20o%20princely%20heart.mp3",
-    ],
-    [
-      "Thou hast thy calling to some palace floor",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/4%20Thou%20hast%20thy%20calling%20to%20some%20palace%20floor.mp3",
-    ],
-    [
-      "I lift my heavy heart up solemnly",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/5%20I%20lift%20my%20heavy%20heart%20up%20solemnly.mp3",
-    ],
-    [
-      "Go from me. Yet I feel that I shall stand",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/6%20Go%20from%20me.%20Yet%20I%20feel%20that%20I%20shall%20stand.mp3",
-    ],
-    [
-      "The face of all the world is changed, I think",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/7%20The%20face%20of%20all%20the%20world%20is%20changed,%20I%20think.mp3",
-    ],
-    [
-      "What can I give thee back, O liberal",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/8%20What%20can%20I%20give%20thee%20back,%20O%20liberal.mp3",
-    ],
-    [
-      "Can it be right to give what I can give?",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/9%20Can%20it%20be%20right%20to%20give%20what%20I%20can%20give_.mp3",
-    ],
-    [
-      "Yet, love, mere love, is beautiful enough",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/10%20Yet,%20love,%20mere%20love,%20is%20beautiful%20enough.mp3",
-    ],
-    [
-      "And therefore if to love can be desert",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/11%20And%20therefore%20if%20to%20love%20can%20be%20desert.mp3",
-    ],
-    [
-      "Indeed this very love which is my boast",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/12%20Indeed%20this%20very%20love%20which%20is%20my%20boast.mp3",
-    ],
-    [
-      "And wilt thou have me fashion into speech",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/13%20And%20wilt%20thou%20have%20me%20fashion%20into%20speech.mp3",
-    ],
-    [
-      "If thou must love me, let it be for nought",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/14%20If%20thou%20must%20love%20me,%20let%20it%20be%20for%20nought.mp3",
-    ],
-    [
-      "Accuse me not, beseech thee, that I wear",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/15%20Accuse%20me%20not,%20beseech%20thee,%20that%20I%20wear.mp3",
-    ],
-    [
-      "And yet, because thou overcomest so",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/16%20And%20yet,%20because%20thou%20overcomest%20so.mp3",
-    ],
-    [
-      "My poet, thou canst touch on all the notes",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/17%20My%20poet,%20thou%20canst%20touch%20on%20all%20the%20notes.mp3",
-    ],
-    [
-      "I never gave a lock of hair away",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/18%20I%20never%20gave%20a%20lock%20of%20hair%20away.mp3",
-    ],
-    [
-      "The soul's Rialto hath its merchandise",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/19%20The%20soul’s%20Rialto%20hath%20its%20merchandise.mp3",
-    ],
-    [
-      "Beloved, my beloved, when I think",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/20%20Beloved,%20my%20beloved,%20when%20I%20think.mp3",
-    ],
-    [
-      "Say over again, and yet once over again",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/21%20Say%20over%20again,%20and%20yet%20once%20over%20again.mp3",
-    ],
-    [
-      "When our two souls stand up erect and strong",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/22%20When%20our%20two%20souls%20stand%20up%20erect%20and%20strong.mp3",
-    ],
-    [
-      "Is it indeed so? If I lay here dead",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/23%20Is%20it%20indeed%20so_%20If%20I%20lay%20here%20dead.mp3",
-    ],
-    [
-      "Let the world's sharpness, like a clasping knife",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/24%20Let%20the%20world’s%20sharpness,%20like%20a%20clasping%20knife.mp3",
-    ],
-    [
-      "A heavy heart, Beloved, have I borne",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/25%20A%20heavy%20heart,%20Beloved,%20have%20I%20borne.mp3",
-    ],
-    [
-      "I lived with visions for my company",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/26%20I%20lived%20with%20visions%20for%20my%20company.mp3",
-    ],
-    [
-      "My own Beloved, who has lifted me",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/27%20My%20own%20Beloved,%20who%20has%20lifted%20me.mp3",
-    ],
-    [
-      "My letters! all dead paper, mute and white!",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/28%20My%20letters!%20all%20dead%20paper,%20mute%20and%20white!.mp3",
-    ],
-    [
-      "I think of thee!—my thoughts do twine and bud",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/29%20I%20think%20of%20thee!–my%20thoughts%20do%20twine%20and%20bud.mp3",
-    ],
-    [
-      "I see thine image through my tears tonight",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/30%20I%20see%20thine%20image%20through%20my%20tears%20tonight.mp3",
-    ],
-    [
-      "Thou comest! All is said without a word",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/31%20Thou%20comest!%20All%20is%20said%20without%20a%20word.mp3",
-    ],
-    [
-      "The first time that the sun rose on thine oath",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/32%20The%20first%20time%20that%20the%20sun%20rose%20on%20thine%20oath.mp3",
-    ],
-    [
-      "Yes, call me by my pet-name! Let me hear",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/33%20Yes,%20call%20me%20by%20my%20pet-name!%20Let%20me%20hear.mp3",
-    ],
-    [
-      "With the same heart, I said, I'll answer thee",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/34%20With%20the%20same%20heart,%20I%20said,%20I’ll%20answer%20thee.mp3",
-    ],
-    [
-      "If I leave all for thee, wilt thou exchange",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/35%20If%20I%20leave%20all%20for%20thee,%20wilt%20thou%20exchange.mp3",
-    ],
-    [
-      "When we first met and loved, I did not build",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/36%20When%20we%20first%20met%20and%20loved,%20I%20did%20not%20build.mp3",
-    ],
-    [
-      "Pardon, oh, pardon that my soul should make",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/37%20Pardon,%20oh,%20pardon%20that%20my%20soul%20should%20make.mp3",
-    ],
-    [
-      "First time he kissed me, he but only kissed",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/38%20First%20time%20he%20kissed%20me,%20he%20but%20only%20kissed.mp3",
-    ],
-    [
-      "Because thou hast the power and own'st the grace",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/39%20Because%20thou%20hast%20the%20power%20and%20own’st%20the%20grace.mp3",
-    ],
-    [
-      "Oh yes! they love all through this world of ours!",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/40%20Oh%20yes!%20they%20love%20all%20through%20this%20world%20of%20ours!.mp3",
-    ],
-    [
-      "I thank all who have loved me in their hearts",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/41%20I%20thank%20all%20who%20have%20loved%20me%20in%20their%20hearts.mp3",
-    ],
-    [
-      "My future will not copy fair my past",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/42%20My%20future%20will%20not%20copy%20fair%20my%20past.mp3",
-    ],
-    [
-      "How do I love thee? Let me count the ways",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/43%20How%20do%20I%20love%20thee_%20Let%20me%20count%20the%20ways.mp3",
-    ],
-    [
-      "Beloved, thou hast brought me many flowers",
-      "https://audiobooks11.b-cdn.net/5b81fc17395c843511404e0b74547826/44%20Beloved,%20thou%20hast%20brought%20me%20many%20flowers.mp3",
-    ],
+    ['I thought once how Theocritus had sung',        `${base}/1%20I%20thought%20once%20how%20Theocritus%20had%20sung.MP3`],
+    ["But only three in all God's universe",          `${base}/2%20But%20only%20three%20in%20all%20God%E2%80%99s%20universe.MP3`],
+    ['Unlike are we, unlike, o princely heart',       `${base}/3%20Unlike%20are%20we%2C%20unlike%2C%20o%20princely%20heart.MP3`],
+    ['Thou hast thy calling to some palace floor',    `${base}/4%20Thou%20hast%20thy%20calling%20to%20some%20palace%20floor.MP3`],
+    ['I lift my heavy heart up solemnly',             `${base}/5%20I%20lift%20my%20heavy%20heart%20up%20solemnly.MP3`],
+    ['Go from me. Yet I feel that I shall stand',     `${base}/6%20Go%20from%20me.%20Yet%20I%20feel%20that%20I%20shall%20stand.MP3`],
+    ['The face of all the world is changed, I think', `${base}/7%20The%20face%20of%20all%20the%20world%20is%20changed%2C%20I%20think.MP3`],
+    ['What can I give thee back, O liberal',          `${base}/8%20What%20can%20I%20give%20thee%20back%2C%20O%20liberal.MP3`],
+    ['Can it be right to give what I can give_',      `${base}/9%20Can%20it%20be%20right%20to%20give%20what%20I%20can%20give_.MP3`],
+    ['Yet, love, mere love, is beautiful enough',     `${base}/10%20Yet%2C%20love%2C%20mere%20love%2C%20is%20beautiful%20enough.MP3`],
+    ['And therefore if to love can be desert',        `${base}/11%20And%20therefore%20if%20to%20love%20can%20be%20desert.MP3`],
+    ['Indeed this very love which is my boast',       `${base}/12%20Indeed%20this%20very%20love%20which%20is%20my%20boast.MP3`],
+    ['And wilt thou have me fashion into speech',     `${base}/13%20And%20wilt%20thou%20have%20me%20fashion%20into%20speech.MP3`],
+    ['If thou must love me, let it be for nought',    `${base}/14%20If%20thou%20must%20love%20me%2C%20let%20it%20be%20for%20nought.MP3`],
+    ['Accuse me not, beseech thee, that I wear',      `${base}/15%20Accuse%20me%20not%2C%20beseech%20thee%2C%20that%20I%20wear.MP3`],
+    ['And yet, because thou overcomest so',           `${base}/16%20And%20yet%2C%20because%20thou%20overcomest%20so.MP3`],
+    ['My poet, thou canst touch on all the notes',    `${base}/17%20My%20poet%2C%20thou%20canst%20touch%20on%20all%20the%20notes.MP3`],
+    ['I never gave a lock of hair away',              `${base}/18%20I%20never%20gave%20a%20lock%20of%20hair%20away.MP3`],
+    ["The soul's Rialto hath its merchandise",        `${base}/19%20The%20soul%E2%80%99s%20Rialto%20hath%20its%20merchandise.MP3`],
+    ['Beloved, my beloved, when I think',             `${base}/20%20Beloved%2C%20my%20beloved%2C%20when%20I%20think.MP3`],
+    ['Say over again, and yet once over again',       `${base}/21%20Say%20over%20again%2C%20and%20yet%20once%20over%20again.MP3`],
+    ['When our two souls stand up erect and strong',  `${base}/22%20When%20our%20two%20souls%20stand%20up%20erect%20and%20strong.MP3`],
+    ['Is it indeed so_ If I lay here dead',           `${base}/23%20Is%20it%20indeed%20so_%20If%20I%20lay%20here%20dead.MP3`],
+    ["Let the world's sharpness, like a clasping knif", `${base}/24%20Let%20the%20world%E2%80%99s%20sharpness%2C%20like%20a%20clasping%20knif.MP3`],
+    ['A heavy heart, Beloved, have I borne',          `${base}/25%20A%20heavy%20heart%2C%20Beloved%2C%20have%20I%20borne.MP3`],
+    ['I lived with visions for my company',           `${base}/26%20I%20lived%20with%20visions%20for%20my%20company.MP3`],
+    ['My own Beloved, who has lifted me',             `${base}/27%20My%20own%20Beloved%2C%20who%20has%20lifted%20me.MP3`],
+    ['My letters! all dead paper, mute and white!',   `${base}/28%20My%20letters!%20all%20dead%20paper%2C%20mute%20and%20white!.MP3`],
+    ['I think of thee!-my thoughts do twine and bud', `${base}/29%20I%20think%20of%20thee!%E2%80%93my%20thoughts%20do%20twine%20and%20bud.MP3`],
+    ['I see thine image through my tears tonight',    `${base}/30%20I%20see%20thine%20image%20through%20my%20tears%20tonight.MP3`],
+    ['Thou comest! All is said without a word',       `${base}/31%20Thou%20comest!%20All%20is%20said%20without%20a%20word.MP3`],
+    ['The first time that the sun rose on thine oath',`${base}/32%20The%20first%20time%20that%20the%20sun%20rose%20on%20thine%20oath.MP3`],
+    ['Yes, call me by my pet-name! Let me hear',      `${base}/33%20Yes%2C%20call%20me%20by%20my%20pet-name!%20Let%20me%20hear.MP3`],
+    ["With the same heart, I said, I'll answer thee", `${base}/34%20With%20the%20same%20heart%2C%20I%20said%2C%20I%E2%80%99ll%20answer%20thee.MP3`],
+    ['If I leave all for thee, wilt thou exchange',   `${base}/35%20If%20I%20leave%20all%20for%20thee%2C%20wilt%20thou%20exchange.MP3`],
+    ['When we first met and loved, I did not build',  `${base}/36%20When%20we%20first%20met%20and%20loved%2C%20I%20did%20not%20build.MP3`],
+    ['Pardon, oh, pardon that my soul should make',   `${base}/37%20Pardon%2C%20oh%2C%20pardon%20that%20my%20soul%20should%20make.MP3`],
+    ['First time he kissed me, he but only kissed',   `${base}/38%20First%20time%20he%20kissed%20me%2C%20he%20but%20only%20kissed.MP3`],
+    ["Because thou hast the power and own'st the grac", `${base}/39%20Because%20thou%20hast%20the%20power%20and%20own%E2%80%99st%20the%20grac.MP3`],
+    ['Oh yes! they love all through this world of our', `${base}/40%20Oh%20yes!%20they%20love%20all%20through%20this%20world%20of%20our.MP3`],
+    ['I thank all who have loved me in their hearts', `${base}/41%20I%20thank%20all%20who%20have%20loved%20me%20in%20their%20hearts.MP3`],
+    ['My future will not copy fair my past',          `${base}/42%20My%20future%20will%20not%20copy%20fair%20my%20past.MP3`],
+    ['How do I love thee_ Let me count the ways',     `${base}/43%20How%20do%20I%20love%20thee_%20Let%20me%20count%20the%20ways.MP3`],
+    ['Beloved, thou hast brought me many flowers',    `${base}/44%20Beloved%2C%20thou%20hast%20brought%20me%20many%20flowers.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function countryBeyondChapters(): Chapter[] {
-  const bookId = 'country-beyond'
+  const bookId = 'the-country-beyond'
+  const base = 'https://Tushar.b-cdn.net/The%20Country%20Beyond'
   const items: Array<[string, string]> = [
-    [
-      "Chapter 1",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%201.mp3",
-    ],
-    [
-      "Chapter 2",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%202.mp3",
-    ],
-    [
-      "Chapter 3",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%203.mp3",
-    ],
-    [
-      "Chapter 4",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%204.mp3",
-    ],
-    [
-      "Chapter 5",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%205.mp3",
-    ],
-    [
-      "Chapter 6",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%206.mp3",
-    ],
-    [
-      "Chapter 7",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%207.mp3",
-    ],
-    [
-      "Chapter 8",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%208.mp3",
-    ],
-    [
-      "Chapter 9",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%209.mp3",
-    ],
-    [
-      "Chapter 10",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2010.mp3",
-    ],
-    [
-      "Chapter 11",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2011.mp3",
-    ],
-    [
-      "Chapter 12",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2012.mp3",
-    ],
-    [
-      "Chapter 13",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2013.mp3",
-    ],
-    [
-      "Chapter 14",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2014.mp3",
-    ],
-    [
-      "Chapter 15",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2015.mp3",
-    ],
-    [
-      "Chapter 16",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2016.mp3",
-    ],
-    [
-      "Chapter 17",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2017.mp3",
-    ],
-    [
-      "Chapter 18",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2018.mp3",
-    ],
-    [
-      "Chapter 19",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2019.mp3",
-    ],
-    [
-      "Chapter 20",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2020.mp3",
-    ],
-    [
-      "Chapter 21",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2021.mp3",
-    ],
-    [
-      "Chapter 22",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2022.mp3",
-    ],
-    [
-      "Chapter 23",
-      "https://audiobooks11.b-cdn.net/5b856ac98a5025f7daa6aa9ddc856693/Chapter%2023.mp3",
-    ],
+    ['Chapter 1',  `${base}/Chapter%201.MP3`],
+    ['Chapter 2',  `${base}/Chapter%202.MP3`],
+    ['Chapter 3',  `${base}/Chapter%203.MP3`],
+    ['Chapter 4',  `${base}/Chapter%204.MP3`],
+    ['Chapter 5',  `${base}/Chapter%205.MP3`],
+    ['Chapter 6',  `${base}/Chapter%206.MP3`],
+    ['Chapter 7',  `${base}/Chapter%207.MP3`],
+    ['Chapter 8',  `${base}/Chapter%208.MP3`],
+    ['Chapter 9',  `${base}/Chapter%209.MP3`],
+    ['Chapter 10', `${base}/Chapter%2010.MP3`],
+    ['Chapter 11', `${base}/Chapter%2011.MP3`],
+    ['Chapter 12', `${base}/Chapter%2012.MP3`],
+    ['Chapter 13', `${base}/Chapter%2013.MP3`],
+    ['Chapter 14', `${base}/Chapter%2014.MP3`],
+    ['Chapter 15', `${base}/Chapter%2015.MP3`],
+    ['Chapter 16', `${base}/Chapter%2016.MP3`],
+    ['Chapter 17', `${base}/Chapter%2017.MP3`],
+    ['Chapter 18', `${base}/Chapter%2018.MP3`],
+    ['Chapter 19', `${base}/Chapter%2019.MP3`],
+    ['Chapter 20', `${base}/Chapter%2020.MP3`],
+    ['Chapter 21', `${base}/Chapter%2021.MP3`],
+    ['Chapter 22', `${base}/Chapter%2022.MP3`],
+    ['Chapter 23', `${base}/Chapter%2023.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function madameBovaryChapters(): Chapter[] {
   const bookId = 'madame-bovary'
+  const base = 'https://Tushar.b-cdn.net/Madame%20Bovary'
   const items: Array<[string, string]> = [
-    [
-      "Part I, Chapter One",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20One.mp3",
-    ],
-    [
-      "Part I, Chapter Two",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20Two.mp3",
-    ],
-    [
-      "Part I, Chapter Three",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20Three.mp3",
-    ],
-    [
-      "Part I, Chapter Four",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20Four.mp3",
-    ],
-    [
-      "Part I, Chapter Five",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20Five.mp3",
-    ],
-    [
-      "Part I, Chapter Six",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20Six.mp3",
-    ],
-    [
-      "Part I, Chapter Seven",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20Seven.mp3",
-    ],
-    [
-      "Part I, Chapter Eight",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20Eight.mp3",
-    ],
-    [
-      "Part I, Chapter Nine",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20I%2C%20Chapter%20Nine.mp3",
-    ],
-    [
-      "Part II, Chapter One",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20One.mp3",
-    ],
-    [
-      "Part II, Chapter Two",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Two.mp3",
-    ],
-    [
-      "Part II, Chapter Three",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Three.mp3",
-    ],
-    [
-      "Part II, Chapter Four",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Four.mp3",
-    ],
-    [
-      "Part II, Chapter Five",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Five.mp3",
-    ],
-    [
-      "Part II, Chapter Six",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Six.mp3",
-    ],
-    [
-      "Part II, Chapter Seven",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Seven.mp3",
-    ],
-    [
-      "Part II, Chapter Eight",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Eight.mp3",
-    ],
-    [
-      "Part II, Chapter Nine",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Nine.mp3",
-    ],
-    [
-      "Part II, Chapter Ten",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Ten.mp3",
-    ],
-    [
-      "Part II, Chapter Eleven",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Eleven.mp3",
-    ],
-    [
-      "Part II, Chapter Twelve",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Twelve.mp3",
-    ],
-    [
-      "Part II, Chapter Thirteen",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Thirteen.mp3",
-    ],
-    [
-      "Part II, Chapter Fourteen",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Fourteen.mp3",
-    ],
-    [
-      "Part II, Chapter Fifteen",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20II%2C%20Chapter%20Fifteen.mp3",
-    ],
-    [
-      "Part III, Chapter One",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20One.mp3",
-    ],
-    [
-      "Part III, Chapter Two",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Two.mp3",
-    ],
-    [
-      "Part III, Chapter Three",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Three.mp3",
-    ],
-    [
-      "Part III, Chapter Four",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Four.mp3",
-    ],
-    [
-      "Part III, Chapter Five",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Five.mp3",
-    ],
-    [
-      "Part III, Chapter Six",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Six.mp3",
-    ],
-    [
-      "Part III, Chapter Seven",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Seven.mp3",
-    ],
-    [
-      "Part III, Chapter Eight",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Eight.mp3",
-    ],
-    [
-      "Part III, Chapter Nine",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Nine.mp3",
-    ],
-    [
-      "Part III, Chapter Ten",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Ten.mp3",
-    ],
-    [
-      "Part III, Chapter Eleven",
-      "https://audiobooks11.b-cdn.net/5e04ed7f262823db051ca737b52e584d/Part%20III%2C%20Chapter%20Eleven.mp3",
-    ],
+    ['Part I, Chapter One', `${base}/Part%20I%2C%20Chapter%20One.MP3`],
+    ['Part I, Chapter Two', `${base}/Part%20I%2C%20Chapter%20Two.MP3`],
+    ['Part I, Chapter Three', `${base}/Part%20I%2C%20Chapter%20Three.MP3`],
+    ['Part I, Chapter Four', `${base}/Part%20I%2C%20Chapter%20Four.MP3`],
+    ['Part I, Chapter Five', `${base}/Part%20I%2C%20Chapter%20Five.MP3`],
+    ['Part I, Chapter Six', `${base}/Part%20I%2C%20Chapter%20Six.MP3`],
+    ['Part I, Chapter Seven', `${base}/Part%20I%2C%20Chapter%20Seven.MP3`],
+    ['Part I, Chapter Eight', `${base}/Part%20I%2C%20Chapter%20Eight.MP3`],
+    ['Part I, Chapter Nine', `${base}/Part%20I%2C%20Chapter%20Nine.MP3`],
+    ['Part II, Chapter One', `${base}/Part%20II%2C%20Chapter%20One.MP3`],
+    ['Part II, Chapter Two', `${base}/Part%20II%2C%20Chapter%20Two.MP3`],
+    ['Part II, Chapter Three', `${base}/Part%20II%2C%20Chapter%20Three.MP3`],
+    ['Part II, Chapter Four', `${base}/Part%20II%2C%20Chapter%20Four.MP3`],
+    ['Part II, Chapter Five', `${base}/Part%20II%2C%20Chapter%20Five.MP3`],
+    ['Part II, Chapter Six', `${base}/Part%20II%2C%20Chapter%20Six.MP3`],
+    ['Part II, Chapter Seven', `${base}/Part%20II%2C%20Chapter%20Seven.MP3`],
+    ['Part II, Chapter Eight', `${base}/Part%20II%2C%20Chapter%20Eight.MP3`],
+    ['Part II, Chapter Nine', `${base}/Part%20II%2C%20Chapter%20Nine.MP3`],
+    ['Part II, Chapter Ten', `${base}/Part%20II%2C%20Chapter%20Ten.MP3`],
+    ['Part II, Chapter Eleven', `${base}/Part%20II%2C%20Chapter%20Eleven.MP3`],
+    ['Part II, Chapter Twelve', `${base}/Part%20II%2C%20Chapter%20Twelve.MP3`],
+    ['Part II, Chapter Thirteen', `${base}/Part%20II%2C%20Chapter%20Thirteen.MP3`],
+    ['Part II, Chapter Fourteen', `${base}/Part%20II%2C%20Chapter%20Fourteen.MP3`],
+    ['Part II, Chapter Fifteen', `${base}/Part%20II%2C%20Chapter%20Fifteen.MP3`],
+    ['Part III, Chapter One', `${base}/Part%20III%2C%20Chapter%20One.MP3`],
+    ['Part III, Chapter Two', `${base}/Part%20III%2C%20Chapter%20Two.MP3`],
+    ['Part III, Chapter Three', `${base}/Part%20III%2C%20Chapter%20Three.MP3`],
+    ['Part III, Chapter Four', `${base}/Part%20III%2C%20Chapter%20Four.MP3`],
+    ['Part III, Chapter Five', `${base}/Part%20III%2C%20Chapter%20Five.MP3`],
+    ['Part III, Chapter Six', `${base}/Part%20III%2C%20Chapter%20Six.MP3`],
+    ['Part III, Chapter Seven', `${base}/Part%20III%2C%20Chapter%20Seven.MP3`],
+    ['Part III, Chapter Eight', `${base}/Part%20III%2C%20Chapter%20Eight.MP3`],
+    ['Part III, Chapter Nine', `${base}/Part%20III%2C%20Chapter%20Nine.MP3`],
+    ['Part III, Chapter Ten', `${base}/Part%20III%2C%20Chapter%20Ten.MP3`],
+    ['Part III, Chapter Eleven', `${base}/Part%20III%2C%20Chapter%20Eleven.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -6717,432 +5921,146 @@ function madameBovaryChapters(): Chapter[] {
 
 function brothersKaramazovChapters(): Chapter[] {
   const bookId = 'brothers-karamazov'
+  const base = 'https://Tushar.b-cdn.net/The%20Brothers%20Karamazov'
   const items: Array<[string, string]> = [
-    [
-      "Book 1 Chapter 1 - Fyodor Pavlovitch Karama",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/01%20-%20Book%201%20Chapter%201%20-%20Fyodor%20Pavlovitch%20Karama....mp3",
-    ],
-    [
-      "Book 1 Chapter 2 - He Gets Rid of His Oldest Son",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/02%20-%20Book%201%20Chapter%202%20-%20He%20Gets%20Rid%20of%20His%20Oldest%20Son.mp3",
-    ],
-    [
-      "Book 1 Chapter 3 - The Second Marrage And The",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/03%20-%20Book%201%20Chapter%203%20-%20The%20Second%20Marrage%20And%20The%20....mp3",
-    ],
-    [
-      "Book 1 Chapter 4 - The Third Son, Alyosha",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/04%20-%20Book%201%20Chapter%204%20-%20The%20Third%20Son,%20Alyosha.mp3",
-    ],
-    [
-      "Book 1 Chapter 5 - Elders",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/05%20-%20Book%201%20Chapter%205%20-%20Elders.mp3",
-    ],
-    [
-      "Book 2 Chapter 1 - They Arrive at the Monast",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/06%20-%20Book%202%20Chapter%201%20-%20They%20Arrive%20at%20the%20Monast....mp3",
-    ],
-    [
-      "Book 2 Chapter 2 - The Old Buffoon",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/07%20-%20Book%202%20Chapter%202%20-%20The%20Old%20Buffoon.mp3",
-    ],
-    [
-      "Book 2 Chapter 3 - Peasant Women Who Hav",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/08%20-%20Book%202%20Chapter%203%20-%20Peasant%20Women%20Who%20Hav....mp3",
-    ],
-    [
-      "Book 2 Chapter 4 - A Lady of Little Faith",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/09%20-%20Book%202%20Chapter%204%20-%20A%20Lady%20of%20Little%20Faith.mp3",
-    ],
-    [
-      "Book 2 Chapter 5 - So Be it! So Be It!",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/10%20-%20Book%202%20Chapter%205%20-%20So%20Be%20it!%20So%20Be%20It!.mp3",
-    ],
-    [
-      "Book 2 Chapter 6 - Why Is Such a Man Alive?",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/11%20-%20Book%202%20Chapter%206%20-%20Why%20Is%20Such%20a%20Man%20Alive_.mp3",
-    ],
-    [
-      "Book 2 Chapter 7 - A Young Man Bent on a Car",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/12%20-%20Book%202%20Chapter%207%20-%20A%20Young%20Man%20Bent%20on%20a%20Car....mp3",
-    ],
-    [
-      "Book 2 Chapter 8 - The Scandalous Scene",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/13%20-%20Book%202%20Chapter%208%20-%20The%20Scandalous%20Scene.mp3",
-    ],
-    [
-      "Book 3 Chapter 1 - In the Servants' Quarters",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/14%20-%20Book%203%20Chapter%201%20-%20In%20the%20Servants'%20Quarters.mp3",
-    ],
-    [
-      "Book 3 Chapter 2 - Lizaveta",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/15%20-%20Book%203%20Chapter%202%20-%20Lizaveta.mp3",
-    ],
-    [
-      "Book 3 Chapter 3 - Confession of an Ardent H",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/16%20-%20Book%203%20Chapter%203%20-%20Confession%20of%20an%20Ardent%20H....mp3",
-    ],
-    [
-      "Book 3 Chapter 4 - Confession of an Ardent H",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/17%20-%20Book%203%20Chapter%204%20-%20Confession%20of%20an%20Ardent%20H....mp3",
-    ],
-    [
-      "Book 3 Chapter 5 - The Confession of a Passionat",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/18%20-%20Book%203%20Chapter%205%20-%20The%20Confession%20of%20a%20Passionat....mp3",
-    ],
-    [
-      "Book 3 Chapter 6 - Smerdyakov",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/19%20-%20Book%203%20Chapter%206%20-%20Smerdyakov.mp3",
-    ],
-    [
-      "Book 3 Chapter 7 - The Controversy",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/20%20-%20Book%203%20Chapter%207%20-%20The%20Controversy.mp3",
-    ],
-    [
-      "Book 3 Chapter 8 - Over the Brandy",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/21%20-%20Book%203%20Chapter%208%20-%20Over%20the%20Brandy.mp3",
-    ],
-    [
-      "Book 3 Chapter 9 - The Sensualists",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/22%20-%20Book%203%20Chapter%209%20-%20The%20Sensualists.mp3",
-    ],
-    [
-      "Book 3 Chapter 10 - Both Together",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/23%20-%20Book%203%20Chapter%2010%20-%20Both%20Together.mp3",
-    ],
-    [
-      "Book 3 Chapter 11 - Another Reputation Ruined",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/24%20-%20Book%203%20Chapter%2011%20-%20Another%20Reputation%20Ruined.mp3",
-    ],
-    [
-      "Book 4 Chapter 1 - Father Ferapont",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/25%20-%20Book%204%20Chapter%201%20-%20Father%20Ferapont.mp3",
-    ],
-    [
-      "Book 4 Chapter 2 - At His Father's",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/26%20-%20Book%204%20Chapter%202%20-%20At%20His%20Father's.mp3",
-    ],
-    [
-      "Book 4 Chapter 3 - A Meeting with the Schoolb",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/27%20-%20Book%204%20Chapter%203%20-%20A%20Meeting%20with%20the%20Schoolb....mp3",
-    ],
-    [
-      "Book 4 Chapter 4 - At the Hohlakovs'",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/28%20-%20Book%204%20Chapter%204%20-%20At%20the%20Hohlakovs'.mp3",
-    ],
-    [
-      "Book 4 Chapter 5 - A Laceration in the Drawing-",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/29%20-%20Book%204%20Chapter%205%20-%20A%20Laceration%20in%20the%20Drawing-....mp3",
-    ],
-    [
-      "Book 4 Chapter 6 - A Laceration in the Cottage",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/30%20-%20Book%204%20Chapter%206%20-%20A%20Laceration%20in%20the%20Cottage.mp3",
-    ],
-    [
-      "Book 4 Chapter 7 - And in the Open Air",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/31%20-%20Book%204%20Chapter%207%20-%20And%20in%20the%20Open%20Air.mp3",
-    ],
-    [
-      "Book 5 Chapter 1 - The Engagement",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/32%20-%20Book%205%20Chapter%201%20-%20The%20Engagement.mp3",
-    ],
-    [
-      "Book 5 Chapter 2 - Smerdyakov with a Guitar",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/33%20-%20Book%205%20Chapter%202%20-%20Smerdyakov%20with%20a%20Guitar.mp3",
-    ],
-    [
-      "Book 5 Chapter 3 - The Brothers Make Friends",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/34%20-%20Book%205%20Chapter%203%20-%20The%20Brothers%20Make%20Friends.mp3",
-    ],
-    [
-      "Book 5 Chapter 4 - Rebellion",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/35%20-%20Book%205%20Chapter%204%20-%20Rebellion.mp3",
-    ],
-    [
-      "Book 5 Chapter 5 - The Grand Inquisitor",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/36%20-%20Book%205%20Chapter%205%20-%20The%20Grand%20Inquisitor.mp3",
-    ],
-    [
-      "Book 5 Chapter 6 - For Awhile a Very Obscure One",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/37%20-%20Book%205%20Chapter%206%20-%20For%20Awhile%20a%20Very%20Obscure%20One.mp3",
-    ],
-    [
-      "Book 5 Chapter 7 - 'It's Always Worth While Spea",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/38%20-%20Book%205%20Chapter%207%20-%20'It's%20Always%20Worth%20While%20Spea....mp3",
-    ],
-    [
-      "Book 6, Chapter 1 - Father Zossima and His Vi",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/39%20-%20Book%206,%20Chapter%201%20-%20Father%20Zossima%20and%20His%20Vi....mp3",
-    ],
-    [
-      "Book 6 Chapter 2 - The Duel",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/40%20-%20Book%206%20Chapter%202%20-%20The%20Duel.mp3",
-    ],
-    [
-      "Book 6 Chapter 3 - Conversations and Exhort",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/41%20-%20Book%206%20Chapter%203%20-%20Conversations%20and%20Exhort....mp3",
-    ],
-    [
-      "Book 7 Chapter 1 - The Breath of Corruption",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/42%20-%20Book%207%20Chapter%201%20-%20The%20Breath%20of%20Corruption.mp3",
-    ],
-    [
-      "Book 7 Chapter 2 - A Critical Moment",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/43%20-%20Book%207%20Chapter%202%20-%20A%20Critical%20Moment.mp3",
-    ],
-    [
-      "Book 7 Chapter 3 - An Onion",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/44%20-%20Book%207%20Chapter%203%20-%20An%20Onion.mp3",
-    ],
-    [
-      "Book 7 Chapter 4 - Cana of Galilee",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/45%20-%20Book%207%20Chapter%204%20-%20Cana%20of%20Galilee.mp3",
-    ],
-    [
-      "Book 8 Chapter 1 - Kuzma Samsonov",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/46%20-%20Book%208%20Chapter%201%20-%20Kuzma%20Samsonov.mp3",
-    ],
-    [
-      "Book 8 Chapter 2 - Lyagavy",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/47%20-%20Book%208%20Chapter%202%20-%20Lyagavy.mp3",
-    ],
-    [
-      "Book 8 Chapter 3 - Gold-Mines",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/48%20-%20Book%208%20Chapter%203%20-%20Gold-Mines.mp3",
-    ],
-    [
-      "Book 8 Chapter 4 - In the Dark",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/49%20-%20Book%208%20Chapter%204%20-%20In%20the%20Dark.mp3",
-    ],
-    [
-      "Book 8 Chapter 5 - A Sudden Resolution",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/50%20-%20Book%208%20Chapter%205%20-%20A%20Sudden%20Resolution.mp3",
-    ],
-    [
-      "Book 8 Chapter 6 - 'I Am Coming, too!'",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/51%20-%20Book%208%20Chapter%206%20-%20'I%20Am%20Coming,%20too!'.mp3",
-    ],
-    [
-      "Book 8 Chapter 7 - The First and Rightful Lover",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/52%20-%20Book%208%20Chapter%207%20-%20The%20First%20and%20Rightful%20Lover.mp3",
-    ],
-    [
-      "Book 8 Chapter 8 - Delirium",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/53%20-%20Book%208%20Chapter%208%20-%20Delirium.mp3",
-    ],
-    [
-      "Book 9 Chapter 1 - The Beginning of Perhotin's Of",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/54%20-%20Book%209%20Chapter%201%20-%20The%20Beginning%20of%20Perhotin's%20Of....mp3",
-    ],
-    [
-      "Book 9 Chapter 2 - The Alarm",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/55%20-%20Book%209%20Chapter%202%20-%20The%20Alarm.mp3",
-    ],
-    [
-      "Book 9 Chapter 3 - The Sufferings of a Soul, the Fi",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/56%20-%20Book%209%20Chapter%203%20-%20The%20Sufferings%20of%20a%20Soul,%20the%20Fi....mp3",
-    ],
-    [
-      "Book 9 Chapter 4 - The Second Ordeal",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/57%20-%20Book%209%20Chapter%204%20-%20The%20Second%20Ordeal.mp3",
-    ],
-    [
-      "Book 9 Chapter 5 - The Third Ordeal",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/58%20-%20Book%209%20Chapter%205%20-%20The%20Third%20Ordeal.mp3",
-    ],
-    [
-      "Book 9 Chapter 6 - The Prosecutor Catches Mitya",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/59%20-%20Book%209%20Chapter%206%20-%20The%20Prosecutor%20Catches%20Mitya.mp3",
-    ],
-    [
-      "Book 9 Chapter 7 - Mitya's Great Secret. Rece",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/60%20-%20Book%209%20Chapter%207%20-%20Mitya's%20Great%20Secret.%20Rece....mp3",
-    ],
-    [
-      "Book 9 Chapter 8 - The Evidences of the Witnesse",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/61%20-%20Book%209%20Chapter%208%20-%20The%20Evidences%20of%20the%20Witnesse....mp3",
-    ],
-    [
-      "Book 9 Chapter 9 - They Carry Mitya Away",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/62%20-%20Book%209%20Chapter%209%20-%20They%20Carry%20Mitya%20Away.mp3",
-    ],
-    [
-      "Book 10 Chapter 1 - Kolya Krassotkin",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/63%20-%20Book%2010%20Chapter%201%20-%20Kolya%20Krassotkin.mp3",
-    ],
-    [
-      "Book 10 Chapter 2 - Children",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/64%20-%20Book%2010%20Chapter%202%20-%20Children.mp3",
-    ],
-    [
-      "Book 10 Chapter 3 - The Schoolboy",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/65%20-%20Book%2010%20Chapter%203%20-%20The%20Schoolboy.mp3",
-    ],
-    [
-      "Book 10 Chapter 4 - The Lost Dog",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/66%20-%20Book%2010%20Chapter%204%20-%20The%20Lost%20Dog.mp3",
-    ],
-    [
-      "Book 10 Chapter 5 - By Ilusha's Bedside",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/67%20-%20Book%2010%20Chapter%205%20-%20By%20Ilusha's%20Bedside.mp3",
-    ],
-    [
-      "Book 10 Chapter 6 - Precocity",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/68%20-%20Book%2010%20Chapter%206%20-%20Precocity.mp3",
-    ],
-    [
-      "Book 10 Chapter 7 - Ilusha",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/69%20-%20Book%2010%20Chapter%207%20-%20Ilusha.mp3",
-    ],
-    [
-      "Book 11 Chapter 1 - At Grushenka's",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/70%20-%20Book%2011%20Chapter%201%20-%20At%20Grushenka's.mp3",
-    ],
-    [
-      "Book 11 Chapter 2 - The Injured Foot",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/71%20-%20Book%2011%20Chapter%202%20-%20The%20Injured%20Foot.mp3",
-    ],
-    [
-      "Book 11 Chapter 3 - A Little Demon",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/72%20-%20Book%2011%20Chapter%203%20-%20A%20Little%20Demon.mp3",
-    ],
-    [
-      "Book 11 Chapter 4 - A Hymn and a Secret",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/73%20-%20Book%2011%20Chapter%204%20-%20A%20Hymn%20and%20a%20Secret.mp3",
-    ],
-    [
-      "Book 11 Chapter 5 - Not You, Not You!",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/74%20-%20Book%2011%20Chapter%205%20-%20Not%20You,%20Not%20You!.mp3",
-    ],
-    [
-      "Book 11 Chapter 6 - The First Interview with S",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/75%20-%20Book%2011%20Chapter%206%20-%20The%20First%20Interview%20with%20S....mp3",
-    ],
-    [
-      "Book 11 Chapter 7 - The Second Visit to Smer",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/76%20-%20Book%2011%20Chapter%207%20-%20The%20Second%20Visit%20to%20Smer....mp3",
-    ],
-    [
-      "Book 11 Chapter 8 - The Third and Last Intervi",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/77%20-%20Book%2011%20Chapter%208%20-%20The%20Third%20and%20Last%20Intervi....mp3",
-    ],
-    [
-      "Book 11 Chapter 9 - The Devil. Ivan's Nightmare",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/78%20-%20Book%2011%20Chapter%209%20-%20The%20Devil.%20Ivan's%20Nightmare.mp3",
-    ],
-    [
-      "Book 11 Chapter 10 - 'It Was He Who Said That'",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/79%20-%20Book%2011%20Chapter%2010%20-%20'It%20Was%20He%20Who%20Said%20That'.mp3",
-    ],
-    [
-      "Book 12 Chapter 1 - The Fatal Day",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/80%20-%20Book%2012%20Chapter%201%20-%20The%20Fatal%20Day.mp3",
-    ],
-    [
-      "Book 12 Chapter 2 - Dangerous Witnesses",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/81%20-%20Book%2012%20Chapter%202%20-%20Dangerous%20Witnesses.mp3",
-    ],
-    [
-      "Book 12 Chapter 3 - The Medical Experts and",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/82%20-%20Book%2012%20Chapter%203%20-%20The%20Medical%20Experts%20and%20....mp3",
-    ],
-    [
-      "Book 12 Chapter 4 - Fortune Smiles on Mitya",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/83%20-%20Book%2012%20Chapter%204%20-%20Fortune%20Smiles%20on%20Mitya.mp3",
-    ],
-    [
-      "Book 12 Chapter 5 - A Sudden Catastrophe",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/84%20-%20Book%2012%20Chapter%205%20-%20A%20Sudden%20Catastrophe.mp3",
-    ],
-    [
-      "Book 12 Chapter 6 - The Prosecutor's Speech.",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/85%20-%20Book%2012%20Chapter%206%20-%20The%20Prosecutor's%20Speech.%20....mp3",
-    ],
-    [
-      "Book 12 Chapter 7 - An Historical Survey",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/86%20-%20Book%2012%20Chapter%207%20-%20An%20Historical%20Survey.mp3",
-    ],
-    [
-      "Book 12 Chapter 8 - A Treatise on Smerdyakov",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/87%20-%20Book%2012%20Chapter%208%20-%20A%20Treatise%20on%20Smerdyakov.mp3",
-    ],
-    [
-      "Book 12 Chapter 9 - The Galloping Troika. The",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/88%20-%20Book%2012%20Chapter%209%20-%20The%20Galloping%20Troika.%20The%20....mp3",
-    ],
-    [
-      "Book 12 Chapter 10 - The Speech for the Defen",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/89%20-%20Book%2012%20Chapter%2010%20-%20The%20Speech%20for%20the%20Defen....mp3",
-    ],
-    [
-      "Book 12 Chapter 11 - There Was No Money. The",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/90%20-%20Book%2012%20Chapter%2011%20-%20There%20Was%20No%20Money.%20The....mp3",
-    ],
-    [
-      "Book 12 Chapter 12 - And There Was No Murder",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/91%20-%20Book%2012%20Chapter%2012%20-%20And%20There%20Was%20No%20Murder....mp3",
-    ],
-    [
-      "Book 12 Chapter 13 - A Corrupter of Thought",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/92%20-%20Book%2012%20Chapter%2013%20-%20A%20Corrupter%20of%20Thought.mp3",
-    ],
-    [
-      "Book 12 Chapter 14 - The Peasants Stand Firm",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/93%20-%20Book%2012%20Chapter%2014%20-%20The%20Peasants%20Stand%20Firm.mp3",
-    ],
-    [
-      "Epilogue Chapter 1 - Plans for Mitya's Escape",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/94%20-%20Epilogue%20Chapter%201%20-%20Plans%20for%20Mitya's%20Escape.mp3",
-    ],
-    [
-      "Epilogue Chapter 2 - For a Moment the Lie Bec",
-      "https://audiobooks11.b-cdn.net/5f391ad83a9f2c8c62900d15bce8da15/95%20-%20Epilogue%20Chapter%202%20-%20For%20a%20Moment%20the%20Lie%20Bec....mp3",
-    ],
+    ['Book 1 Chapter 1 - Fyodor Pavlovitch Karama',   `${base}/01%20-%20Book%201%20Chapter%201%20-%20Fyodor%20Pavlovitch%20Karama.MP3`],
+    ['Book 1 Chapter 2 - He Gets Rid of His Oldest .', `${base}/02%20-%20Book%201%20Chapter%202%20-%20He%20Gets%20Rid%20of%20His%20Oldest%20.MP3`],
+    ['Book 1 Chapter 3 - The Second Marrage And The',  `${base}/03%20-%20Book%201%20Chapter%203%20-%20The%20Second%20Marrage%20And%20The.MP3`],
+    ['Book 1 Chapter 4 - The Third Son, Alyosha',      `${base}/04%20-%20Book%201%20Chapter%204%20-%20The%20Third%20Son%2C%20Alyosha.MP3`],
+    ['Book 1 Chapter 5 - Elders',                      `${base}/05%20-%20Book%201%20Chapter%205%20-%20Elders.MP3`],
+    ['Book 2 Chapter 1 - They Arrive at the Monast..', `${base}/06%20-%20Book%202%20Chapter%201%20-%20They%20Arrive%20at%20the%20Monast...MP3`],
+    ['Book 2 Chapter 2 - The Old Buffoon',             `${base}/07%20-%20Book%202%20Chapter%202%20-%20The%20Old%20Buffoon.MP3`],
+    ['Book 2 Chapter 3 - Peasant Women Who Hav....',   `${base}/08%20-%20Book%202%20Chapter%203%20-%20Peasant%20Women%20Who%20Hav.....MP3`],
+    ['Book 2 Chapter 4 - A Lady of Little Faith',      `${base}/09%20-%20Book%202%20Chapter%204%20-%20A%20Lady%20of%20Little%20Faith.MP3`],
+    ['Book 2 Chapter 5 - So Be it! So Be It!',         `${base}/10%20-%20Book%202%20Chapter%205%20-%20So%20Be%20it!%20So%20Be%20It!.MP3`],
+    ['Book 2 Chapter 6 - Why Is Such a Man Alive_',    `${base}/11%20-%20Book%202%20Chapter%206%20-%20Why%20Is%20Such%20a%20Man%20Alive_.MP3`],
+    ['Book 2 Chapter 7 - A Young Man Bent on a Car..', `${base}/12%20-%20Book%202%20Chapter%207%20-%20A%20Young%20Man%20Bent%20on%20a%20Car...MP3`],
+    ['Book 2 Chapter 8 - The Scandalous Scene',        `${base}/13%20-%20Book%202%20Chapter%208%20-%20The%20Scandalous%20Scene.MP3`],
+    ["Book 3 Chapter 1 - In the Servants' Quarters",   `${base}/14%20-%20Book%203%20Chapter%201%20-%20In%20the%20Servants%27%20Quarters.MP3`],
+    ['Book 3 Chapter 2 - Lizaveta',                    `${base}/15%20-%20Book%203%20Chapter%202%20-%20Lizaveta.MP3`],
+    ['Book 3 Chapter 3 - Confession of an Ardent H..', `${base}/16%20-%20Book%203%20Chapter%203%20-%20Confession%20of%20an%20Ardent%20H...MP3`],
+    ['Book 3 Chapter 4 - Confession of an Ardent H..', `${base}/17%20-%20Book%203%20Chapter%204%20-%20Confession%20of%20an%20Ardent%20H...MP3`],
+    ['Book 3 Chapter 5 - The Confession of a Passio',  `${base}/18%20-%20Book%203%20Chapter%205%20-%20The%20Confession%20of%20a%20Passio.MP3`],
+    ['Book 3 Chapter 6 - Smerdyakov',                  `${base}/19%20-%20Book%203%20Chapter%206%20-%20Smerdyakov.MP3`],
+    ['Book 3 Chapter 7 - The Controversy',             `${base}/20%20-%20Book%203%20Chapter%207%20-%20The%20Controversy.MP3`],
+    ['Book 3 Chapter 8 - Over the Brandy',             `${base}/21%20-%20Book%203%20Chapter%208%20-%20Over%20the%20Brandy.MP3`],
+    ['Book 3 Chapter 9 - The Sensualists',             `${base}/22%20-%20Book%203%20Chapter%209%20-%20The%20Sensualists.MP3`],
+    ['Book 3 Chapter 10 - Both Together',              `${base}/23%20-%20Book%203%20Chapter%2010%20-%20Both%20Together.MP3`],
+    ['Book 3 Chapter 11 - Another Reputation Ruined',  `${base}/24%20-%20Book%203%20Chapter%2011%20-%20Another%20Reputation%20Ruined.MP3`],
+    ['Book 4 Chapter 1 - Father Ferapont',             `${base}/25%20-%20Book%204%20Chapter%201%20-%20Father%20Ferapont.MP3`],
+    ["Book 4 Chapter 2 - At His Father's",             `${base}/26%20-%20Book%204%20Chapter%202%20-%20At%20His%20Father%27s.MP3`],
+    ['Book 4 Chapter 3 - A Meeting with the Schoolb',  `${base}/27%20-%20Book%204%20Chapter%203%20-%20A%20Meeting%20with%20the%20Schoolb.MP3`],
+    ["Book 4 Chapter 4 - At the Hohlakovs'",           `${base}/28%20-%20Book%204%20Chapter%204%20-%20At%20the%20Hohlakovs%27.MP3`],
+    ['Book 4 Chapter 5 - A Laceration in the Drawin',  `${base}/29%20-%20Book%204%20Chapter%205%20-%20A%20Laceration%20in%20the%20Drawin.MP3`],
+    ['Book 4 Chapter 6 - A Laceration in the Cottag',  `${base}/30%20-%20Book%204%20Chapter%206%20-%20A%20Laceration%20in%20the%20Cottag.MP3`],
+    ['Book 4 Chapter 7 - And in the Open Air',         `${base}/31%20-%20Book%204%20Chapter%207%20-%20And%20in%20the%20Open%20Air.MP3`],
+    ['Book 5 Chapter 1 - The Engagement',              `${base}/32%20-%20Book%205%20Chapter%201%20-%20The%20Engagement.MP3`],
+    ['Book 5 Chapter 2 - Smerdyakov with a Guitar',    `${base}/33%20-%20Book%205%20Chapter%202%20-%20Smerdyakov%20with%20a%20Guitar.MP3`],
+    ['Book 5 Chapter 3 - The Brothers Make Friends',   `${base}/34%20-%20Book%205%20Chapter%203%20-%20The%20Brothers%20Make%20Friends.MP3`],
+    ['Book 5 Chapter 4 - Rebellion',                   `${base}/35%20-%20Book%205%20Chapter%204%20-%20Rebellion.MP3`],
+    ['Book 5 Chapter 5 - The Grand Inquisitor',        `${base}/36%20-%20Book%205%20Chapter%205%20-%20The%20Grand%20Inquisitor.MP3`],
+    ['Book 5 Chapter 6 - For Awhile a Very Obscure .', `${base}/37%20-%20Book%205%20Chapter%206%20-%20For%20Awhile%20a%20Very%20Obscure%20.MP3`],
+    ["Book 5 Chapter 7 - 'It's Always Worth While S",  `${base}/38%20-%20Book%205%20Chapter%207%20-%20%27It%27s%20Always%20Worth%20While%20S.MP3`],
+    ['Book 6, Chapter 1 - Father Zossima and His Vi',  `${base}/39%20-%20Book%206%2C%20Chapter%201%20-%20Father%20Zossima%20and%20His%20Vi.MP3`],
+    ['Book 6 Chapter 2 - The Duel',                    `${base}/40%20-%20Book%206%20Chapter%202%20-%20The%20Duel.MP3`],
+    ['Book 7 Chapter 1 - The Breath of Corruption',    `${base}/42%20-%20Book%207%20Chapter%201%20-%20The%20Breath%20of%20Corruption.MP3`],
+    ['Book 7 Chapter 2 - A Critical Moment',           `${base}/43%20-%20Book%207%20Chapter%202%20-%20A%20Critical%20Moment.MP3`],
+    ['Book 7 Chapter 3 - An Onion',                    `${base}/44%20-%20Book%207%20Chapter%203%20-%20An%20Onion.MP3`],
+    ['Book 7 Chapter 4 - Cana of Galilee',             `${base}/45%20-%20Book%207%20Chapter%204%20-%20Cana%20of%20Galilee.MP3`],
+    ['Book 8 Chapter 1 - Kuzma Samsonov',              `${base}/46%20-%20Book%208%20Chapter%201%20-%20Kuzma%20Samsonov.MP3`],
+    ['Book 8 Chapter 2 - Lyagavy',                     `${base}/47%20-%20Book%208%20Chapter%202%20-%20Lyagavy.MP3`],
+    ['Book 8 Chapter 3 - Gold-Mines',                  `${base}/48%20-%20Book%208%20Chapter%203%20-%20Gold-Mines.MP3`],
+    ['Book 8 Chapter 4 - In the Dark',                 `${base}/49%20-%20Book%208%20Chapter%204%20-%20In%20the%20Dark.MP3`],
+    ['Book 8 Chapter 5 - A Sudden Resolution',         `${base}/50%20-%20Book%208%20Chapter%205%20-%20A%20Sudden%20Resolution.MP3`],
+    ["Book 8 Chapter 6 - 'I Am Coming, too!'",         `${base}/51%20-%20Book%208%20Chapter%206%20-%20%27I%20Am%20Coming%2C%20too!%27.MP3`],
+    ['Book 8 Chapter 7 - The First and Rightful Lov',  `${base}/52%20-%20Book%208%20Chapter%207%20-%20The%20First%20and%20Rightful%20Lov.MP3`],
+    ['Book 8 Chapter 8 - Delirium',                    `${base}/53%20-%20Book%208%20Chapter%208%20-%20Delirium.MP3`],
+    ["Book 9 Chapter 1 - The Beginning of Perhotin'",  `${base}/54%20-%20Book%209%20Chapter%201%20-%20The%20Beginning%20of%20Perhotin%27.MP3`],
+    ['Book 9 Chapter 2 - The Alarm',                   `${base}/55%20-%20Book%209%20Chapter%202%20-%20The%20Alarm.MP3`],
+    ['Book 9 Chapter 3 - The Sufferings of a Soul, .', `${base}/56%20-%20Book%209%20Chapter%203%20-%20The%20Sufferings%20of%20a%20Soul%2C%20.MP3`],
+    ['Book 9 Chapter 4 - The Second Ordeal',           `${base}/57%20-%20Book%209%20Chapter%204%20-%20The%20Second%20Ordeal.MP3`],
+    ['Book 9 Chapter 5 - The Third Ordeal',            `${base}/58%20-%20Book%209%20Chapter%205%20-%20The%20Third%20Ordeal.MP3`],
+    ['Book 9 Chapter 6 - The Prosecutor Catches Mit',  `${base}/59%20-%20Book%209%20Chapter%206%20-%20The%20Prosecutor%20Catches%20Mit.MP3`],
+    ["Book 9 Chapter 7 - Mitya's Great Secret. Rece",  `${base}/60%20-%20Book%209%20Chapter%207%20-%20Mitya%27s%20Great%20Secret.%20Rece.MP3`],
+    ['Book 9 Chapter 8 - The Evidences of the Witne',  `${base}/61%20-%20Book%209%20Chapter%208%20-%20The%20Evidences%20of%20the%20Witne.MP3`],
+    ['Book 9 Chapter 9 - They Carry Mitya Away',       `${base}/62%20-%20Book%209%20Chapter%209%20-%20They%20Carry%20Mitya%20Away.MP3`],
+    ['Book 10 Chapter 1 - Kolya Krassotkin',           `${base}/63%20-%20Book%2010%20Chapter%201%20-%20Kolya%20Krassotkin.MP3`],
+    ['Book 10 Chapter 2 - Children',                   `${base}/64%20-%20Book%2010%20Chapter%202%20-%20Children.MP3`],
+    ['Book 10 Chapter 3 - The Schoolboy',              `${base}/65%20-%20Book%2010%20Chapter%203%20-%20The%20Schoolboy.MP3`],
+    ['Book 10 Chapter 4 - The Lost Dog',               `${base}/66%20-%20Book%2010%20Chapter%204%20-%20The%20Lost%20Dog.MP3`],
+    ["Book 10 Chapter 5 - By Ilusha's Bedside",        `${base}/67%20-%20Book%2010%20Chapter%205%20-%20By%20Ilusha%27s%20Bedside.MP3`],
+    ['Book 10 Chapter 6 - Precocity',                  `${base}/68%20-%20Book%2010%20Chapter%206%20-%20Precocity.MP3`],
+    ['Book 10 Chapter 7 - Ilusha',                     `${base}/69%20-%20Book%2010%20Chapter%207%20-%20Ilusha.MP3`],
+    ["Book 11 Chapter 1 - At Grushenka's",             `${base}/70%20-%20Book%2011%20Chapter%201%20-%20At%20Grushenka%27s.MP3`],
+    ['Book 11 Chapter 2 - The Injured Foot',           `${base}/71%20-%20Book%2011%20Chapter%202%20-%20The%20Injured%20Foot.MP3`],
+    ['Book 11 Chapter 3 - A Little Demon',             `${base}/72%20-%20Book%2011%20Chapter%203%20-%20A%20Little%20Demon.MP3`],
+    ['Book 11 Chapter 4 - A Hymn and a Secret',        `${base}/73%20-%20Book%2011%20Chapter%204%20-%20A%20Hymn%20and%20a%20Secret.MP3`],
+    ['Book 11 Chapter 5 - Not You, Not You!',          `${base}/74%20-%20Book%2011%20Chapter%205%20-%20Not%20You%2C%20Not%20You!.MP3`],
+    ['Book 11 Chapter 6 - The First Interview with .', `${base}/75%20-%20Book%2011%20Chapter%206%20-%20The%20First%20Interview%20with%20.MP3`],
+    ['Book 11 Chapter 7 - The Second Visit to Smer..', `${base}/76%20-%20Book%2011%20Chapter%207%20-%20The%20Second%20Visit%20to%20Smer...MP3`],
+    ['Book 11 Chapter 8 - The Third and Last Interv',  `${base}/77%20-%20Book%2011%20Chapter%208%20-%20The%20Third%20and%20Last%20Interv.MP3`],
+    ["Book 11 Chapter 9 - The Devil. Ivan's Nightma",  `${base}/78%20-%20Book%2011%20Chapter%209%20-%20The%20Devil.%20Ivan%27s%20Nightma.MP3`],
+    ["Book 11 Chapter 10 - 'It Was He Who Said That",  `${base}/79%20-%20Book%2011%20Chapter%2010%20-%20%27It%20Was%20He%20Who%20Said%20That.MP3`],
+    ['Book 12 Chapter 1 - The Fatal Day',              `${base}/80%20-%20Book%2012%20Chapter%201%20-%20The%20Fatal%20Day.MP3`],
+    ['Book 12 Chapter 2 - Dangerous Witnesses',        `${base}/81%20-%20Book%2012%20Chapter%202%20-%20Dangerous%20Witnesses.MP3`],
+    ['Book 12 Chapter 3 - The Medical Experts and ..', `${base}/82%20-%20Book%2012%20Chapter%203%20-%20The%20Medical%20Experts%20and%20...MP3`],
+    ['Book 12 Chapter 4 - Fortune Smiles on Mitya',    `${base}/83%20-%20Book%2012%20Chapter%204%20-%20Fortune%20Smiles%20on%20Mitya.MP3`],
+    ['Book 12 Chapter 5 - A Sudden Catastrophe',       `${base}/84%20-%20Book%2012%20Chapter%205%20-%20A%20Sudden%20Catastrophe.MP3`],
+    ["Book 12 Chapter 6 - The Prosecutor's Speech. .", `${base}/85%20-%20Book%2012%20Chapter%206%20-%20The%20Prosecutor%27s%20Speech.%20.MP3`],
+    ['Book 12 Chapter 7 - An Historical Survey',       `${base}/86%20-%20Book%2012%20Chapter%207%20-%20An%20Historical%20Survey.MP3`],
+    ['Book 12 Chapter 8 - A Treatise on Smerdyakov',   `${base}/87%20-%20Book%2012%20Chapter%208%20-%20A%20Treatise%20on%20Smerdyakov.MP3`],
+    ['Book 12 Chapter 9 - The Galloping Troika. The',  `${base}/88%20-%20Book%2012%20Chapter%209%20-%20The%20Galloping%20Troika.%20The.MP3`],
+    ['Book 12 Chapter 10 - The Speech for the Defen',  `${base}/89%20-%20Book%2012%20Chapter%2010%20-%20The%20Speech%20for%20the%20Defen.MP3`],
+    ['Book 12 Chapter 11 - There Was No Money. The..', `${base}/90%20-%20Book%2012%20Chapter%2011%20-%20There%20Was%20No%20Money.%20The...MP3`],
+    ['Book 12 Chapter 12 - And There Was No Murder..', `${base}/91%20-%20Book%2012%20Chapter%2012%20-%20And%20There%20Was%20No%20Murder...MP3`],
+    ['Book 12 Chapter 13 - A Corrupter of Thought',    `${base}/92%20-%20Book%2012%20Chapter%2013%20-%20A%20Corrupter%20of%20Thought.MP3`],
+    ['Book 12 Chapter 14 - The Peasants Stand Firm',   `${base}/93%20-%20Book%2012%20Chapter%2014%20-%20The%20Peasants%20Stand%20Firm.MP3`],
+    ["Epilogue Chapter 1 - Plans for Mitya's Escape",  `${base}/94%20-%20Epilogue%20Chapter%201%20-%20Plans%20for%20Mitya%27s%20Escape.MP3`],
+    ['Epilogue Chapter 2 - For a Moment the Lie Bec',  `${base}/95%20-%20Epilogue%20Chapter%202%20-%20For%20a%20Moment%20the%20Lie%20Bec.MP3`],
+    ["Epilogue Chapter 3 - Ilusha's Funeral. The Sp",  `${base}/96%20-%20Epilogue%20Chapter%203%20-%20Ilusha%27s%20Funeral.%20The%20Sp.MP3`],
   ]
-
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function draculaChapters(): Chapter[] {
   const bookId = 'dracula'
   const items: Array<[string, string]> = [
     [
       "Jonathan Harker's Journal",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/1%20Jonathan%20Harker’s%20Journal.mp3",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/1%20Jonathan%20Harker's%20Journal.mp3",
     ],
     [
-      "Letters—Lucy and Mina",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/2%20Letters—Lucy%20and%20Mina.mp3",
+      "Letters-Lucy and Mina",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/2%20Letters-Lucy%20and%20Mina.mp3",
     ],
     [
       "Mina Murray's Journal",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/3%20Mina%20Murray’s%20Journal.mp3",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/3%20Mina%20Murray's%20Journal.mp3",
     ],
     [
       "Cutting from \"The Dailygraph,\" 8 August",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/4%20Cutting%20from%20“The%20Dailygraph,”%208%20August.mp3",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/4%20Cutting%20from%20%22The%20Dailygraph%2C%22%208%20August.mp3",
     ],
     [
       "Letter, Dr. Seward to Hon. Arthur Holmwood",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/5%20Letter,%20Dr.%20Seward%20to%20Hon.%20Arthur%20Holmwood.mp3",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/5%20Letter%2C%20Dr.%20Seward%20to%20Hon.%20Arthur%20Holmwood.mp3",
     ],
     [
       "Lucy Westenra's Diary",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/6%20Lucy%20Westenra’s%20Diary.mp3",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/6%20Lucy%20Westenra's%20Diary.mp3",
     ],
     [
       "Dr. Seward's Diary",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/7%20Dr.%20Seward’s%20Diary.mp3",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/7%20Dr.%20Seward's%20Diary.mp3",
     ],
     [
       "Mina Harker's Journal",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/8%20Mina%20Harker’s%20Journal.mp3",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/8%20Mina%20Harker's%20Journal.mp3",
     ],
     [
       "Dr. Seward's Phonograph Diary, spoken by Van Helsi",
-      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/9%20Dr.%20Seward’s%20Phonograph%20Diary,%20spoken%20by%20Van%20Helsi....mp3",
+      "https://audiobooks11.b-cdn.net/62dbc88f9407b9799b668e8727f40eae/9%20Dr.%20Seward's%20Phonograph%20Diary%2C%20spoken%20by%20Van%20Helsi....mp3",
     ],
   ]
 
@@ -7150,7 +6068,6 @@ function draculaChapters(): Chapter[] {
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function ghostBreakerChapters(): Chapter[] {
   const bookId = 'ghost-breaker'
   const items: Array<[string, string]> = [
@@ -7736,133 +6653,51 @@ function anatomyOfTheHumanBodyPart1Chapters(): Chapter[] {
 }
 
 function metamorphosisChapters(): Chapter[] {
-  const bookId = 'metamorphosis'
+  const bookId = 'the-metamorphosis'
+  const base = 'https://Tushar.b-cdn.net/The%20Metamorphosis'
   const items: Array<[string, string]> = [
-    [
-      "I",
-      "https://audiobooks11.b-cdn.net/6a6717e342bdf48c46d98d8bfe10d76f/I.mp3",
-    ],
-    [
-      "II",
-      "https://audiobooks11.b-cdn.net/6a6717e342bdf48c46d98d8bfe10d76f/II.mp3",
-    ],
-    [
-      "III",
-      "https://audiobooks11.b-cdn.net/6a6717e342bdf48c46d98d8bfe10d76f/III.mp3",
-    ],
+    ['Part I',   `${base}/I.MP3`],
+    ['Part II',  `${base}/II.MP3`],
+    ['Part III', `${base}/III.MP3`],
   ]
-
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function odysseyVersion3Chapters(): Chapter[] {
   const bookId = 'odyssey-version-3'
+  const base = 'https://Tushar.b-cdn.net/The%20Odyssey%2C%20Version%203'
   const items: Array<[string, string]> = [
-    [
-      "Book I",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20I.mp3",
-    ],
-    [
-      "Book II",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20II.mp3",
-    ],
-    [
-      "Book III",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20III.mp3",
-    ],
-    [
-      "Book IV",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20IV.mp3",
-    ],
-    [
-      "Book V",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20V.mp3",
-    ],
-    [
-      "Book VI",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20VI.mp3",
-    ],
-    [
-      "Book VII",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20VII.mp3",
-    ],
-    [
-      "Book VIII",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20VIII.mp3",
-    ],
-    [
-      "Book IX",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20IX.mp3",
-    ],
-    [
-      "Book X",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20X.mp3",
-    ],
-    [
-      "Book XI",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XI.mp3",
-    ],
-    [
-      "Book XII",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XII.mp3",
-    ],
-    [
-      "Book XIII",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XIII.mp3",
-    ],
-    [
-      "Book XIV",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XIV.mp3",
-    ],
-    [
-      "Book XV",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XV.mp3",
-    ],
-    [
-      "Book XVI",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XVI.mp3",
-    ],
-    [
-      "Book XVII",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XVII.mp3",
-    ],
-    [
-      "Book XVIII",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XVIII.mp3",
-    ],
-    [
-      "Book XIX",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XIX.mp3",
-    ],
-    [
-      "Book XX",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XX.mp3",
-    ],
-    [
-      "Book XXI",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XXI.mp3",
-    ],
-    [
-      "Book XXII",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XXII.mp3",
-    ],
-    [
-      "Book XXIII",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XXIII.mp3",
-    ],
-    [
-      "Book XXIV",
-      "https://audiobooks11.b-cdn.net/6c2479b095f3f6aafeee3ae8cf2e0d92/Book%20XXIV.mp3",
-    ],
+    ['Book I',     `${base}/Book%20I.MP3`],
+    ['Book II',    `${base}/Book%20II.MP3`],
+    ['Book III',   `${base}/Book%20III.MP3`],
+    ['Book IV',    `${base}/Book%20IV.MP3`],
+    ['Book V',     `${base}/Book%20V.MP3`],
+    ['Book VI',    `${base}/Book%20VI.MP3`],
+    ['Book VII',   `${base}/Book%20VII.MP3`],
+    ['Book VIII',  `${base}/Book%20VIII.MP3`],
+    ['Book IX',    `${base}/Book%20IX.MP3`],
+    ['Book X',     `${base}/Book%20X.MP3`],
+    ['Book XI',    `${base}/Book%20XI.MP3`],
+    ['Book XII',   `${base}/Book%20XII.MP3`],
+    ['Book XIII',  `${base}/Book%20XIII.MP3`],
+    ['Book XIV',   `${base}/Book%20XIV.MP3`],
+    ['Book XV',    `${base}/Book%20XV.MP3`],
+    ['Book XVI',   `${base}/Book%20XVI.MP3`],
+    ['Book XVII',  `${base}/Book%20XVII.MP3`],
+    ['Book XVIII', `${base}/Book%20XVIII.MP3`],
+    ['Book XIX',   `${base}/Book%20XIX.MP3`],
+    ['Book XX',    `${base}/Book%20XX.MP3`],
+    ['Book XXI',   `${base}/Book%20XXI.MP3`],
+    ['Book XXII',  `${base}/Book%20XXII.MP3`],
+    ['Book XXIII', `${base}/Book%20XXIII.MP3`],
+    ['Book XXIV',  `${base}/Book%20XXIV.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function blackBeautyVersion2Chapters(): Chapter[] {
   const bookId = 'black-beauty-version-2'
   const items: Array<[string, string]> = [
@@ -8071,123 +6906,37 @@ function blackBeautyVersion2Chapters(): Chapter[] {
 
 function frankensteinChapters(): Chapter[] {
   const bookId = 'frankenstein'
+  const base = 'https://Tushar.b-cdn.net/Frankenstein%3B%20or%2C%20The%20Modern%20Prometheus'
   const items: Array<[string, string]> = [
-    [
-      "Dedication and Preface",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/01%20-%20Dedication%20and%20Preface.mp3",
-    ],
-    [
-      "Vol. I, Letter I",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/02%20-%20Vol.%20I%2C%20Letter%20I.mp3",
-    ],
-    [
-      "Vol. I, Letter II",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/03%20-%20Vol.%20I%2C%20Letter%20II.mp3",
-    ],
-    [
-      "Vol. I, Letter III",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/04%20-%20Vol.%20I%2C%20Letter%20III.mp3",
-    ],
-    [
-      "Vol. I, Letter IV",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/05%20-%20Vol.%20I%2C%20Letter%20IV.mp3",
-    ],
-    [
-      "Vol. I, Chapter I",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/06%20-%20Vol.%20I%2C%20Chapter%20I.mp3",
-    ],
-    [
-      "Vol. I, Chapter II",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/07%20-%20Vol.%20I%2C%20Chapter%20II.mp3",
-    ],
-    [
-      "Vol. I, Chapter III",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/08%20-%20Vol.%20I%2C%20Chapter%20III.mp3",
-    ],
-    [
-      "Vol. I, Chapter IV",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/09%20-%20Vol.%20I%2C%20Chapter%20IV.mp3",
-    ],
-    [
-      "Vol. I, Chapter V",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/10%20-%20Vol.%20I%2C%20Chapter%20V.mp3",
-    ],
-    [
-      "Vol. I, Chapter VI",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/11%20-%20Vol.%20I%2C%20Chapter%20VI.mp3",
-    ],
-    [
-      "Vol. I, Chapter VII",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/12%20-%20Vol.%20I%2C%20Chapter%20VII.mp3",
-    ],
-    [
-      "Vol. II, Chapter I",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/13%20-%20Vol.%20II%2C%20Chapter%20I.mp3",
-    ],
-    [
-      "Vol. II, Chapter II",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/14%20-%20Vol.%20II%2C%20Chapter%20II.mp3",
-    ],
-    [
-      "Vol. II, Chapter III",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/15%20-%20Vol.%20II%2C%20Chapter%20III.mp3",
-    ],
-    [
-      "Vol. II, Chapter IV",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/16%20-%20Vol.%20II%2C%20Chapter%20IV.mp3",
-    ],
-    [
-      "Vol. II, Chapter V",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/17%20-%20Vol.%20II%2C%20Chapter%20V.mp3",
-    ],
-    [
-      "Vol. II, Chapter VI",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/18%20-%20Vol.%20II%2C%20Chapter%20VI.mp3",
-    ],
-    [
-      "Vol. II, Chapter VII",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/19%20-%20Vol.%20II%2C%20Chapter%20VII.mp3",
-    ],
-    [
-      "Vol. II, Chapter VIII",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/20%20-%20Vol.%20II%2C%20Chapter%20VIII.mp3",
-    ],
-    [
-      "Vol. II, Chapter IX",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/21%20-%20Vol.%20II%2C%20Chapter%20IX.mp3",
-    ],
-    [
-      "Vol. III, Chapter I",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/22%20-%20Vol.%20III%2C%20Chapter%20I.mp3",
-    ],
-    [
-      "Vol. III, Chapter II",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/23%20-%20Vol.%20III%2C%20Chapter%20II.mp3",
-    ],
-    [
-      "Vol. III, Chapter III",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/24%20-%20Vol.%20III%2C%20Chapter%20III.mp3",
-    ],
-    [
-      "Vol. III, Chapter IV",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/25%20-%20Vol.%20III%2C%20Chapter%20IV.mp3",
-    ],
-    [
-      "Vol. III, Chapter V",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/26%20-%20Vol.%20III%2C%20Chapter%20V.mp3",
-    ],
-    [
-      "Vol. III, Chapter VI",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/27%20-%20Vol.%20III%2C%20Chapter%20VI.mp3",
-    ],
-    [
-      "Vol. III, Chapter VII",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/28%20-%20Vol.%20III%2C%20Chapter%20VII.mp3",
-    ],
-    [
-      "Vol. III, Letters",
-      "https://audiobooks11.b-cdn.net/6d8d9a7c37c8bfb524ff4c3cade089e7/29%20-%20Vol.%20III%2C%20Letters.mp3",
-    ],
+    ['Dedication and Preface', `${base}/01%20-%20Dedication%20and%20Preface.MP3`],
+    ['Vol. I, Letter I', `${base}/02%20-%20Vol.%20I%2C%20Letter%20I.MP3`],
+    ['Vol. I, Letter II', `${base}/03%20-%20Vol.%20I%2C%20Letter%20II.MP3`],
+    ['Vol. I, Letter III', `${base}/04%20-%20Vol.%20I%2C%20Letter%20III.MP3`],
+    ['Vol. I, Letter IV', `${base}/05%20-%20Vol.%20I%2C%20Letter%20IV.MP3`],
+    ['Vol. I, Chapter I', `${base}/06%20-%20Vol.%20I%2C%20Chapter%20I.MP3`],
+    ['Vol. I, Chapter II', `${base}/07%20-%20Vol.%20I%2C%20Chapter%20II.MP3`],
+    ['Vol. I, Chapter III', `${base}/08%20-%20Vol.%20I%2C%20Chapter%20III.MP3`],
+    ['Vol. I, Chapter IV', `${base}/09%20-%20Vol.%20I%2C%20Chapter%20IV.MP3`],
+    ['Vol. I, Chapter V', `${base}/10%20-%20Vol.%20I%2C%20Chapter%20V.MP3`],
+    ['Vol. I, Chapter VI', `${base}/11%20-%20Vol.%20I%2C%20Chapter%20VI.MP3`],
+    ['Vol. I, Chapter VII', `${base}/12%20-%20Vol.%20I%2C%20Chapter%20VII.MP3`],
+    ['Vol. II, Chapter I', `${base}/13%20-%20Vol.%20II%2C%20Chapter%20I.MP3`],
+    ['Vol. II, Chapter II', `${base}/14%20-%20Vol.%20II%2C%20Chapter%20II.MP3`],
+    ['Vol. II, Chapter III', `${base}/15%20-%20Vol.%20II%2C%20Chapter%20III.MP3`],
+    ['Vol. II, Chapter IV', `${base}/16%20-%20Vol.%20II%2C%20Chapter%20IV.MP3`],
+    ['Vol. II, Chapter V', `${base}/17%20-%20Vol.%20II%2C%20Chapter%20V.MP3`],
+    ['Vol. II, Chapter VI', `${base}/18%20-%20Vol.%20II%2C%20Chapter%20VI.MP3`],
+    ['Vol. II, Chapter VII', `${base}/19%20-%20Vol.%20II%2C%20Chapter%20VII.MP3`],
+    ['Vol. II, Chapter VIII', `${base}/20%20-%20Vol.%20II%2C%20Chapter%20VIII.MP3`],
+    ['Vol. II, Chapter IX', `${base}/21%20-%20Vol.%20II%2C%20Chapter%20IX.MP3`],
+    ['Vol. III, Chapter I', `${base}/22%20-%20Vol.%20III%2C%20Chapter%20I.MP3`],
+    ['Vol. III, Chapter II', `${base}/23%20-%20Vol.%20III%2C%20Chapter%20II.MP3`],
+    ['Vol. III, Chapter III', `${base}/24%20-%20Vol.%20III%2C%20Chapter%20III.MP3`],
+    ['Vol. III, Chapter IV', `${base}/25%20-%20Vol.%20III%2C%20Chapter%20IV.MP3`],
+    ['Vol. III, Chapter V', `${base}/26%20-%20Vol.%20III%2C%20Chapter%20V.MP3`],
+    ['Vol. III, Chapter VI', `${base}/27%20-%20Vol.%20III%2C%20Chapter%20VI.MP3`],
+    ['Vol. III, Chapter VII', `${base}/28%20-%20Vol.%20III%2C%20Chapter%20VII.MP3`],
+    ['Vol. III, Letters', `${base}/29%20-%20Vol.%20III%2C%20Letters.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -8197,27 +6946,13 @@ function frankensteinChapters(): Chapter[] {
 
 function henryVChapters(): Chapter[] {
   const bookId = 'henry-v'
+  const base = 'https://Tushar.b-cdn.net/Henry%20V'
   const items: Array<[string, string]> = [
-    [
-      "Act 1",
-      "https://audiobooks11.b-cdn.net/6e04d616db75401ea03ce763bed25bab/1%20-%20Act%201.mp3",
-    ],
-    [
-      "Act 2",
-      "https://audiobooks11.b-cdn.net/6e04d616db75401ea03ce763bed25bab/2%20-%20Act%202.mp3",
-    ],
-    [
-      "Act 3",
-      "https://audiobooks11.b-cdn.net/6e04d616db75401ea03ce763bed25bab/3%20-%20Act%203.mp3",
-    ],
-    [
-      "Act 4",
-      "https://audiobooks11.b-cdn.net/6e04d616db75401ea03ce763bed25bab/4%20-%20Act%204.mp3",
-    ],
-    [
-      "Act 5",
-      "https://audiobooks11.b-cdn.net/6e04d616db75401ea03ce763bed25bab/5%20-%20Act%205.mp3",
-    ],
+    ['Act 1', `${base}/1%20-%20Act%201.MP3`],
+    ['Act 2', `${base}/2%20-%20Act%202.MP3`],
+    ['Act 3', `${base}/3%20-%20Act%203.MP3`],
+    ['Act 4', `${base}/4%20-%20Act%204.MP3`],
+    ['Act 5', `${base}/5%20-%20Act%205.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -8227,91 +6962,29 @@ function henryVChapters(): Chapter[] {
 
 function mertonOfTheMoviesChapters(): Chapter[] {
   const bookId = 'merton-of-the-movies'
+  const base = 'https://Tushar.b-cdn.net/Merton%20of%20the%20Movies'
   const items: Array<[string, string]> = [
-    [
-      "Dirty Work at the Border",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/01%20-%20Dirty%20Work%20at%20the%20Border.mp3",
-    ],
-    [
-      "That Night - The Apartments of Cliffor Arm",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/02%20-%20That%20Night%20-%20The%20Apartments%20of%20Cliffor%20Arm....mp3",
-    ],
-    [
-      "Western Stuff",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/03%20-%20Western%20Stuff.mp3",
-    ],
-    [
-      "The Watcher at the Gate",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/04%20-%20The%20Watcher%20at%20the%20Gate.mp3",
-    ],
-    [
-      "A Breach in the City Walls",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/05%20-%20A%20Breach%20in%20the%20City%20Walls.mp3",
-    ],
-    [
-      "Under the Glass Tops, part 1",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/06a%20-%20Under%20the%20Glass%20Tops%2C%20part%201.mp3",
-    ],
-    [
-      "Under the Glass Tops, part 2",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/06b%20-%20Under%20the%20Glass%20Tops%2C%20part%202.mp3",
-    ],
-    [
-      "'Nothing To-Day, Dear!'",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/07%20-%20%27Nothing%20To-Day%2C%20Dear!%27.mp3",
-    ],
-    [
-      "Clifford Armytage, the Outlaw",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/08%20-%20Clifford%20Armytage%2C%20the%20Outlaw.mp3",
-    ],
-    [
-      "More Ways than One",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/09%20-%20More%20Ways%20than%20One.mp3",
-    ],
-    [
-      "Of Shattered Illusions",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/10%20-%20Of%20Shattered%20Illusions.mp3",
-    ],
-    [
-      "The Montague Girl Intervenes",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/11%20-%20The%20Montague%20Girl%20Intervenes.mp3",
-    ],
-    [
-      "Alias Harold Parmalee",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/12%20-%20Alias%20Harold%20Parmalee.mp3",
-    ],
-    [
-      "Genius Comes into Its Own",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/13%20-%20Genius%20Comes%20into%20Its%20Own.mp3",
-    ],
-    [
-      "Out There Where Men Are Men",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/14%20-%20Out%20There%20Where%20Men%20Are%20Men.mp3",
-    ],
-    [
-      "A New Trail",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/15%20-%20A%20New%20Trail.mp3",
-    ],
-    [
-      "Of Sarah Nevada Montague",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/16%20-%20Of%20Sarah%20Nevada%20Montague.mp3",
-    ],
-    [
-      "Miss Montague Uses Her Own Face",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/17%20-%20Miss%20Montague%20Uses%20Her%20Own%20Face.mp3",
-    ],
-    [
-      "'Five Reels - 500 Laughs'",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/18%20-%20%27Five%20Reels%20-%20500%20Laughs%27.mp3",
-    ],
-    [
-      "The Tragic Comedian",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/19%20-%20The%20Tragic%20Comedian.mp3",
-    ],
-    [
-      "Onward and Upward",
-      "https://audiobooks11.b-cdn.net/6e2dbca53b3763d2e1eeaec67c8d1888/20%20-%20Onward%20and%20Upward.mp3",
-    ],
+    ['Dirty Work at the Border', `${base}/01%20-%20Dirty%20Work%20at%20the%20Border.MP3`],
+    ['That Night - The Apartments of Cliffor Arm....', `${base}/02%20-%20That%20Night%20-%20The%20Apartments%20of%20Cliffor%20Arm....MP3`],
+    ['Western Stuff', `${base}/03%20-%20Western%20Stuff.MP3`],
+    ['The Watcher at the Gate', `${base}/04%20-%20The%20Watcher%20at%20the%20Gate.MP3`],
+    ['A Breach in the City Walls', `${base}/05%20-%20A%20Breach%20in%20the%20City%20Walls.MP3`],
+    ['Under the Glass Tops, part 1', `${base}/06a%20-%20Under%20the%20Glass%20Tops%2C%20part%201.MP3`],
+    ['Under the Glass Tops, part 2', `${base}/06b%20-%20Under%20the%20Glass%20Tops%2C%20part%202.MP3`],
+    ["'Nothing To-Day, Dear!'", `${base}/07%20-%20'Nothing%20To-Day%2C%20Dear!'.MP3`],
+    ['Clifford Armytage, the Outlaw', `${base}/08%20-%20Clifford%20Armytage%2C%20the%20Outlaw.MP3`],
+    ['More Ways than One', `${base}/09%20-%20More%20Ways%20than%20One.MP3`],
+    ['Of Shattered Illusions', `${base}/10%20-%20Of%20Shattered%20Illusions.MP3`],
+    ['The Montague Girl Intervenes', `${base}/11%20-%20The%20Montague%20Girl%20Intervenes.MP3`],
+    ['Alias Harold Parmalee', `${base}/12%20-%20Alias%20Harold%20Parmalee.MP3`],
+    ['Genius Comes into Its Own', `${base}/13%20-%20Genius%20Comes%20into%20Its%20Own.MP3`],
+    ['Out There Where Men Are Men', `${base}/14%20-%20Out%20There%20Where%20Men%20Are%20Men.MP3`],
+    ['A New Trail', `${base}/15%20-%20A%20New%20Trail.MP3`],
+    ['Of Sarah Nevada Montague', `${base}/16%20-%20Of%20Sarah%20Nevada%20Montague.MP3`],
+    ['Miss Montague Uses Her Own Face', `${base}/17%20-%20Miss%20Montague%20Uses%20Her%20Own%20Face.MP3`],
+    ["'Five Reels - 500 Laughs'", `${base}/18%20-%20'Five%20Reels%20-%20500%20Laughs'.MP3`],
+    ['The Tragic Comedian', `${base}/19%20-%20The%20Tragic%20Comedian.MP3`],
+    ['Onward and Upward', `${base}/20%20-%20Onward%20and%20Upward.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -8407,102 +7080,36 @@ function littlePrincessVersion3Chapters(): Chapter[] {
 
 function trueToTheOldFlagChapters(): Chapter[] {
   const bookId = 'true-to-the-old-flag'
+  const base = 'https://Tushar.b-cdn.net/True%20to%20the%20Old%20Flag'
   const items: Array<[string, string]> = [
-    [
-      "Preface",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/00%20-%20Preface.mp3",
-    ],
-    [
-      "Chapter 01 A Frontier Farm",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/01%20-%20Chapter%2001%20A%20Frontier%20Farm.mp3",
-    ],
-    [
-      "An Indian Raid",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/02%20-%20An%20Indian%20Raid.mp3",
-    ],
-    [
-      "The Redskin Attack",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/03%20-%20The%20Redskin%20Attack.mp3",
-    ],
-    [
-      "The Fight at Lexington",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/04%20-%20The%20Fight%20at%20Lexington.mp3",
-    ],
-    [
-      "Bunker's Hill",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/05%20-%20Bunker%27s%20Hill.mp3",
-    ],
-    [
-      "Scouting",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/06%20-%20Scouting.mp3",
-    ],
-    [
-      "In the Forest",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/07%20-%20In%20the%20Forest.mp3",
-    ],
-    [
-      "Quebec",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/08%20-%20Quebec.mp3",
-    ],
-    [
-      "The Surprise of Trenton",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/09%20-%20The%20Surprise%20of%20Trenton.mp3",
-    ],
-    [
-      "A Treacherous Planter",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/10%20-%20A%20Treacherous%20Planter.mp3",
-    ],
-    [
-      "The Capture of Philadelphia",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/11%20-%20The%20Capture%20of%20Philadelphia.mp3",
-    ],
-    [
-      "The Settler's Hut",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/12%20-%20The%20Settler%27s%20Hut.mp3",
-    ],
-    [
-      "Saratoga",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/13%20-%20Saratoga.mp3",
-    ],
-    [
-      "Rescued!",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/14%20-%20Rescued!.mp3",
-    ],
-    [
-      "The Island Refuge",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/15%20-%20The%20Island%20Refuge.mp3",
-    ],
-    [
-      "The Great Storm",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/16%20-%20The%20Great%20Storm.mp3",
-    ],
-    [
-      "The Scout's Story",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/17%20-%20The%20Scout%27s%20Story.mp3",
-    ],
-    [
-      "The Siege of Savannah",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/18%20-%20The%20Siege%20of%20Savannah.mp3",
-    ],
-    [
-      "In an American Prison",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/19%20-%20In%20an%20American%20Prison.mp3",
-    ],
-    [
-      "The War in South Carolina",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/20%20-%20The%20War%20in%20South%20Carolina.mp3",
-    ],
-    [
-      "The End of the Struggle",
-      "https://audiobooks11.b-cdn.net/6fb157a9105cf67d3fde981351b31a1f/21%20-%20The%20End%20of%20the%20Struggle.mp3",
-    ],
+    ['Preface',                    `${base}/00%20-%20Preface.MP3`],
+    ['Chapter 01 A Frontier Farm', `${base}/01%20-%20Chapter%2001%20A%20Frontier%20Farm.MP3`],
+    ['An Indian Raid',             `${base}/02%20-%20An%20Indian%20Raid.MP3`],
+    ['The Redskin Attack',         `${base}/03%20-%20The%20Redskin%20Attack.MP3`],
+    ['The Fight at Lexington',     `${base}/04%20-%20The%20Fight%20at%20Lexington.MP3`],
+    ["Bunker's Hill",              `${base}/05%20-%20Bunker%27s%20Hill.MP3`],
+    ['Scouting',                   `${base}/06%20-%20Scouting.MP3`],
+    ['In the Forest',              `${base}/07%20-%20In%20the%20Forest.MP3`],
+    ['Quebec',                     `${base}/08%20-%20Quebec.MP3`],
+    ['The Surprise of Trenton',    `${base}/09%20-%20The%20Surprise%20of%20Trenton.MP3`],
+    ['A Treacherous Planter',      `${base}/10%20-%20A%20Treacherous%20Planter.MP3`],
+    ['The Capture of Philadelphia',`${base}/11%20-%20The%20Capture%20of%20Philadelphia.MP3`],
+    ["The Settler's Hut",          `${base}/12%20-%20The%20Settler%27s%20Hut.MP3`],
+    ['Saratoga',                   `${base}/13%20-%20Saratoga.MP3`],
+    ['Rescued!',                   `${base}/14%20-%20Rescued!.MP3`],
+    ['The Island Refuge',          `${base}/15%20-%20The%20Island%20Refuge.MP3`],
+    ['The Great Storm',            `${base}/16%20-%20The%20Great%20Storm.MP3`],
+    ["The Scout's Story",          `${base}/17%20-%20The%20Scout%27s%20Story.MP3`],
+    ['The Siege of Savannah',      `${base}/18%20-%20The%20Siege%20of%20Savannah.MP3`],
+    ['In an American Prison',      `${base}/19%20-%20In%20an%20American%20Prison.MP3`],
+    ['The War in South Carolina',  `${base}/20%20-%20The%20War%20in%20South%20Carolina.MP3`],
+    ['The End of the Struggle',    `${base}/21%20-%20The%20End%20of%20the%20Struggle.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function emmaAlternateChapters(): Chapter[] {
   const bookId = 'emma-alternate'
   const items: Array<[string, string]> = [
@@ -9301,159 +7908,46 @@ function crimeAndPunishmentVersion2Chapters(): Chapter[] {
 
 function janeEyreVersion2Chapters(): Chapter[] {
   const bookId = 'jane-eyre-version-2'
+  const base = 'https://Tushar.b-cdn.net/Jane%20Eyre'
   const items: Array<[string, string]> = [
-    [
-      "Chapter 01",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2001.mp3",
-    ],
-    [
-      "Chapter 02",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2002.mp3",
-    ],
-    [
-      "Chapter 03",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2003.mp3",
-    ],
-    [
-      "Chapter 04",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2004.mp3",
-    ],
-    [
-      "Chapter 05",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2005.mp3",
-    ],
-    [
-      "Chapter 06",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2006.mp3",
-    ],
-    [
-      "Chapter 07",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2007.mp3",
-    ],
-    [
-      "Chapter 08",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2008.mp3",
-    ],
-    [
-      "Chapter 09",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2009.mp3",
-    ],
-    [
-      "Chapter 10",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2010.mp3",
-    ],
-    [
-      "Chapter 11",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2011.mp3",
-    ],
-    [
-      "Chapter 12",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2012.mp3",
-    ],
-    [
-      "Chapter 13",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2013.mp3",
-    ],
-    [
-      "Chapter 14",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2014.mp3",
-    ],
-    [
-      "Chapter 15",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2015.mp3",
-    ],
-    [
-      "Chapter 16",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2016.mp3",
-    ],
-    [
-      "Chapter 17",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2017.mp3",
-    ],
-    [
-      "Chapter 18",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2018.mp3",
-    ],
-    [
-      "Chapter 19",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2019.mp3",
-    ],
-    [
-      "Chapter 20",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2020.mp3",
-    ],
-    [
-      "Chapter 21",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2021.mp3",
-    ],
-    [
-      "Chapter 22",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2022.mp3",
-    ],
-    [
-      "Chapter 23",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2023.mp3",
-    ],
-    [
-      "Chapter 24",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2024.mp3",
-    ],
-    [
-      "Chapter 25",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2025.mp3",
-    ],
-    [
-      "Chapter 26",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2026.mp3",
-    ],
-    [
-      "Chapter 27",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2027.mp3",
-    ],
-    [
-      "Chapter 28",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2028.mp3",
-    ],
-    [
-      "Chapter 29",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2029.mp3",
-    ],
-    [
-      "Chapter 30",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2030.mp3",
-    ],
-    [
-      "Chapter 31",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2031.mp3",
-    ],
-    [
-      "Chapter 32",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2032.mp3",
-    ],
-    [
-      "Chapter 33",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2033.mp3",
-    ],
-    [
-      "Chapter 34",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2034.mp3",
-    ],
-    [
-      "Chapter 35",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2035.mp3",
-    ],
-    [
-      "Chapter 36",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2036.mp3",
-    ],
-    [
-      "Chapter 37",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2037.mp3",
-    ],
-    [
-      "Chapter 38",
-      "https://audiobooks11.b-cdn.net/7ab5758e3b1ac0a712648b44dd72b28f/Chapter%2038.mp3",
-    ],
+    ['Chapter 01', `${base}/Chapter%2001.MP3`],
+    ['Chapter 02', `${base}/Chapter%2002.MP3`],
+    ['Chapter 03', `${base}/Chapter%2003.MP3`],
+    ['Chapter 04', `${base}/Chapter%2004.MP3`],
+    ['Chapter 05', `${base}/Chapter%2005.MP3`],
+    ['Chapter 06', `${base}/Chapter%2006.MP3`],
+    ['Chapter 07', `${base}/Chapter%2007.MP3`],
+    ['Chapter 08', `${base}/Chapter%2008.MP3`],
+    ['Chapter 09', `${base}/Chapter%2009.MP3`],
+    ['Chapter 10', `${base}/Chapter%2010.MP3`],
+    ['Chapter 11', `${base}/Chapter%2011.MP3`],
+    ['Chapter 12', `${base}/Chapter%2012.MP3`],
+    ['Chapter 13', `${base}/Chapter%2013.MP3`],
+    ['Chapter 14', `${base}/Chapter%2014.MP3`],
+    ['Chapter 15', `${base}/Chapter%2015.MP3`],
+    ['Chapter 16', `${base}/Chapter%2016.MP3`],
+    ['Chapter 17', `${base}/Chapter%2017.MP3`],
+    ['Chapter 18', `${base}/Chapter%2018.MP3`],
+    ['Chapter 19', `${base}/Chapter%2019.MP3`],
+    ['Chapter 20', `${base}/Chapter%2020.MP3`],
+    ['Chapter 21', `${base}/Chapter%2021.MP3`],
+    ['Chapter 22', `${base}/Chapter%2022.MP3`],
+    ['Chapter 23', `${base}/Chapter%2023.MP3`],
+    ['Chapter 24', `${base}/Chapter%2024.MP3`],
+    ['Chapter 25', `${base}/Chapter%2025.MP3`],
+    ['Chapter 26', `${base}/Chapter%2026.MP3`],
+    ['Chapter 27', `${base}/Chapter%2027.MP3`],
+    ['Chapter 28', `${base}/Chapter%2028.MP3`],
+    ['Chapter 29', `${base}/Chapter%2029.MP3`],
+    ['Chapter 30', `${base}/Chapter%2030.MP3`],
+    ['Chapter 31', `${base}/Chapter%2031.MP3`],
+    ['Chapter 32', `${base}/Chapter%2032.MP3`],
+    ['Chapter 33', `${base}/Chapter%2033.MP3`],
+    ['Chapter 34', `${base}/Chapter%2034.MP3`],
+    ['Chapter 35', `${base}/Chapter%2035.MP3`],
+    ['Chapter 36', `${base}/Chapter%2036.MP3`],
+    ['Chapter 37', `${base}/Chapter%2037.MP3`],
+    ['Chapter 38', `${base}/Chapter%2038.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
@@ -9463,872 +7957,209 @@ function janeEyreVersion2Chapters(): Chapter[] {
 
 function greatGatsbyVersion3Chapters(): Chapter[] {
   const bookId = 'great-gatsby-version-3'
+  const base = 'https://Tushar.b-cdn.net/The%20Great%20Gatsby%20(Version%203)'
   const items: Array<[string, string]> = [
-    [
-      "Chapter I",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/I.mp3",
-    ],
-    [
-      "Chapter II",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/II.mp3",
-    ],
-    [
-      "Chapter III",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/III.mp3",
-    ],
-    [
-      "Chapter IV",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/IV.mp3",
-    ],
-    [
-      "Chapter V",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/V.mp3",
-    ],
-    [
-      "Chapter VI",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/VI.mp3",
-    ],
-    [
-      "Chapter VII",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/VII.mp3",
-    ],
-    [
-      "Chapter VIII",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/VIII.mp3",
-    ],
-    [
-      "Chapter IX",
-      "https://audiobooks11.b-cdn.net/7b8a9879e76f011c4b9cf5e2ad4c7535/IX.mp3",
-    ],
+    ['Chapter I',    `${base}/I.MP3`],
+    ['Chapter II',   `${base}/II.MP3`],
+    ['Chapter III',  `${base}/III.MP3`],
+    ['Chapter IV',   `${base}/IV.MP3`],
+    ['Chapter V',    `${base}/V.MP3`],
+    ['Chapter VI',   `${base}/VI.MP3`],
+    ['Chapter VII',  `${base}/VII.MP3`],
+    ['Chapter VIII', `${base}/VIII.MP3`],
+    ['Chapter IX',   `${base}/IX.MP3`],
   ]
-
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
-function taleOfTwoCitiesChapters(): Chapter[] {
-  const bookId = 'tale-of-two-cities'
-  const items: Array<[string, string]> = [
-    [
-      "I.I: The Period",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/I.I_%20The%20Period.mp3",
-    ],
-    [
-      "I.II: The Mail",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/I.II_%20The%20Mail.mp3",
-    ],
-    [
-      "I.III: The Night Shadows",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/I.III_%20The%20Night%20Shadows.mp3",
-    ],
-    [
-      "I.IV: The Preparation",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/I.IV_%20The%20Preparation.mp3",
-    ],
-    [
-      "I.V: The Wineshop",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/I.V_%20The%20Wineshop.mp3",
-    ],
-    [
-      "I.VI: The Shoemaker",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/I.VI_%20The%20Shoemaker.mp3",
-    ],
-    [
-      "II.I: Five Years Later",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.I_%20Five%20Years%20Later.mp3",
-    ],
-    [
-      "II.II: A Sight",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.II_%20A%20Sight.mp3",
-    ],
-    [
-      "II.III: A Disappointment",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.III_%20A%20Disappointment.mp3",
-    ],
-    [
-      "II.IV: Congratulatory",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.IV_%20Congratulatory.mp3",
-    ],
-    [
-      "II.V: The Jackal",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.V_%20The%20Jackal.mp3",
-    ],
-    [
-      "II.VI: Hundreds of People",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.VI_%20Hundreds%20of%20People.mp3",
-    ],
-    [
-      "II.VII: Monseigneur in Town",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.VII_%20Monseigneur%20in%20Town.mp3",
-    ],
-    [
-      "II.VIII: Monseigneur in the Country",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.VIII_%20Monseigneur%20in%20the%20Country.mp3",
-    ],
-    [
-      "II.IX: The Gorgon's Head",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.IX_%20The%20Gorgon's%20Head.mp3",
-    ],
-    [
-      "II.X: Two Promises",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.X_%20Two%20Promises.mp3",
-    ],
-    [
-      "II.XI: A Companion Picture",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XI_%20A%20Companion%20Picture.mp3",
-    ],
-    [
-      "II.XII: The Fellow of Delicacy",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XII_%20The%20Fellow%20of%20Delicacy.mp3",
-    ],
-    [
-      "II.XIII: The Fellow of no Delicacy",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XIII_%20The%20Fellow%20of%20no%20Delicacy.mp3",
-    ],
-    [
-      "II.XIV: The Honest Tradesman",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XIV_%20The%20Honest%20Tradesman.mp3",
-    ],
-    [
-      "II.XV: Knitting",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XV_%20Knitting.mp3",
-    ],
-    [
-      "II.XVI: Still Knitting",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XVI_%20Still%20Knitting.mp3",
-    ],
-    [
-      "II.XVII: One Night",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XVII_%20One%20Night.mp3",
-    ],
-    [
-      "II.XVIII: Nine Days",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XVIII_%20Nine%20Days.mp3",
-    ],
-    [
-      "II.XIX: An Opinion",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XIX_%20An%20Opinion.mp3",
-    ],
-    [
-      "II.XX: A Plea",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XX_%20A%20Plea.mp3",
-    ],
-    [
-      "II.XXI: Echoing Footsteps",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XXI_%20Echoing%20Footsteps.mp3",
-    ],
-    [
-      "II.XXII: The Sea Still Rises",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XXII_%20The%20Sea%20Still%20Rises.mp3",
-    ],
-    [
-      "II.XXIII: Fire Rises",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XXIII_%20Fire%20Rises.mp3",
-    ],
-    [
-      "II.XXIV: Drawn to the Loadstone Rock",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/II.XXIV_%20Drawn%20to%20the%20Loadstone%20Rock.mp3",
-    ],
-    [
-      "III.I: In Secret",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.I_%20In%20Secret.mp3",
-    ],
-    [
-      "III.II: The Grindstone",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.II_%20The%20Grindstone.mp3",
-    ],
-    [
-      "III.III: The Shadow",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.III_%20The%20Shadow.mp3",
-    ],
-    [
-      "III.IV: Calm in Storm",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.IV_%20Calm%20in%20Storm.mp3",
-    ],
-    [
-      "III.V: The Woodsawyer",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.V_%20The%20Woodsawyer.mp3",
-    ],
-    [
-      "III.VI: Triumph",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.VI_%20Triumph.mp3",
-    ],
-    [
-      "III.VII: A Knock at the Door",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.VII_%20A%20Knock%20at%20the%20Door.mp3",
-    ],
-    [
-      "III.VIII: A Hand at Cards",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.VIII_%20A%20Hand%20at%20Cards.mp3",
-    ],
-    [
-      "III.IX: The Game Made",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.IX_%20The%20Game%20Made.mp3",
-    ],
-    [
-      "III.X: The Substance of the Shadow",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.X_%20The%20Substance%20of%20the%20Shadow.mp3",
-    ],
-    [
-      "III.XI: Dusk",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.XI_%20Dusk.mp3",
-    ],
-    [
-      "III.XII: Darkness",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.XII_%20Darkness.mp3",
-    ],
-    [
-      "III.XIII: Fiftytwo",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.XIII_%20Fiftytwo.mp3",
-    ],
-    [
-      "III.XIV: The Knitting Done",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.XIV_%20The%20Knitting%20Done.mp3",
-    ],
-    [
-      "III.XV: The Footsteps Die Out For Ever",
-      "https://audiobooks11.b-cdn.net/7e00728ef1d346b497970b7541b64675/III.XV_%20The%20Footsteps%20Die%20Out%20For%20Ever.mp3",
-    ],
-  ]
-
-  return items.map(([title, audio], index) =>
-    chapter(bookId, index + 1, title, audio),
-  )
-}
-
 function holyKoranChapters(): Chapter[] {
   const bookId = 'holy-koran'
+  const base = 'https://Tushar.b-cdn.net/The%20Holy%20Koran'
   const items: Array<[string, string]> = [
-    [
-      "Surah 001: The Opening (Al-Fatiha)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20001_%20The%20Opening%20(Al-Fatiha).mp3",
-    ],
-    [
-      "Surah 002: The cow (Al-Baqara) Part 1",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20002_%20The%20cow%20(Al-Baqara)%20Part%201.mp3",
-    ],
-    [
-      "Surah 002: The cow (Al-Baqara) Part 2",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20002_%20The%20cow%20(Al-Baqara)%20Part%202.mp3",
-    ],
-    [
-      "Surah 003: The Family Of 'Imran (Al-E-Imran)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20003_%20The%20Family%20Of%20'Imran%20(Al-E-Imran).mp3",
-    ],
-    [
-      "Surah 004: Women (An-Nisa)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20004_%20Women%20(An-Nisa).mp3",
-    ],
-    [
-      "Surah 005: The Table (Al-Maeda)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20005_%20The%20Table%20(Al-Maeda).mp3",
-    ],
-    [
-      "Surah 006: Cattle (Al-Anaam)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20006_%20Cattle%20(Al-Anaam).mp3",
-    ],
-    [
-      "Surah 007: The Heights (Al-Araf)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20007_%20The%20Heights%20(Al-Araf).mp3",
-    ],
-    [
-      "Surah 008: Spoils Of War (Al-Anfal)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20008_%20Spoils%20Of%20War%20(Al-Anfal).mp3",
-    ],
-    [
-      "Surah 009: Repentance (Al-Tawba)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20009_%20Repentance%20(Al-Tawba).mp3",
-    ],
-    [
-      "Surah 010: Jonah (Yunus)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20010_%20Jonah%20(Yunus).mp3",
-    ],
-    [
-      "Surah 011: Hud",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20011_%20Hud.mp3",
-    ],
-    [
-      "Surah 012: Joseph (Yusuf)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20012_%20Joseph%20(Yusuf).mp3",
-    ],
-    [
-      "Surah 013: The Thunder (Al-Rad)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20013_%20The%20Thunder%20(Al-Rad).mp3",
-    ],
-    [
-      "Surah 014: Abraham (Ibrahim)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20014_%20Abraham%20(Ibrahim).mp3",
-    ],
-    [
-      "Surah 015: Stoneland (Al-Hijr)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20015_%20Stoneland%20(Al-Hijr).mp3",
-    ],
-    [
-      "Surah 016: The Bee (An-Nahl)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20016_%20The%20Bee%20(An-Nahl).mp3",
-    ],
-    [
-      "Surah 017: The Night Journey (Al-Isra)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20017_%20The%20Night%20Journey%20(Al-Isra).mp3",
-    ],
-    [
-      "Surah 018: The Cave (Al-Kahf)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20018_%20The%20Cave%20(Al-Kahf).mp3",
-    ],
-    [
-      "Surah 019: Mary (Maryam)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20019_%20Mary%20(Maryam).mp3",
-    ],
-    [
-      "Surah 020: Ta-Ha",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20020_%20Ta-Ha.mp3",
-    ],
-    [
-      "Surah 021: The Prophets (Al-Anbiya)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20021_%20The%20Prophets%20(Al-Anbiya).mp3",
-    ],
-    [
-      "Surah 022: The Pilgrimage (Al-Hajj)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20022_%20The%20Pilgrimage%20(Al-Hajj).mp3",
-    ],
-    [
-      "Surah 023: The Believers (Al-Mumenoon)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20023_%20The%20Believers%20(Al-Mumenoon).mp3",
-    ],
-    [
-      "Surah 024: The Light (Al-Noor)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20024_%20The%20Light%20(Al-Noor).mp3",
-    ],
-    [
-      "Surah 025: The Standard (Al-Furqan)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20025_%20The%20Standard%20(Al-Furqan).mp3",
-    ],
-    [
-      "Surah 026: The Poets (Al-Shuara)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20026_%20The%20Poets%20(Al-Shuara).mp3",
-    ],
-    [
-      "Surah 027: The Ants (Al-Naml)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20027_%20The%20Ants%20(Al-Naml).mp3",
-    ],
-    [
-      "Surah 028: The Stories (Al-Qasas)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20028_%20The%20Stories%20(Al-Qasas).mp3",
-    ],
-    [
-      "Surah 029: The Spider (Al-Ankaboot)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20029_%20The%20Spider%20(Al-Ankaboot).mp3",
-    ],
-    [
-      "Surah 030: The Romans (Al-Room)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20030_%20The%20Romans%20(Al-Room).mp3",
-    ],
-    [
-      "Surah 031: Luqman",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20031_%20Luqman.mp3",
-    ],
-    [
-      "Surah 032: The Worship (As-Sajda)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20032_%20The%20Worship%20(As-Sajda).mp3",
-    ],
-    [
-      "Surah 033: The Clans (Al-Ahzab)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20033_%20The%20Clans%20(Al-Ahzab).mp3",
-    ],
-    [
-      "Surah 034: Saba",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20034_%20Saba.mp3",
-    ],
-    [
-      "Surah 035: The Originator (Fatir)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20035_%20The%20Originator%20(Fatir).mp3",
-    ],
-    [
-      "Surah 036: Ya-seen",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20036_%20Ya-seen.mp3",
-    ],
-    [
-      "Surah 037: Those Who Set The Ranks (As-Saaffat)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20037_%20Those%20Who%20Set%20The%20Ranks%20(As-Saaffat).mp3",
-    ],
-    [
-      "Surah 038: The Letter Sad",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20038_%20The%20Letter%20Sad.mp3",
-    ],
-    [
-      "Surah 039: The Troops (Az-Zumar)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20039_%20The%20Troops%20(Az-Zumar).mp3",
-    ],
-    [
-      "Surah 040: The Forgiver (God) (Al-Ghafir)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20040_%20The%20Forgiver%20(God)%20(Al-Ghafir).mp3",
-    ],
-    [
-      "Surah 041: Explained In Detail (Fussilat)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20041_%20Explained%20In%20Detail%20(Fussilat).mp3",
-    ],
-    [
-      "Surah 042: Council (Ash-Shura)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20042_%20Council%20(Ash-Shura).mp3",
-    ],
-    [
-      "Surah 043: Ornaments Of Gold (Az-Zukhruf)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20043_%20Ornaments%20Of%20Gold%20(Az-Zukhruf).mp3",
-    ],
-    [
-      "Surah 044: Smoke (Ad-Dukhan)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20044_%20Smoke%20(Ad-Dukhan).mp3",
-    ],
-    [
-      "Surah 045: Crouching (Al-Jathiya)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20045_%20Crouching%20(Al-Jathiya).mp3",
-    ],
-    [
-      "Surah 046: The Wind-Curved Sandhills (Al-Ahqaf)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20046_%20The%20Wind-Curved%20Sandhills%20(Al-Ahqaf).mp3",
-    ],
-    [
-      "Surah 047: Muhammad",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20047_%20Muhammad.mp3",
-    ],
-    [
-      "Surah 048: Victory (Al-Fath)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20048_%20Victory%20(Al-Fath).mp3",
-    ],
-    [
-      "Surah 049: The Private Apartments (Al-Hujraat)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20049_%20The%20Private%20Apartments%20(Al-Hujraat).mp3",
-    ],
-    [
-      "Surah 050: The Letter Qaf",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20050_%20The%20Letter%20Qaf.mp3",
-    ],
-    [
-      "Surah 051: The Winnowing Winds (Adh-Dhariyat)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20051_%20The%20Winnowing%20Winds%20(Adh-Dhariyat).mp3",
-    ],
-    [
-      "Surah 052: The Mount (At-Tur)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20052_%20The%20Mount%20(At-Tur).mp3",
-    ],
-    [
-      "Surah 053: The Star (An-Najm)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20053_%20The%20Star%20(An-Najm).mp3",
-    ],
-    [
-      "Surah 054: The Moon (Al-Qamar)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20054_%20The%20Moon%20(Al-Qamar).mp3",
-    ],
-    [
-      "Surah 055: The Beneficent (Ar-Rahman)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20055_%20The%20Beneficent%20(Ar-Rahman).mp3",
-    ],
-    [
-      "Surah 056: The Event (Al-Waqia)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20056_%20The%20Event%20(Al-Waqia).mp3",
-    ],
-    [
-      "Surah 057: The Iron (Al-Hadid)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20057_%20The%20Iron%20(Al-Hadid).mp3",
-    ],
-    [
-      "Surah 058: The Pleading Woman (Al-Mujadila)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20058_%20The%20Pleading%20Woman%20(Al-Mujadila).mp3",
-    ],
-    [
-      "Surah 059: Exile (Al-Hashr)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20059_%20Exile%20(Al-Hashr).mp3",
-    ],
-    [
-      "Surah 060: She that is to be Examined (Al-Mumtahina)",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surah%20060_%20She%20that%20is%20to%20be%20Examined%20(Al-Mumtahina).mp3",
-    ],
-    [
-      "Surahs 061-065",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20061-065.mp3",
-    ],
-    [
-      "Surahs 066-070",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20066-070.mp3",
-    ],
-    [
-      "Surahs 071-075",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20071-075.mp3",
-    ],
-    [
-      "Surahs 076-080",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20076-080.mp3",
-    ],
-    [
-      "Surahs 081-085",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20081-085.mp3",
-    ],
-    [
-      "Surahs 086-090",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20086-090.mp3",
-    ],
-    [
-      "Surahs 091-095",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20091-095.mp3",
-    ],
-    [
-      "Surahs 096-100",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20096-100.mp3",
-    ],
-    [
-      "Surahs 101-114",
-      "https://audiobooks11.b-cdn.net/7e7df5a786ca2a98535488593f03d1d8/Surahs%20101-114.mp3",
-    ],
+    ['Surah 001: The Opening (Al-Fatiha)',                      `${base}/Surah%20001_%20The%20Opening%20(Al-Fatiha).MP3`],
+    ['Surah 002: The cow (Al-Baqara) Part 1',                  `${base}/Surah%20002_%20The%20cow%20(Al-Baqara)%20Part%201.MP3`],
+    ['Surah 002: The cow (Al-Baqara) Part 2',                  `${base}/Surah%20002_%20The%20cow%20(Al-Baqara)%20Part%202.MP3`],
+    ["Surah 003: The Family Of 'Imran (Al-E-Imran)",           `${base}/Surah%20003_%20The%20Family%20Of%20'Imran%20(Al-E-Imran).MP3`],
+    ['Surah 004: Women (An-Nisa)',                              `${base}/Surah%20004_%20Women%20(An-Nisa).MP3`],
+    ['Surah 005: The Table (Al-Maeda)',                         `${base}/Surah%20005_%20The%20Table%20(Al-Maeda).MP3`],
+    ['Surah 006: Cattle (Al-Anaam)',                            `${base}/Surah%20006_%20Cattle%20(Al-Anaam).MP3`],
+    ['Surah 007: The Heights (Al-Araf)',                        `${base}/Surah%20007_%20The%20Heights%20(Al-Araf).MP3`],
+    ['Surah 008: Spoils Of War (Al-Anfal)',                     `${base}/Surah%20008_%20Spoils%20Of%20War%20(Al-Anfal).MP3`],
+    ['Surah 009: Repentance (Al-Tawba)',                        `${base}/Surah%20009_%20Repentance%20(Al-Tawba).MP3`],
+    ['Surah 010: Jonah (Yunus)',                                `${base}/Surah%20010_%20Jonah%20(Yunus).MP3`],
+    ['Surah 011: Hud',                                         `${base}/Surah%20011_%20Hud.MP3`],
+    ['Surah 012: Joseph (Yusuf)',                               `${base}/Surah%20012_%20Joseph%20(Yusuf).MP3`],
+    ['Surah 013: The Thunder (Al-Rad)',                         `${base}/Surah%20013_%20The%20Thunder%20(Al-Rad).MP3`],
+    ['Surah 014: Abraham (Ibrahim)',                            `${base}/Surah%20014_%20Abraham%20(Ibrahim).MP3`],
+    ['Surah 015: Stoneland (Al-Hijr)',                          `${base}/Surah%20015_%20Stoneland%20(Al-Hijr).MP3`],
+    ['Surah 016: The Bee (An-Nahl)',                            `${base}/Surah%20016_%20The%20Bee%20(An-Nahl).MP3`],
+    ['Surah 017: The Night Journey (Al-Isra)',                  `${base}/Surah%20017_%20The%20Night%20Journey%20(Al-Isra).MP3`],
+    ['Surah 018: The Cave (Al-Kahf)',                           `${base}/Surah%20018_%20The%20Cave%20(Al-Kahf).MP3`],
+    ['Surah 019: Mary (Maryam)',                                `${base}/Surah%20019_%20Mary%20(Maryam).MP3`],
+    ['Surah 020: Ta-Ha',                                        `${base}/Surah%20020_%20Ta-Ha.MP3`],
+    ['Surah 021: The Prophets (Al-Anbiya)',                     `${base}/Surah%20021_%20The%20Prophets%20(Al-Anbiya).MP3`],
+    ['Surah 022: The Pilgrimage (Al-Hajj)',                     `${base}/Surah%20022_%20The%20Pilgrimage%20(Al-Hajj).MP3`],
+    ['Surah 023: The Believers (Al-Mumenoon)',                  `${base}/Surah%20023_%20The%20Believers%20(Al-Mumenoon).MP3`],
+    ['Surah 024: The Light (Al-Noor)',                          `${base}/Surah%20024_%20The%20Light%20(Al-Noor).MP3`],
+    ['Surah 025: The Standard (Al-Furqan)',                     `${base}/Surah%20025_%20The%20Standard%20(Al-Furqan).MP3`],
+    ['Surah 026: The Poets (Al-Shuara)',                        `${base}/Surah%20026_%20The%20Poets%20(Al-Shuara).MP3`],
+    ['Surah 027: The Ants (Al-Naml)',                           `${base}/Surah%20027_%20The%20Ants%20(Al-Naml).MP3`],
+    ['Surah 028: The Stories (Al-Qasas)',                       `${base}/Surah%20028_%20The%20Stories%20(Al-Qasas).MP3`],
+    ['Surah 029: The Spider (Al-Ankaboot)',                     `${base}/Surah%20029_%20The%20Spider%20(Al-Ankaboot).MP3`],
+    ['Surah 030: The Romans (Al-Room)',                         `${base}/Surah%20030_%20The%20Romans%20(Al-Room).MP3`],
+    ['Surah 031: Luqman',                                       `${base}/Surah%20031_%20Luqman.MP3`],
+    ['Surah 032: The Worship (As-Sajda)',                       `${base}/Surah%20032_%20The%20Worship%20(As-Sajda).MP3`],
+    ['Surah 033: The Clans (Al-Ahzab)',                         `${base}/Surah%20033_%20The%20Clans%20(Al-Ahzab).MP3`],
+    ['Surah 034: Saba',                                         `${base}/Surah%20034_%20Saba.MP3`],
+    ['Surah 035: The Originator (Fatir)',                       `${base}/Surah%20035_%20The%20Originator%20(Fatir).MP3`],
+    ['Surah 036: Ya-seen',                                      `${base}/Surah%20036_%20Ya-seen.MP3`],
+    ['Surah 037: Those Who Set The Ranks (As-Saaffat)',         `${base}/Surah%20037_%20Those%20Who%20Set%20The%20Ranks%20(As-Saaffat).MP3`],
+    ['Surah 038: The Letter Sad',                               `${base}/Surah%20038_%20The%20Letter%20Sad.MP3`],
+    ['Surah 039: The Troops (Az-Zumar)',                        `${base}/Surah%20039_%20The%20Troops%20(Az-Zumar).MP3`],
+    ['Surah 040: The Forgiver (God) (Al-Ghafir)',               `${base}/Surah%20040_%20The%20Forgiver%20(God)%20(Al-Ghafir).MP3`],
+    ['Surah 041: Explained In Detail (Fussilat)',               `${base}/Surah%20041_%20Explained%20In%20Detail%20(Fussilat).MP3`],
+    ['Surah 042: Council (Ash-Shura)',                          `${base}/Surah%20042_%20Council%20(Ash-Shura).MP3`],
+    ['Surah 043: Ornaments Of Gold (Az-Zukhruf)',               `${base}/Surah%20043_%20Ornaments%20Of%20Gold%20(Az-Zukhruf).MP3`],
+    ['Surah 044: Smoke (Ad-Dukhan)',                            `${base}/Surah%20044_%20Smoke%20(Ad-Dukhan).MP3`],
+    ['Surah 045: Crouching (Al-Jathiya)',                       `${base}/Surah%20045_%20Crouching%20(Al-Jathiya).MP3`],
+    ['Surah 046: The Wind-Curved Sandhills (Al-Ahqaf)',         `${base}/Surah%20046_%20The%20Wind-Curved%20Sandhills%20(Al-Ahqaf).MP3`],
+    ['Surah 047: Muhammad',                                     `${base}/Surah%20047_%20Muhammad.MP3`],
+    ['Surah 048: Victory (Al-Fath)',                            `${base}/Surah%20048_%20Victory%20(Al-Fath).MP3`],
+    ['Surah 049: The Private Apartments (Al-Hujraat)',          `${base}/Surah%20049_%20The%20Private%20Apartments%20(Al-Hujraat).MP3`],
+    ['Surah 050: The Letter Qaf',                               `${base}/Surah%20050_%20The%20Letter%20Qaf.MP3`],
+    ['Surah 051: The Winnowing Winds (Adh-Dhariyat)',           `${base}/Surah%20051_%20The%20Winnowing%20Winds%20(Adh-Dhariyat).MP3`],
+    ['Surah 052: The Mount (At-Tur)',                           `${base}/Surah%20052_%20The%20Mount%20(At-Tur).MP3`],
+    ['Surah 053: The Star (An-Najm)',                           `${base}/Surah%20053_%20The%20Star%20(An-Najm).MP3`],
+    ['Surah 054: The Moon (Al-Qamar)',                          `${base}/Surah%20054_%20The%20Moon%20(Al-Qamar).MP3`],
+    ['Surah 055: The Beneficent (Ar-Rahman)',                   `${base}/Surah%20055_%20The%20Beneficent%20(Ar-Rahman).MP3`],
+    ['Surah 056: The Event (Al-Waqia)',                         `${base}/Surah%20056_%20The%20Event%20(Al-Waqia).MP3`],
+    ['Surah 057: The Iron (Al-Hadid)',                          `${base}/Surah%20057_%20The%20Iron%20(Al-Hadid).MP3`],
+    ['Surah 058: The Pleading Woman (Al-Mujadila)',             `${base}/Surah%20058_%20The%20Pleading%20Woman%20(Al-Mujadila).MP3`],
+    ['Surah 059: Exile (Al-Hashr)',                             `${base}/Surah%20059_%20Exile%20(Al-Hashr).MP3`],
+    ['Surah 060: She that is to be Examined (Al-Mumtahin',     `${base}/Surah%20060_%20She%20that%20is%20to%20be%20Examined%20(Al-Mumtahin.MP3`],
+    ['Surahs 061-065',                                          `${base}/Surahs%20061-065.MP3`],
+    ['Surahs 066-070',                                          `${base}/Surahs%20066-070.MP3`],
+    ['Surahs 071-075',                                          `${base}/Surahs%20071-075.MP3`],
+    ['Surahs 076-080',                                          `${base}/Surahs%20076-080.MP3`],
+    ['Surahs 081-085',                                          `${base}/Surahs%20081-085.MP3`],
+    ['Surahs 086-090',                                          `${base}/Surahs%20086-090.MP3`],
+    ['Surahs 091-095',                                          `${base}/Surahs%20091-095.MP3`],
+    ['Surahs 096-100',                                          `${base}/Surahs%20096-100.MP3`],
+    ['Surahs 101-114',                                          `${base}/Surahs%20101-114.MP3`],
   ]
-
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function adventuresOfPinocchioChapters(): Chapter[] {
   const bookId = 'adventures-of-pinocchio'
+  const base = 'https://Tushar.b-cdn.net/The%20Adventures%20of%20Pinocchio'
   const items: Array<[string, string]> = [
-    [
-      "Chapter 01",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2001.mp3",
-    ],
-    [
-      "Chapter 02",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2002.mp3",
-    ],
-    [
-      "Chapter 03",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2003.mp3",
-    ],
-    [
-      "Chapter 04",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2004.mp3",
-    ],
-    [
-      "Chapter 05",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2005.mp3",
-    ],
-    [
-      "Chapter 06",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2006.mp3",
-    ],
-    [
-      "Chapter 07",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2007.mp3",
-    ],
-    [
-      "Chapter 08",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2008.mp3",
-    ],
-    [
-      "Chapter 09",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2009.mp3",
-    ],
-    [
-      "Chapter 10",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2010.mp3",
-    ],
-    [
-      "Chapter 11",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2011.mp3",
-    ],
-    [
-      "Chapter 12",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2012.mp3",
-    ],
-    [
-      "Chapter 13",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2013.mp3",
-    ],
-    [
-      "Chapter 14",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2014.mp3",
-    ],
-    [
-      "Chapter 15",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2015.mp3",
-    ],
-    [
-      "Chapter 16",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2016.mp3",
-    ],
-    [
-      "Chapter 17",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2017.mp3",
-    ],
-    [
-      "Chapter 18",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2018.mp3",
-    ],
-    [
-      "Chapter 19",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2019.mp3",
-    ],
-    [
-      "Chapter 20",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2020.mp3",
-    ],
-    [
-      "Chapter 21",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2021.mp3",
-    ],
-    [
-      "Chapter 22",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2022.mp3",
-    ],
-    [
-      "Chapter 23",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapte%2023.mp3",
-    ],
-    [
-      "Chapter 24",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2024.mp3",
-    ],
-    [
-      "Chapter 25",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2025.mp3",
-    ],
-    [
-      "Chapter 26",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2026.mp3",
-    ],
-    [
-      "Chapter 27",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2027.mp3",
-    ],
-    [
-      "Chapter 28",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2028.mp3",
-    ],
-    [
-      "Chapter 29",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2029.mp3",
-    ],
-    [
-      "Chapter 30",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2030.mp3",
-    ],
-    [
-      "Chapter 31",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2031.mp3",
-    ],
-    [
-      "Chapter 32",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2032.mp3",
-    ],
-    [
-      "Chapter 33",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2033.mp3",
-    ],
-    [
-      "Chapter 34",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2034.mp3",
-    ],
-    [
-      "Chapter 35",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2035.mp3",
-    ],
-    [
-      "Chapter 36",
-      "https://audiobooks11.b-cdn.net/7f016aedd590110b8478d59b1ab26dc3/Chapter%2036.mp3",
-    ],
+    ['Chapter 01', `${base}/Chapter%2001.MP3`],
+    ['Chapter 02', `${base}/Chapter%2002.MP3`],
+    ['Chapter 03', `${base}/Chapter%2003.MP3`],
+    ['Chapter 04', `${base}/Chapter%2004.MP3`],
+    ['Chapter 05', `${base}/Chapter%2005.MP3`],
+    ['Chapter 06', `${base}/Chapter%2006.MP3`],
+    ['Chapter 07', `${base}/Chapter%2007.MP3`],
+    ['Chapter 08', `${base}/Chapter%2008.MP3`],
+    ['Chapter 09', `${base}/Chapter%2009.MP3`],
+    ['Chapter 10', `${base}/Chapter%2010.MP3`],
+    ['Chapter 11', `${base}/Chapter%2011.MP3`],
+    ['Chapter 12', `${base}/Chapter%2012.MP3`],
+    ['Chapter 13', `${base}/Chapter%2013.MP3`],
+    ['Chapter 14', `${base}/Chapter%2014.MP3`],
+    ['Chapter 15', `${base}/Chapter%2015.MP3`],
+    ['Chapter 16', `${base}/Chapter%2016.MP3`],
+    ['Chapter 17', `${base}/Chapter%2017.MP3`],
+    ['Chapter 18', `${base}/Chapter%2018.MP3`],
+    ['Chapter 19', `${base}/Chapter%2019.MP3`],
+    ['Chapter 20', `${base}/Chapter%2020.MP3`],
+    ['Chapter 21', `${base}/Chapter%2021.MP3`],
+    ['Chapter 22', `${base}/Chapter%2022.MP3`],
+    ['Chapter 23', `${base}/Chapte%2023.MP3`],
+    ['Chapter 24', `${base}/Chapter%2024.MP3`],
+    ['Chapter 25', `${base}/Chapter%2025.MP3`],
+    ['Chapter 26', `${base}/Chapter%2026.MP3`],
+    ['Chapter 27', `${base}/Chapter%2027.MP3`],
+    ['Chapter 28', `${base}/Chapter%2028.MP3`],
+    ['Chapter 29', `${base}/Chapter%2029.MP3`],
+    ['Chapter 30', `${base}/Chapter%2030.MP3`],
+    ['Chapter 31', `${base}/Chapter%2031.MP3`],
+    ['Chapter 32', `${base}/Chapter%2032.MP3`],
+    ['Chapter 33', `${base}/Chapter%2033.MP3`],
+    ['Chapter 34', `${base}/Chapter%2034.MP3`],
+    ['Chapter 35', `${base}/Chapter%2035.MP3`],
+    ['Chapter 36', `${base}/Chapter%2036.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function candideChapters(): Chapter[] {
   const bookId = 'candide'
+  const base = 'https://Tushar.b-cdn.net/Candide'
   const items: Array<[string, string]> = [
-    [
-      "Chapter 00",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2000.mp3",
-    ],
-    [
-      "Chapter 01",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2001.mp3",
-    ],
-    [
-      "Chapter 02",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2002.mp3",
-    ],
-    [
-      "Chapter 03",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2003.mp3",
-    ],
-    [
-      "Chapter 04",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2004.mp3",
-    ],
-    [
-      "Chapter 05",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2005.mp3",
-    ],
-    [
-      "Chapter 06",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2006.mp3",
-    ],
-    [
-      "Chapter 07",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2007.mp3",
-    ],
-    [
-      "Chapter 08",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2008.mp3",
-    ],
-    [
-      "Chapter 09",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2009.mp3",
-    ],
-    [
-      "Chapter 10",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2010.mp3",
-    ],
-    [
-      "Chapter 11",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2011.mp3",
-    ],
-    [
-      "Chapter 12",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2012.mp3",
-    ],
-    [
-      "Chapter 13",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2013.mp3",
-    ],
-    [
-      "Chapter 14",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2014.mp3",
-    ],
-    [
-      "Chapter 15",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2015.mp3",
-    ],
-    [
-      "Chapter 16",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2016.mp3",
-    ],
-    [
-      "Chapter 17",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2017.mp3",
-    ],
-    [
-      "Chapter 18",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2018.mp3",
-    ],
-    [
-      "Chapter 19",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2019.mp3",
-    ],
-    [
-      "Chapter 20",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2020.mp3",
-    ],
-    [
-      "Chapter 21",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2021.mp3",
-    ],
-    [
-      "Chapter 22",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2022.mp3",
-    ],
-    [
-      "Chapter 23",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2023.mp3",
-    ],
-    [
-      "Chapter 24",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2024.mp3",
-    ],
-    [
-      "Chapter 25",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2025.mp3",
-    ],
-    [
-      "Chapter 26",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2026.mp3",
-    ],
-    [
-      "Chapter 27",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2027.mp3",
-    ],
-    [
-      "Chapter 28",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2028.mp3",
-    ],
-    [
-      "Chapter 29",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2029.mp3",
-    ],
-    [
-      "Chapter 30",
-      "https://audiobooks11.b-cdn.net/7f2950e1568b18e31842add54965ac82/Chapter%2030.mp3",
-    ],
+    ['Chapter 00', `${base}/Chapter%2000.MP3`],
+    ['Chapter 01', `${base}/Chapter%2001.MP3`],
+    ['Chapter 02', `${base}/Chapter%2002.MP3`],
+    ['Chapter 03', `${base}/Chapter%2003.MP3`],
+    ['Chapter 04', `${base}/Chapter%2004.MP3`],
+    ['Chapter 05', `${base}/Chapter%2005.MP3`],
+    ['Chapter 06', `${base}/Chapter%2006.MP3`],
+    ['Chapter 07', `${base}/Chapter%2007.MP3`],
+    ['Chapter 08', `${base}/Chapter%2008.MP3`],
+    ['Chapter 09', `${base}/Chapter%2009.MP3`],
+    ['Chapter 10', `${base}/Chapter%2010.MP3`],
+    ['Chapter 11', `${base}/Chapter%2011.MP3`],
+    ['Chapter 12', `${base}/Chapter%2012.MP3`],
+    ['Chapter 13', `${base}/Chapter%2013.MP3`],
+    ['Chapter 14', `${base}/Chapter%2014.MP3`],
+    ['Chapter 15', `${base}/Chapter%2015.MP3`],
+    ['Chapter 16', `${base}/Chapter%2016.MP3`],
+    ['Chapter 17', `${base}/Chapter%2017.MP3`],
+    ['Chapter 18', `${base}/Chapter%2018.MP3`],
+    ['Chapter 19', `${base}/Chapter%2019.MP3`],
+    ['Chapter 20', `${base}/Chapter%2020.MP3`],
+    ['Chapter 21', `${base}/Chapter%2021.MP3`],
+    ['Chapter 22', `${base}/Chapter%2022.MP3`],
+    ['Chapter 23', `${base}/Chapter%2023.MP3`],
+    ['Chapter 24', `${base}/Chapter%2024.MP3`],
+    ['Chapter 25', `${base}/Chapter%2025.MP3`],
+    ['Chapter 26', `${base}/Chapter%2026.MP3`],
+    ['Chapter 27', `${base}/Chapter%2027.MP3`],
+    ['Chapter 28', `${base}/Chapter%2028.MP3`],
+    ['Chapter 29', `${base}/Chapter%2029.MP3`],
+    ['Chapter 30', `${base}/Chapter%2030.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function memoirsOfSherlockHolmesChapters(): Chapter[] {
   const bookId = 'memoirs-of-sherlock-holmes'
+  const base = 'https://Tushar.b-cdn.net/The%20Memoirs%20of%20Sherlock%20Holmes'
   const items: Array<[string, string]> = [
-    [
-      "Silver Blaze",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/Silver%20Blaze.mp3",
-    ],
-    [
-      "The Yellow Face",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20yellow%20face.mp3",
-    ],
-    [
-      "The Stock-Broker's Clerk",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20stock-broker's%20clerk.mp3",
-    ],
-    [
-      "The \"Gloria Scott\"",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20_Gloria%20Scott_.mp3",
-    ],
-    [
-      "The Musgrave Ritual",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20Musgrave%20ritual.mp3",
-    ],
-    [
-      "The Reigate Puzzle",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20Reigate%20puzzle.mp3",
-    ],
-    [
-      "The Crooked Man",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20crooked%20man.mp3",
-    ],
-    [
-      "The Resident Patient",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20resident%20patient.mp3",
-    ],
-    [
-      "The Greek Interpreter",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20Greek%20interpreter.mp3",
-    ],
-    [
-      "The Naval Treaty",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20naval%20treaty.mp3",
-    ],
-    [
-      "The Final Problem",
-      "https://audiobooks11.b-cdn.net/7fa1ca674783c2077edd2ae74830b929/The%20final%20problem.mp3",
-    ],
+    ['Silver Blaze',                `${base}/Silver%20Blaze.MP3`],
+    ['The Yellow Face',             `${base}/The%20yellow%20face.MP3`],
+    ["The Stock-Broker's Clerk",    `${base}/The%20stock-broker%27s%20clerk.MP3`],
+    ['The "Gloria Scott"',          `${base}/The%20_Gloria%20Scott_.MP3`],
+    ['The Musgrave Ritual',         `${base}/The%20Musgrave%20ritual.MP3`],
+    ['The Reigate Puzzle',          `${base}/The%20Reigate%20puzzle.MP3`],
+    ['The Crooked Man',             `${base}/The%20crooked%20man.MP3`],
+    ['The Resident Patient',        `${base}/The%20resident%20patient.MP3`],
+    ['The Greek Interpreter',       `${base}/The%20Greek%20interpreter.MP3`],
+    ['The Naval Treaty',            `${base}/The%20naval%20treaty.MP3`],
+    ['The Final Problem',           `${base}/The%20final%20problem.MP3`],
   ]
 
   return items.map(([title, audio], index) =>
     chapter(bookId, index + 1, title, audio),
   )
 }
-
 function notesFromTheUndergroundChapters(): Chapter[] {
   const bookId = 'notes-from-the-underground'
   const items: Array<[string, string]> = [
@@ -10659,87 +8490,87 @@ function masteryChapters(): Chapter[] {
   const bookId = 'mastery'
   const items: Array<[string, string]> = [
     [
-      "Mastery — Read by ALP",
+      "Mastery â€” Read by ALP",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20ALP.mp3",
     ],
     [
-      "Mastery — Read by AS",
+      "Mastery â€” Read by AS",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20AS.mp3",
     ],
     [
-      "Mastery — Read by AW",
+      "Mastery â€” Read by AW",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20AW.mp3",
     ],
     [
-      "Mastery — Read by BM",
+      "Mastery â€” Read by BM",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20BM.mp3",
     ],
     [
-      "Mastery — Read by BW",
+      "Mastery â€” Read by BW",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20BW.mp3",
     ],
     [
-      "Mastery — Read by CMP",
+      "Mastery â€” Read by CMP",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20CMP.mp3",
     ],
     [
-      "Mastery — Read by CS",
+      "Mastery â€” Read by CS",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20CS.mp3",
     ],
     [
-      "Mastery — Read by DL",
+      "Mastery â€” Read by DL",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20DL.mp3",
     ],
     [
-      "Mastery — Read by EEP",
+      "Mastery â€” Read by EEP",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20EEP.mp3",
     ],
     [
-      "Mastery — Read by ELLI",
+      "Mastery â€” Read by ELLI",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20ELLI.mp3",
     ],
     [
-      "Mastery — Read by JCM",
+      "Mastery â€” Read by JCM",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20JCM.mp3",
     ],
     [
-      "Mastery — Read by JM",
+      "Mastery â€” Read by JM",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20JM.mp3",
     ],
     [
-      "Mastery — Read by LAH",
+      "Mastery â€” Read by LAH",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20LAH.mp3",
     ],
     [
-      "Mastery — Read by LB",
+      "Mastery â€” Read by LB",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20LB.mp3",
     ],
     [
-      "Mastery — Read by LLW",
+      "Mastery â€” Read by LLW",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20LLW.mp3",
     ],
     [
-      "Mastery — Read by PM",
+      "Mastery â€” Read by PM",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20PM.mp3",
     ],
     [
-      "Mastery — Read by RDS",
+      "Mastery â€” Read by RDS",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20RDS.mp3",
     ],
     [
-      "Mastery — Read by RG",
+      "Mastery â€” Read by RG",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20RG.mp3",
     ],
     [
-      "Mastery — Read by RN",
+      "Mastery â€” Read by RN",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20RN.mp3",
     ],
     [
-      "Mastery — Read by TS",
+      "Mastery â€” Read by TS",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20TS.mp3",
     ],
     [
-      "Mastery — Read by Z",
+      "Mastery â€” Read by Z",
       "https://audiobooks11.b-cdn.net/84b9f8ee1d1c4966e3e48307deb8b5e5/Mastery%20-%20Read%20by%20Z.mp3",
     ],
   ]
@@ -11844,7 +9675,7 @@ function monkeysPawChapters(): Chapter[] {
   const items: Array<[string, string]> = [
     [
       "The Monkey's Paw",
-      "https://audiobooks11.b-cdn.net/93d521ab50a6938f0f9e416005ec3b7a/The%20Monkey’s%20Paw.mp3",
+      "https://audiobooks11.b-cdn.net/93d521ab50a6938f0f9e416005ec3b7a/The%20Monkeyâ€™s%20Paw.mp3",
     ],
   ]
 
@@ -12163,63 +9994,63 @@ function silverWeddingChapters(): Chapter[] {
   const bookId = 'silver-wedding'
   const items: Array<[string, string]> = [
     [
-      "The Silver Wedding — Read by CEB",
+      "The Silver Wedding â€” Read by CEB",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/1%20The%20Silver%20Wedding%20-%20Read%20by%20CEB.mp3",
     ],
     [
-      "The Silver Wedding — Read by DL",
+      "The Silver Wedding â€” Read by DL",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/2%20The%20Silver%20Wedding%20-%20Read%20by%20DL.mp3",
     ],
     [
-      "The Silver Wedding — Read by EZWA",
+      "The Silver Wedding â€” Read by EZWA",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/3%20The%20Silver%20Wedding%20-%20Read%20by%20EZWA.mp3",
     ],
     [
-      "The Silver Wedding — Read by GB",
+      "The Silver Wedding â€” Read by GB",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/4%20The%20Silver%20Wedding%20-%20Read%20by%20GB.mp3",
     ],
     [
-      "The Silver Wedding — Read by GHS",
+      "The Silver Wedding â€” Read by GHS",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/5%20The%20Silver%20Wedding%20-%20Read%20by%20GHS.mp3",
     ],
     [
-      "The Silver Wedding — Read by KH",
+      "The Silver Wedding â€” Read by KH",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/6%20The%20Silver%20Wedding%20-%20Read%20by%20KH.mp3",
     ],
     [
-      "The Silver Wedding — Read by KRG",
+      "The Silver Wedding â€” Read by KRG",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/7%20The%20Silver%20Wedding%20-%20Read%20by%20KRG.mp3",
     ],
     [
-      "The Silver Wedding — Read by KTS",
+      "The Silver Wedding â€” Read by KTS",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/8%20The%20Silver%20Wedding%20-%20Read%20by%20KTS.mp3",
     ],
     [
-      "The Silver Wedding — Read by LAH",
+      "The Silver Wedding â€” Read by LAH",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/9%20The%20Silver%20Wedding%20-%20Read%20by%20LAH.mp3",
     ],
     [
-      "The Silver Wedding — Read by LKP",
+      "The Silver Wedding â€” Read by LKP",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/10%20The%20Silver%20Wedding%20-%20Read%20by%20LKP.mp3",
     ],
     [
-      "The Silver Wedding — Read by LKW",
+      "The Silver Wedding â€” Read by LKW",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/11%20The%20Silver%20Wedding%20-%20Read%20by%20LKW.mp3",
     ],
     [
-      "The Silver Wedding — Read by LLW",
+      "The Silver Wedding â€” Read by LLW",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/12%20The%20Silver%20Wedding%20-%20Read%20by%20LLW.mp3",
     ],
     [
-      "The Silver Wedding — Read by LN",
+      "The Silver Wedding â€” Read by LN",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/13%20The%20Silver%20Wedding%20-%20Read%20by%20LN.mp3",
     ],
     [
-      "The Silver Wedding — Read by RN",
+      "The Silver Wedding â€” Read by RN",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/14%20The%20Silver%20Wedding%20-%20Read%20by%20RN.mp3",
     ],
     [
-      "The Silver Wedding — Read by TG",
+      "The Silver Wedding â€” Read by TG",
       "https://audiobooks11.b-cdn.net/96cd746d3cae3210cce7b78155d26564/15%20The%20Silver%20Wedding%20-%20Read%20by%20TG.mp3",
     ],
   ]
@@ -14077,7 +11908,7 @@ function donQuixoteVol1Chapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/b2df3bc79888c94d8b6d4ffb75a6070c/Translator's%20Preface%2C%20part%201.mp3",
     ],
     [
-      "Translator’s Preface, part 2",
+      "Translatorâ€™s Preface, part 2",
       "https://audiobooks11.b-cdn.net/b2df3bc79888c94d8b6d4ffb75a6070c/Translator%E2%80%99s%20Preface%2C%20part%202.mp3",
     ],
     [
@@ -14885,95 +12716,95 @@ function heidiChapters(): Chapter[] {
   const bookId = 'heidi'
   const items: Array<[string, string]> = [
     [
-      "Chapter 1 – Up the Mountain to Alm-Uncle",
+      "Chapter 1 â€“ Up the Mountain to Alm-Uncle",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%201%20%E2%80%93%20Up%20the%20Mountain%20to%20Alm-Uncle.mp3",
     ],
     [
-      "Chapter 2 – At Home with Grandfather",
+      "Chapter 2 â€“ At Home with Grandfather",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%202%20%E2%80%93%20At%20Home%20with%20Grandfather.mp3",
     ],
     [
-      "Chapter 3 – Out With The Goats",
+      "Chapter 3 â€“ Out With The Goats",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%203%20%E2%80%93%20Out%20With%20The%20Goats.mp3",
     ],
     [
-      "Chapter 4 – The Visit to Grandmother",
+      "Chapter 4 â€“ The Visit to Grandmother",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%204%20%E2%80%93%20The%20Visit%20to%20Grandmother.mp3",
     ],
     [
-      "Chapter 5 – Two Visits and What Came of Them",
+      "Chapter 5 â€“ Two Visits and What Came of Them",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%205%20%E2%80%93%20Two%20Visits%20and%20What%20Came%20of%20Them.mp3",
     ],
     [
-      "Chapter 6 – A New Chapter About New Things",
+      "Chapter 6 â€“ A New Chapter About New Things",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%206%20%E2%80%93%20A%20New%20Chapter%20About%20New%20Things.mp3",
     ],
     [
-      "Chapter 7 – Fraulein Rottenmeier Spends an U...",
+      "Chapter 7 â€“ Fraulein Rottenmeier Spends an U...",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%207%20%E2%80%93%20Fraulein%20Rottenmeier%20Spends%20an%20U....mp3",
     ],
     [
-      "Chapter 8 – There is Great Commotion in the Large H...",
+      "Chapter 8 â€“ There is Great Commotion in the Large H...",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%208%20%E2%80%93%20There%20is%20Great%20Commotion%20in%20the%20Large%20H....mp3",
     ],
     [
-      "Chapter 9 – Herr Sesemann Hears of Things Which are...",
+      "Chapter 9 â€“ Herr Sesemann Hears of Things Which are...",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%209%20%E2%80%93%20Herr%20Sesemann%20Hears%20of%20Things%20Which%20are....mp3",
     ],
     [
-      "Chapter 10 – Another Grandmother",
+      "Chapter 10 â€“ Another Grandmother",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2010%20%E2%80%93%20Another%20Grandmother.mp3",
     ],
     [
-      "Chapter 11 – Heidi Gains in One Way and Loses in An...",
+      "Chapter 11 â€“ Heidi Gains in One Way and Loses in An...",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2011%20%E2%80%93%20Heidi%20Gains%20in%20One%20Way%20and%20Loses%20in%20An....mp3",
     ],
     [
-      "Chapter 12 – A Ghost in the House",
+      "Chapter 12 â€“ A Ghost in the House",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2012%20%E2%80%93%20A%20Ghost%20in%20the%20House.mp3",
     ],
     [
-      "Chapter 13 – A Summer Evening on the Mountain",
+      "Chapter 13 â€“ A Summer Evening on the Mountain",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2013%20%E2%80%93%20A%20Summer%20Evening%20on%20the%20Mountain.mp3",
     ],
     [
-      "Chapter 14 – Sunday Bells",
+      "Chapter 14 â€“ Sunday Bells",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2014%20%E2%80%93%20Sunday%20Bells.mp3",
     ],
     [
-      "Chapter 15 – Preparations for a Journey",
+      "Chapter 15 â€“ Preparations for a Journey",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2015%20%E2%80%93%20Preparations%20for%20a%20Journey.mp3",
     ],
     [
-      "Chapter 16 – A Visitor",
+      "Chapter 16 â€“ A Visitor",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2016%20%E2%80%93%20A%20Visitor.mp3",
     ],
     [
-      "Chapter 17 – A Compensation",
+      "Chapter 17 â€“ A Compensation",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2017%20%E2%80%93%20A%20Compensation.mp3",
     ],
     [
-      "Chapter 18 – Winter in Dorfli",
+      "Chapter 18 â€“ Winter in Dorfli",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2018%20%E2%80%93%20Winter%20in%20Dorfli.mp3",
     ],
     [
-      "Chapter 19 – The Winter Continues",
+      "Chapter 19 â€“ The Winter Continues",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2019%20%E2%80%93%20The%20Winter%20Continues.mp3",
     ],
     [
-      "Chapter 20 – News from Distant Friends",
+      "Chapter 20 â€“ News from Distant Friends",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2020%20%E2%80%93%20News%20from%20Distant%20Friends.mp3",
     ],
     [
-      "Chapter 21 – How Life Went on at Grandfather’s",
+      "Chapter 21 â€“ How Life Went on at Grandfatherâ€™s",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2021%20%E2%80%93%20How%20Life%20Went%20on%20at%20Grandfather%E2%80%99s.mp3",
     ],
     [
-      "Chapter 22 – Something Unexpected Happens",
+      "Chapter 22 â€“ Something Unexpected Happens",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2022%20%E2%80%93%20Something%20Unexpected%20Happens.mp3",
     ],
     [
-      "Chapter 23 – Goodbye Til We Meet Again",
+      "Chapter 23 â€“ Goodbye Til We Meet Again",
       "https://audiobooks11.b-cdn.net/b6fe572d6c832961ab547b38990245be/Chapter%2023%20%E2%80%93%20Goodbye%20Til%20We%20Meet%20Again.mp3",
     ],
   ]
@@ -15711,35 +13542,35 @@ function manWhoKnewTooMuchChapters(): Chapter[] {
   const bookId = 'man-who-knew-too-much'
   const items: Array<[string, string]> = [
     [
-      "Chapter 1 – The face in the target",
+      "Chapter 1 â€“ The face in the target",
       "https://audiobooks11.b-cdn.net/c9de7e292d4d9deb7b211501d7ceb43d/Chapter%201%20%E2%80%93%20The%20face%20in%20the%20target.mp3",
     ],
     [
-      "Chapter 2 – The vanishing prince",
+      "Chapter 2 â€“ The vanishing prince",
       "https://audiobooks11.b-cdn.net/c9de7e292d4d9deb7b211501d7ceb43d/Chapter%202%20%E2%80%93%20The%20vanishing%20prince.mp3",
     ],
     [
-      "Chapter 3 – The soul of the schoolboy",
+      "Chapter 3 â€“ The soul of the schoolboy",
       "https://audiobooks11.b-cdn.net/c9de7e292d4d9deb7b211501d7ceb43d/Chapter%203%20%E2%80%93%20The%20soul%20of%20the%20schoolboy.mp3",
     ],
     [
-      "Chapter 4 – The bottomless well",
+      "Chapter 4 â€“ The bottomless well",
       "https://audiobooks11.b-cdn.net/c9de7e292d4d9deb7b211501d7ceb43d/Chapter%204%20%E2%80%93%20The%20bottomless%20well.mp3",
     ],
     [
-      "Chapter 5 – The fad of the fisherman",
+      "Chapter 5 â€“ The fad of the fisherman",
       "https://audiobooks11.b-cdn.net/c9de7e292d4d9deb7b211501d7ceb43d/Chapter%205%20%E2%80%93%20The%20fad%20of%20the%20fisherman.mp3",
     ],
     [
-      "Chapter 6 – The hole in the wall",
+      "Chapter 6 â€“ The hole in the wall",
       "https://audiobooks11.b-cdn.net/c9de7e292d4d9deb7b211501d7ceb43d/Chapter%206%20%E2%80%93%20The%20hole%20in%20the%20wall.mp3",
     ],
     [
-      "Chapter 7 – The temple of silence",
+      "Chapter 7 â€“ The temple of silence",
       "https://audiobooks11.b-cdn.net/c9de7e292d4d9deb7b211501d7ceb43d/Chapter%207%20%E2%80%93%20The%20temple%20of%20silence.mp3",
     ],
     [
-      "Chapter 8 – The vengeance of the statue",
+      "Chapter 8 â€“ The vengeance of the statue",
       "https://audiobooks11.b-cdn.net/c9de7e292d4d9deb7b211501d7ceb43d/Chapter%208%20%E2%80%93%20The%20vengeance%20of%20the%20statue.mp3",
     ],
   ]
@@ -15785,7 +13616,7 @@ function ulyssesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/8%20pineapple%20rock,%20lemon%20platt.mp3",
     ],
     [
-      "9 grafton street gay with …",
+      "9 grafton street gay with â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/9%20grafton%20street%20gay%20with%20%E2%80%A6.mp3",
     ],
     [
@@ -15793,7 +13624,7 @@ function ulyssesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/10%20urbane,%20to%20confort%20them.mp3",
     ],
     [
-      "11 buck Mulligan rapped…",
+      "11 buck Mulligan rappedâ€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/11%20buck%20Mulligan%20rapped%E2%80%A6.mp3",
     ],
     [
@@ -15817,7 +13648,7 @@ function ulyssesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/16%20I%20was%20just%20passing%20the%20time.mp3",
     ],
     [
-      "17 here says joe …",
+      "17 here says joe â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/17%20here%20says%20joe%20%E2%80%A6.mp3",
     ],
     [
@@ -15825,11 +13656,11 @@ function ulyssesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/18%20the%20summer%20evening%20had.mp3",
     ],
     [
-      "19 edy boardman asked …",
+      "19 edy boardman asked â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/19%20edy%20boardman%20asked%20%E2%80%A6.mp3",
     ],
     [
-      "20 canon ohanlon put …",
+      "20 canon ohanlon put â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/20%20canon%20ohanlon%20put%20%E2%80%A6.mp3",
     ],
     [
@@ -15845,31 +13676,31 @@ function ulyssesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/23%20to%20revert%20to%20mr.%20bloom.mp3",
     ],
     [
-      "24 the mabbot street entrance…",
+      "24 the mabbot street entranceâ€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/24%20the%20mabbot%20street%20entrance%E2%80%A6.mp3",
     ],
     [
-      "25 GEORGE FOTTRELL_ (Clerk of the crown…",
+      "25 GEORGE FOTTRELL_ (Clerk of the crownâ€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/25%20GEORGE%20FOTTRELL_%20(Clerk%20of%20the%20crown%E2%80%A6.mp3",
     ],
     [
-      "26 bloom explains to those near him…",
+      "26 bloom explains to those near himâ€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/26%20bloom%20explains%20to%20those%20near%20him%E2%80%A6.mp3",
     ],
     [
-      "27 ELIJAH_ No yapping…",
+      "27 ELIJAH_ No yappingâ€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/27%20ELIJAH_%20No%20yapping%E2%80%A6.mp3",
     ],
     [
-      "28 RICHIE GOULDING_ (Bagweighted…",
+      "28 RICHIE GOULDING_ (Bagweightedâ€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/28%20RICHIE%20GOULDING_%20(Bagweighted%E2%80%A6.mp3",
     ],
     [
-      "29 BLOOM_ (Pigeonbreasted…",
+      "29 BLOOM_ (Pigeonbreastedâ€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/29%20BLOOM_%20(Pigeonbreasted%E2%80%A6.mp3",
     ],
     [
-      "30 SIMON_ Think of your mother…",
+      "30 SIMON_ Think of your motherâ€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/30%20SIMON_%20Think%20of%20your%20mother%E2%80%A6.mp3",
     ],
     [
@@ -15877,11 +13708,11 @@ function ulyssesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/31%20preparatory%20to%20anything.mp3",
     ],
     [
-      "32 there ensued a somewhat …",
+      "32 there ensued a somewhat â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/32%20there%20ensued%20a%20somewhat%20%E2%80%A6.mp3",
     ],
     [
-      "33 this morning hynes …",
+      "33 this morning hynes â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/33%20this%20morning%20hynes%20%E2%80%A6.mp3",
     ],
     [
@@ -15893,11 +13724,11 @@ function ulyssesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/35%20what%20two%20temperaments.mp3",
     ],
     [
-      "36 how did the centripetal …",
+      "36 how did the centripetal â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/36%20how%20did%20the%20centripetal%20%E2%80%A6.mp3",
     ],
     [
-      "37 what did the 2nd …",
+      "37 what did the 2nd â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/37%20what%20did%20the%202nd%20%E2%80%A6.mp3",
     ],
     [
@@ -15905,7 +13736,7 @@ function ulyssesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/38%20yes%20because%20he%20never%20did.mp3",
     ],
     [
-      "39 he was looking at me …",
+      "39 he was looking at me â€¦",
       "https://audiobooks11.b-cdn.net/ce582b158c4ed4d2ea856cdccc823734/39%20he%20was%20looking%20at%20me%20%E2%80%A6.mp3",
     ],
   ]
@@ -16009,7 +13840,7 @@ function tarzanOfTheApesChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/d2922ba9a7ab7982b040af8d66bb97fb/11%20King%20of%20the%20Apes.mp3",
     ],
     [
-      "12 Man’s Reason",
+      "12 Manâ€™s Reason",
       "https://audiobooks11.b-cdn.net/d2922ba9a7ab7982b040af8d66bb97fb/12%20Man%E2%80%99s%20Reason.mp3",
     ],
     [
@@ -17645,7 +15476,7 @@ function marvelousLandOfOzChapters(): Chapter[] {
   const bookId = 'marvelous-land-of-oz'
   const items: Array<[string, string]> = [
     [
-      "Preface and Author’s Note",
+      "Preface and Authorâ€™s Note",
       "https://audiobooks11.b-cdn.net/ee49205aeecb49bdf4a9d014a24ab1ec/Preface%20and%20Author%E2%80%99s%20Note.mp3",
     ],
     [
@@ -17669,7 +15500,7 @@ function marvelousLandOfOzChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ee49205aeecb49bdf4a9d014a24ab1ec/The%20Awakening%20of%20the%20Saw-horse.mp3",
     ],
     [
-      "Jack Pumpkinhead’s Ride to the Emerald City",
+      "Jack Pumpkinheadâ€™s Ride to the Emerald City",
       "https://audiobooks11.b-cdn.net/ee49205aeecb49bdf4a9d014a24ab1ec/Jack%20Pumpkinhead%E2%80%99s%20Ride%20to%20the%20Emerald%20City.mp3",
     ],
     [
@@ -17677,7 +15508,7 @@ function marvelousLandOfOzChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ee49205aeecb49bdf4a9d014a24ab1ec/His%20Majesty%20the%20Scarecrow.mp3",
     ],
     [
-      "Gen. Jinjur’s Army of Revolt",
+      "Gen. Jinjurâ€™s Army of Revolt",
       "https://audiobooks11.b-cdn.net/ee49205aeecb49bdf4a9d014a24ab1ec/Gen.%20Jinjur%E2%80%99s%20Army%20of%20Revolt.mp3",
     ],
     [
@@ -17717,11 +15548,11 @@ function marvelousLandOfOzChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/ee49205aeecb49bdf4a9d014a24ab1ec/The%20Astonishing%20Flight%20of%20the%20Gump.mp3",
     ],
     [
-      "In the Jackdaw’s Nest",
+      "In the Jackdawâ€™s Nest",
       "https://audiobooks11.b-cdn.net/ee49205aeecb49bdf4a9d014a24ab1ec/In%20the%20Jackdaw%E2%80%99s%20Nest.mp3",
     ],
     [
-      "Dr. Nikidik’s Famous Wishing Pills",
+      "Dr. Nikidikâ€™s Famous Wishing Pills",
       "https://audiobooks11.b-cdn.net/ee49205aeecb49bdf4a9d014a24ab1ec/Dr.%20Nikidik%E2%80%99s%20Famous%20Wishing%20Pills.mp3",
     ],
     [
@@ -18143,11 +15974,11 @@ function secretGardenChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/The%20Nest%20of%20the%20Missel%20Thrush.mp3",
     ],
     [
-      "“Might I have a Bit of Earth_”",
+      "â€œMight I have a Bit of Earth_â€",
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/%E2%80%9CMight%20I%20have%20a%20Bit%20of%20Earth_%E2%80%9D.mp3",
     ],
     [
-      "“I Am Colin”",
+      "â€œI Am Colinâ€",
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/%E2%80%9CI%20Am%20Colin%E2%80%9D.mp3",
     ],
     [
@@ -18159,7 +15990,7 @@ function secretGardenChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/Nest%20Building.mp3",
     ],
     [
-      "“I Won’t” Said Mary",
+      "â€œI Wonâ€™tâ€ Said Mary",
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/%E2%80%9CI%20Won%E2%80%99t%E2%80%9D%20Said%20Mary.mp3",
     ],
     [
@@ -18167,15 +15998,15 @@ function secretGardenChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/A%20Tantrum.mp3",
     ],
     [
-      "“Tha’ Munnot Waste no Time”",
+      "â€œThaâ€™ Munnot Waste no Timeâ€",
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/%E2%80%9CTha%E2%80%99%20Munnot%20Waste%20no%20Time%E2%80%9D.mp3",
     ],
     [
-      "“It Has Come!”",
+      "â€œIt Has Come!â€",
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/%E2%80%9CIt%20Has%20Come!%E2%80%9D.mp3",
     ],
     [
-      "“I Shall Live Forever – and Ever – and Ever!”",
+      "â€œI Shall Live Forever â€“ and Ever â€“ and Ever!â€",
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/%E2%80%9CI%20Shall%20Live%20Forever%20%E2%80%93%20and%20Ever%20%E2%80%93%20and%20Ever!%E2%80%9D.mp3",
     ],
     [
@@ -18191,7 +16022,7 @@ function secretGardenChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/Magic.mp3",
     ],
     [
-      "“Let Them Laugh”",
+      "â€œLet Them Laughâ€",
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/%E2%80%9CLet%20Them%20Laugh%E2%80%9D.mp3",
     ],
     [
@@ -18199,7 +16030,7 @@ function secretGardenChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/The%20Curtain.mp3",
     ],
     [
-      "“It’s Mother!”",
+      "â€œItâ€™s Mother!â€",
       "https://audiobooks11.b-cdn.net/eb1d6c9fbb29820b60ea08fe821570be/%E2%80%9CIt%E2%80%99s%20Mother!%E2%80%9D.mp3",
     ],
     [
@@ -18805,7 +16636,7 @@ function motherGooseInProseChapters(): Chapter[] {
       "https://audiobooks11.b-cdn.net/e550fa0d5d31007d0026d232d73c4067/17%20How%20the%20Beggars%20Came%20To%20Town.mp3",
     ],
     [
-      "18 Tom The Piper’s Son",
+      "18 Tom The Piperâ€™s Son",
       "https://audiobooks11.b-cdn.net/e550fa0d5d31007d0026d232d73c4067/18%20Tom%20The%20Piper%E2%80%99s%20Son.mp3",
     ],
     [
@@ -19465,7 +17296,7 @@ function edgarAllanPoePoemsChapters(): Chapter[] {
   const bookId = 'edgar-allan-poe-poems'
   const items: Array<[string, string]> = [
     [
-      "“In Youth I Have Known One”",
+      "â€œIn Youth I Have Known Oneâ€",
       "https://audiobooks11.b-cdn.net/dfd1ee6059069cab9cb12027846868d7/%E2%80%9CIn%20Youth%20I%20Have%20Known%20One%E2%80%9D.mp3",
     ],
     [
@@ -19670,9 +17501,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Joanne Chiles Eakin',
     category: 'History',
     description:
-      'A historical account of General Order No. 11, issued August 25, 1863, from Headquarters, District of the Border in Kansas City, Missouri—ordering the forced removal of residents from Jackson, Cass, Bates, and parts of Vernon Counties during the American Civil War border conflict.',
+      'A historical account of General Order No. 11, issued August 25, 1863, from Headquarters, District of the Border in Kansas City, Missouriâ€”ordering the forced removal of residents from Jackson, Cass, Bates, and parts of Vernon Counties during the American Civil War border conflict.',
     cover: '/assets/covers/Order Number 11.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: orderNumber11Chapters(),
@@ -19685,7 +17516,7 @@ export const audiobooks: Audiobook[] = [
     description:
       'Young Jim Hawkins discovers a pirate treasure map and sets sail aboard the Hispaniola, facing mutiny, Long John Silver, and a deadly hunt for buried gold on a remote island.',
     cover: '/assets/covers/Treasure Island.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: treasureIslandChapters(),
@@ -19696,9 +17527,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Titus Lucretius Carus',
     category: 'Education',
     description:
-      'Lucretius’s epic philosophical poem presenting Epicurean physics—atoms and void, the mortal soul, the senses, love, and the formation of worlds—as a path to freedom from fear.',
+      'Lucretiusâ€™s epic philosophical poem presenting Epicurean physicsâ€”atoms and void, the mortal soul, the senses, love, and the formation of worldsâ€”as a path to freedom from fear.',
     cover: '/assets/covers/On the Nature of Things.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: onTheNatureOfThingsChapters(),
@@ -19709,9 +17540,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Anthony Trollope',
     category: 'Fiction',
     description:
-      'In Trollope’s Palliser series, Plantagenet Palliser struggles as Prime Minister while Ferdinand Lopez’s ambitious rise and fall entangle love, politics, and society in Victorian England.',
+      'In Trollopeâ€™s Palliser series, Plantagenet Palliser struggles as Prime Minister while Ferdinand Lopezâ€™s ambitious rise and fall entangle love, politics, and society in Victorian England.',
     cover: '/assets/covers/Prime Minister.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: primeMinisterChapters(),
@@ -19722,9 +17553,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Alfred Binet',
     category: 'Education',
     description:
-      'A classic inquiry into matter, mind, sensation, consciousness, and the union of soul and body—tracing spiritualist, idealist, materialist, and modern theories of psychology.',
+      'A classic inquiry into matter, mind, sensation, consciousness, and the union of soul and bodyâ€”tracing spiritualist, idealist, materialist, and modern theories of psychology.',
     cover: '/assets/covers/The Mind and the Brain.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: mindAndTheBrainChapters(),
@@ -19735,9 +17566,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Andre Norton',
     category: 'Adventure',
     description:
-      'The Free Traders of the Solar Queen make a dangerous bargain on a distant world—and find themselves hunted across space when plague and politics close in.',
+      'The Free Traders of the Solar Queen make a dangerous bargain on a distant worldâ€”and find themselves hunted across space when plague and politics close in.',
     cover: '/assets/covers/Plague Ship.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: plagueShipChapters(),
@@ -19748,9 +17579,9 @@ export const audiobooks: Audiobook[] = [
     author: 'C. N. Williamson & A. M. Williamson',
     category: 'Adventure',
     description:
-      'A romantic adventure set against the Nile and desert landscapes of Egypt—intrigue, travel, and heart entwined on a journey through ancient lands.',
+      'A romantic adventure set against the Nile and desert landscapes of Egyptâ€”intrigue, travel, and heart entwined on a journey through ancient lands.',
     cover: '/assets/covers/It Happened in Egypt.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: itHappenedInEgyptChapters(),
@@ -19761,9 +17592,9 @@ export const audiobooks: Audiobook[] = [
     author: 'H. G. Wells',
     category: 'Fiction',
     description:
-      'A Victorian inventor travels far into the future and discovers a divided humanity—the gentle Eloi and the subterranean Morlocks—in Wells’s pioneering science-fiction classic.',
+      'A Victorian inventor travels far into the future and discovers a divided humanityâ€”the gentle Eloi and the subterranean Morlocksâ€”in Wellsâ€™s pioneering science-fiction classic.',
     cover: '/assets/covers/The Time Maschine.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: theTimeMachineChapters(),
@@ -19774,9 +17605,9 @@ export const audiobooks: Audiobook[] = [
     author: 'R. M. Ballantyne',
     category: 'Adventure',
     description:
-      'A lively tale of the postal service—shipwrecks, city streets, loyalty, and courage—following young Phil Maylands through peril and friendship.',
+      'A lively tale of the postal serviceâ€”shipwrecks, city streets, loyalty, and courageâ€”following young Phil Maylands through peril and friendship.',
     cover: '/assets/covers/Post Haste.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: postHasteChapters(),
@@ -19787,9 +17618,9 @@ export const audiobooks: Audiobook[] = [
     author: 'William Shakespeare',
     category: 'Fiction',
     description:
-      'Shakespeare’s sparkling comedy of wit and misunderstanding—Beatrice and Benedick spar while Claudio and Hero’s romance is nearly undone by deception.',
+      'Shakespeareâ€™s sparkling comedy of wit and misunderstandingâ€”Beatrice and Benedick spar while Claudio and Heroâ€™s romance is nearly undone by deception.',
     cover: '/assets/covers/Much Ado About Nothing William Shakespeare.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: muchAdoAboutNothingChapters(),
@@ -19800,9 +17631,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Jane Austen',
     category: 'Romance',
     description:
-      'The Dashwood sisters navigate love, loss, and society—Elinor’s restraint and Marianne’s passion tested by fortune and the heart.',
+      'The Dashwood sisters navigate love, loss, and societyâ€”Elinorâ€™s restraint and Marianneâ€™s passion tested by fortune and the heart.',
     cover: '/assets/covers/Sense and Sensibility.JPG',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: senseAndSensibilityChapters(),
@@ -19813,9 +17644,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Florence L. Barclay',
     category: 'Romance',
     description:
-      'A story of love, sacrifice, and healing—Jane Champion and artist Garth Dalmain find hope through devotion when sight and certainty are lost.',
+      'A story of love, sacrifice, and healingâ€”Jane Champion and artist Garth Dalmain find hope through devotion when sight and certainty are lost.',
     cover: "/assets/covers/The Rosary A Gospel Prayer.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: theRosaryChapters(),
@@ -19826,9 +17657,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Bertrand Russell',
     category: 'Education',
     description:
-      'Russell’s classic lectures on logical atomism—facts, propositions, and the structure of language and reality.',
+      'Russellâ€™s classic lectures on logical atomismâ€”facts, propositions, and the structure of language and reality.',
     cover: "/assets/covers/Philosophy of Logical Atomism.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: philosophyOfLogicalAtomismChapters(),
@@ -19839,9 +17670,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Alexandre Dumas',
     category: 'Adventure',
     description:
-      'Wrongfully imprisoned, Edmond Dantès escapes, discovers a fortune, and returns as the Count of Monte Cristo to repay betrayal with calculated vengeance.',
+      'Wrongfully imprisoned, Edmond DantÃ¨s escapes, discovers a fortune, and returns as the Count of Monte Cristo to repay betrayal with calculated vengeance.',
     cover: "/assets/covers/The Count of Monte Cristo Alexandre Dumas.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: countOfMonteCristoChapters(),
@@ -19852,9 +17683,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Samuel Smiles',
     category: 'Self Help',
     description:
-      'Smiles on the forming of character—home, work, courage, self-control, duty, companionship, and the discipline of experience.',
+      'Smiles on the forming of characterâ€”home, work, courage, self-control, duty, companionship, and the discipline of experience.',
     cover: "/assets/covers/Character by Samuel Smiles.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: characterBySamuelSmilesChapters(),
@@ -19868,10 +17699,23 @@ export const audiobooks: Audiobook[] = [
       'A compact guide to Portuguese sounds, articles, nouns, adjectives, numerals, pronouns, verbs, and the indeclinables.',
     cover:
       "/assets/covers/Brief Grammar of the Portuguese Language  by John Casper Branner.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: briefGrammarPortugueseChapters(),
+  },
+  {
+    id: 'tale-of-two-cities',
+    title: 'A Tale of Two Cities',
+    author: 'Charles Dickens',
+    category: 'Fiction',
+    description:
+      'Set against the backdrop of the French Revolution, Dickens weaves a story of sacrifice, resurrection, and love across London and Paris.',
+    cover: '/assets/covers/Tale of Two Cities book cover by Charles Dickens.jpg',
+    totalDuration: 'â€”',
+    featured: true,
+    recentlyAdded: true,
+    chapters: taleOfTwoCitiesChapters(),
   },
   {
     id: 'shakespeares-sonnets',
@@ -19879,9 +17723,9 @@ export const audiobooks: Audiobook[] = [
     author: 'William Shakespeare',
     category: 'Fiction',
     description:
-      'The complete sonnets of Shakespeare—love, time, beauty, and rivalry across 154 poems, presented in sequential groups.',
+      'The complete sonnets of Shakespeareâ€”love, time, beauty, and rivalry across 154 poems, presented in sequential groups.',
     cover: "/assets/covers/Shakespeare's Sonnets (version 2) by William Shakespeare.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: shakespearesSonnetsChapters(),
@@ -19892,9 +17736,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Jane Austen',
     category: 'Romance',
     description:
-      'Handsome, clever, and rich, Emma Woodhouse meddles in matchmaking—until her schemes reveal more about her own heart than she expects.',
+      'Handsome, clever, and rich, Emma Woodhouse meddles in matchmakingâ€”until her schemes reveal more about her own heart than she expects.',
     cover: "/assets/covers/Emma (version 2) book cover by Jane Austen.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: emmaVersion2Chapters(),
@@ -19905,9 +17749,9 @@ export const audiobooks: Audiobook[] = [
     author: 'F. Scott Fitzgerald',
     category: 'Fiction',
     description:
-      'Nick Carraway recounts Jay Gatsby’s glittering pursuit of Daisy Buchanan amid Jazz Age excess, longing, and tragedy on Long Island.',
+      'Nick Carraway recounts Jay Gatsbyâ€™s glittering pursuit of Daisy Buchanan amid Jazz Age excess, longing, and tragedy on Long Island.',
     cover: '/assets/covers/great gatsby book cover by F. Scott Fitzgerald.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: greatGatsbyChapters(),
@@ -19918,13 +17762,39 @@ export const audiobooks: Audiobook[] = [
     author: 'John Benjamin Firth',
     category: 'History',
     description:
-      'A historical study of Augustus and the administrative shaping of Rome’s imperial order.',
+      'A historical study of Augustus and the administrative shaping of Romeâ€™s imperial order.',
     cover:
       '/assets/covers/Augustus Caesar and the Organisation of the Empire of Rome book cover by John Benjamin Firth.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: augustusCaesarChapters(),
+  },
+  {
+    id: 'bhagavad-gita',
+    title: 'Bhagavad Gita',
+    author: 'Anonymous',
+    category: 'Philosophy',
+    description:
+      'The sacred Hindu scripture presenting a dialogue between Prince Arjuna and the god Krishna on duty, righteousness, and the path to liberation.',
+    cover: '/assets/covers/Bhagavad Gita book cover by Unknown.webp',
+    totalDuration: 'â€”',
+    featured: true,
+    recentlyAdded: true,
+    chapters: bhagavadGitaChapters(),
+  },
+  {
+    id: 'black-beauty',
+    title: 'Black Beauty',
+    author: 'Anna Sewell',
+    category: 'Fiction',
+    description:
+      'The autobiography of a horse, narrating his life from a pleasant English farm through hardship and cruelty to a peaceful retirement.',
+    cover: '/assets/covers/Black Beauty (version 2) book cover by Anna Sewell.JPG',
+    totalDuration: 'â€”',
+    featured: true,
+    recentlyAdded: true,
+    chapters: blackBeautyChapters(),
   },
   {
     id: 'hp-lovecraft',
@@ -19932,9 +17802,9 @@ export const audiobooks: Audiobook[] = [
     author: 'H. P. Lovecraft',
     category: 'Fiction',
     description:
-      'A collection of early Lovecraft tales—Dagon, The Cats of Ulthar, Herbert West–Reanimator, and other weird nightmares.',
+      'A collection of early Lovecraft talesâ€”Dagon, The Cats of Ulthar, Herbert Westâ€“Reanimator, and other weird nightmares.',
     cover: '/assets/covers/H. P. Lovecraft.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: hpLovecraftChapters(),
@@ -19945,10 +17815,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Sinclair Lewis',
     category: 'Fiction',
     description:
-      'Timid Mr. Wrenn leaves his lonely New York routine for adventure abroad—and returns changed by travel, love, and self-discovery.',
+      'Timid Mr. Wrenn leaves his lonely New York routine for adventure abroadâ€”and returns changed by travel, love, and self-discovery.',
     cover:
       '/assets/covers/Our Mr. Wrenn, the Romantic Adventures of a Gentle Man book cover by Sinclair Lewis.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: ourMrWrennChapters(),
@@ -19959,9 +17829,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Garrett P. Serviss',
     category: 'Fiction',
     description:
-      'A scientific romance of a mysterious new metal, Dr. Syx’s secrets, and a scheme that reaches as far as the Moon.',
+      'A scientific romance of a mysterious new metal, Dr. Syxâ€™s secrets, and a scheme that reaches as far as the Moon.',
     cover: '/assets/covers/Moon Metal book cover by Garrett P. Serviss.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: moonMetalChapters(),
@@ -19972,10 +17842,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Fyodor Dostoyevsky',
     category: 'Fiction',
     description:
-      'Prince Myshkin returns to Russian society with childlike honesty—colliding with passion, intrigue, and moral darkness.',
+      'Prince Myshkin returns to Russian society with childlike honestyâ€”colliding with passion, intrigue, and moral darkness.',
     cover:
       '/assets/covers/Idiot (Part 01 and 02) book cover by Fyodor Dostoyevsky.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: theIdiotChapters(),
@@ -19986,9 +17856,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Jane Austen',
     category: 'Romance',
     description:
-      'Elizabeth Bennet and Mr. Darcy clash through pride and first impressions—until misunderstanding yields to love.',
+      'Elizabeth Bennet and Mr. Darcy clash through pride and first impressionsâ€”until misunderstanding yields to love.',
     cover: '/assets/covers/Pride and Prejudice book cover by Jane Austen.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: prideAndPrejudiceChapters(),
@@ -19999,10 +17869,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Sir Arthur Conan Doyle',
     category: 'Mystery',
     description:
-      'Holmes returns from the dead in thirteen classic cases—from The Empty House to The Second Stain.',
+      'Holmes returns from the dead in thirteen classic casesâ€”from The Empty House to The Second Stain.',
     cover:
       '/assets/covers/Return of Sherlock Holmes (version 2 Dramatic Reading) book cover by Sir Arthur Conan Doyle.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: returnOfSherlockHolmesChapters(),
@@ -20013,10 +17883,10 @@ export const audiobooks: Audiobook[] = [
     author: 'R. D. Blackmore',
     category: 'Romance',
     description:
-      'John Ridd’s love for Lorna Doone unfolds amid outlaw violence, loyalty, and the wild beauty of Exmoor.',
+      'John Riddâ€™s love for Lorna Doone unfolds amid outlaw violence, loyalty, and the wild beauty of Exmoor.',
     cover:
       '/assets/covers/Lorna Doone, a Romance of Exmoor book cover by Richard Doddridge Blackmore.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: lornaDooneChapters(),
@@ -20029,7 +17899,7 @@ export const audiobooks: Audiobook[] = [
     description:
       'Huck Finn escapes civilization and rafts down the Mississippi with Jim, confronting freedom, friendship, and the conscience of a nation.',
     cover: '/assets/covers/Adventures of Huckleberry Finn.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: huckleberryFinnChapters(),
@@ -20042,7 +17912,7 @@ export const audiobooks: Audiobook[] = [
     description:
       'Fanny Price grows up among wealthier relatives at Mansfield Park, where duty, love, and moral courage are quietly tested.',
     cover: '/assets/covers/Mansfield Park book cover by Jane Austen.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: mansfieldParkChapters(),
@@ -20055,7 +17925,7 @@ export const audiobooks: Audiobook[] = [
     description:
       'A chilling anthology including The Beast With Five Fingers, The Mark of the Beast, Nyarlathotep, and other classic horrors.',
     cover: '/assets/covers/Horror Story Collection 001.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: horrorStoryCollection001Chapters(),
@@ -20066,9 +17936,9 @@ export const audiobooks: Audiobook[] = [
     author: 'William Shakespeare',
     category: 'Fiction',
     description:
-      'Shakespeare’s tragedy of revenge, doubt, and destiny—Prince Hamlet confronts a ghost, a corrupted court, and himself.',
+      'Shakespeareâ€™s tragedy of revenge, doubt, and destinyâ€”Prince Hamlet confronts a ghost, a corrupted court, and himself.',
     cover: '/assets/covers/Hamlet book cover by William Shakespeare.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: hamletChapters(),
@@ -20079,24 +17949,24 @@ export const audiobooks: Audiobook[] = [
     author: 'R. M. Ballantyne',
     category: 'Adventure',
     description:
-      'Shipwreck, outlaws, and western danger—Charlie’s courage and loyalty are tested from sea to the Ranch of Roaring Bull.',
+      'Shipwreck, outlaws, and western dangerâ€”Charlieâ€™s courage and loyalty are tested from sea to the Ranch of Roaring Bull.',
     cover:
       '/assets/covers/Charlie to the Rescue book cover by R. M. Ballantyne.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: charlieToTheRescueChapters(),
   },
   {
     id: 'werewolf-five-pieces',
-    title: 'Werewolf — Five Pieces',
+    title: 'Werewolf â€” Five Pieces',
     author: 'Various',
     category: 'Fiction',
     description:
-      'A werewolf anthology: Elliott O’Donnell, Clemence Housman’s The Were-Wolf, folklore origins, and Saki’s The She-Wolf.',
+      'A werewolf anthology: Elliott Oâ€™Donnell, Clemence Housmanâ€™s The Were-Wolf, folklore origins, and Sakiâ€™s The She-Wolf.',
     cover:
       '/assets/covers/Werewolf -- Five Pieces book cover by Clemence Housman.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: werewolfFivePiecesChapters(),
@@ -20107,10 +17977,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Kenneth Grahame',
     category: 'Children',
     description:
-      'Mole, Rat, Badger, and Toad share riverside friendship, wild-wood peril, and Toad’s reckless adventures.',
+      'Mole, Rat, Badger, and Toad share riverside friendship, wild-wood peril, and Toadâ€™s reckless adventures.',
     cover:
       '/assets/covers/Wind in the Willows (version 2) book cover by Kenneth Grahame.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: windInTheWillowsChapters(),
@@ -20121,9 +17991,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Rudyard Kipling',
     category: 'Adventure',
     description:
-      'Kimball O’Hara, a street-wise orphan in India, becomes entangled in the Great Game while seeking his own identity.',
+      'Kimball Oâ€™Hara, a street-wise orphan in India, becomes entangled in the Great Game while seeking his own identity.',
     cover: '/assets/covers/Kim book cover by Rudyard Kipling.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: kimChapters(),
@@ -20134,10 +18004,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Joseph Sheridan Le Fanu',
     category: 'Fiction',
     description:
-      'A gothic vampire classic—Laura’s friendship with the mysterious Carmilla turns into dread in a lonely Styrian castle.',
+      'A gothic vampire classicâ€”Lauraâ€™s friendship with the mysterious Carmilla turns into dread in a lonely Styrian castle.',
     cover:
       '/assets/covers/Carmilla book cover by Joseph Sheridan Le Fanu.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: carmillaChapters(),
@@ -20145,13 +18015,13 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'wuthering-heights',
     title: 'Wuthering Heights',
-    author: 'Emily Brontë',
+    author: 'Emily BrontÃ«',
     category: 'Romance',
     description:
-      'On the Yorkshire moors, Heathcliff and Catherine’s fierce love curdles into revenge across generations at Wuthering Heights.',
+      'On the Yorkshire moors, Heathcliff and Catherineâ€™s fierce love curdles into revenge across generations at Wuthering Heights.',
     cover:
-      '/assets/covers/Wuthering Heights (Version 2) book cover by Emily Brontë.jpg',
-    totalDuration: '—',
+      '/assets/covers/Wuthering Heights book cover by Emily Bront.jpg',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: wutheringHeightsChapters(),
@@ -20162,10 +18032,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Fyodor Dostoyevsky',
     category: 'Fiction',
     description:
-      'Raskolnikov’s philosophical murder plunges him into guilt, poverty, and the pursuit of redemption in St. Petersburg.',
+      'Raskolnikovâ€™s philosophical murder plunges him into guilt, poverty, and the pursuit of redemption in St. Petersburg.',
     cover:
       '/assets/covers/Crime and Punishment book cover by Fyodor Dostoyevsky.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: crimeAndPunishmentChapters(),
@@ -20176,9 +18046,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Various',
     category: 'Fiction',
     description:
-      'A varied poetry anthology—from Annabel Lee and Jabberwocky to Prufrock, Blake, Yeats, and more.',
+      'A varied poetry anthologyâ€”from Annabel Lee and Jabberwocky to Prufrock, Blake, Yeats, and more.',
     cover: '/assets/covers/Short Poetry Collection 002.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: shortPoetryCollection002Chapters(),
@@ -20189,9 +18059,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Daniel Defoe',
     category: 'Adventure',
     description:
-      'Cast away on a desert island, Crusoe builds a life of survival—and finds companionship with Friday.',
+      'Cast away on a desert island, Crusoe builds a life of survivalâ€”and finds companionship with Friday.',
     cover: '/assets/covers/Robinson Crusoe book cover by Daniel Defoe.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: robinsonCrusoeChapters(),
@@ -20202,10 +18072,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Jules Verne',
     category: 'Adventure',
     description:
-      'Professor Lidenbrock leads an expedition into a volcanic crater—and discovers a prehistoric world beneath the Earth.',
+      'Professor Lidenbrock leads an expedition into a volcanic craterâ€”and discovers a prehistoric world beneath the Earth.',
     cover:
       '/assets/covers/Journey to the Interior of the Earth book cover by Jules Verne.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: journeyToTheInteriorChapters(),
@@ -20216,10 +18086,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Alexandre Dumas',
     category: 'Adventure',
     description:
-      'Two decades after The Three Musketeers, Athos, Porthos, Aramis, and D’Artagnan reunite amid civil war and intrigue.',
+      'Two decades after The Three Musketeers, Athos, Porthos, Aramis, and Dâ€™Artagnan reunite amid civil war and intrigue.',
     cover:
       '/assets/covers/Twenty Years After book cover by Alexandre Dumas.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: twentyYearsAfterChapters(),
@@ -20230,9 +18100,9 @@ export const audiobooks: Audiobook[] = [
     author: 'Homer',
     category: 'Adventure',
     description:
-      'Odysseus’s long voyage home from Troy—monsters, gods, loyalty, and the reclaiming of Ithaca.',
+      'Odysseusâ€™s long voyage home from Troyâ€”monsters, gods, loyalty, and the reclaiming of Ithaca.',
     cover: "/assets/covers/Odyssey book cover by Samuel Butler.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: odysseyChapters(),
@@ -20243,10 +18113,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Sir Arthur Conan Doyle',
     category: 'Mystery',
     description:
-      'Twelve classic Holmes cases—from A Scandal in Bohemia to The Copper Beeches—with Watson at his side.',
+      'Twelve classic Holmes casesâ€”from A Scandal in Bohemia to The Copper Beechesâ€”with Watson at his side.',
     cover:
       "/assets/covers/Adventures of Sherlock Holmes book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: adventuresOfSherlockHolmesChapters(),
@@ -20257,10 +18127,10 @@ export const audiobooks: Audiobook[] = [
     author: 'Vyasa (retold by Romesh C. Dutt)',
     category: 'Spiritual',
     description:
-      'A condensed English-verse telling of India’s great epic—tournaments, exile, war, and dharma.',
+      'A condensed English-verse telling of Indiaâ€™s great epicâ€”tournaments, exile, war, and dharma.',
     cover:
       "/assets/covers/Mahabharata by Vyasa The epic of ancient India condensed into English verse book cover by Romesh C. Dutt.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: mahabharataChapters(),
@@ -20271,9 +18141,9 @@ export const audiobooks: Audiobook[] = [
     author: 'William Shakespeare',
     category: 'Fiction',
     description:
-      'Shakespeare’s tragedy of jealousy—Othello, Desdemona, and Iago’s poisonous intrigue in Venice and Cyprus.',
+      'Shakespeareâ€™s tragedy of jealousyâ€”Othello, Desdemona, and Iagoâ€™s poisonous intrigue in Venice and Cyprus.',
     cover: "/assets/covers/Othello book cover by William Shakespeare.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: othelloChapters(),
@@ -20284,9 +18154,9 @@ export const audiobooks: Audiobook[] = [
     author: 'George Gissing',
     category: 'Fiction',
     description:
-      'A Victorian novel of “odd women,” independence, and the struggle for meaningful work and love outside marriage.',
+      'A Victorian novel of â€œodd women,â€ independence, and the struggle for meaningful work and love outside marriage.',
     cover: "/assets/covers/Odd Women book cover by George Gissing.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: oddWomenChapters(),
@@ -20297,26 +18167,26 @@ export const audiobooks: Audiobook[] = [
     author: 'William Shakespeare',
     category: 'Fiction',
     description:
-      'Love potions, fairy mischief, and rustic comedy collide in Shakespeare’s enchanted Athenian forest.',
+      'Love potions, fairy mischief, and rustic comedy collide in Shakespeareâ€™s enchanted Athenian forest.',
     cover:
       "/assets/covers/Midsummer Night's Dream book cover by William Shakespeare.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: midsummerNightsDreamChapters(),
   },
   {
-    id: 'bhagavad-gita',
-    title: 'The Bhagavad Gita',
-    author: 'Unknown',
-    category: 'Spiritual',
+    id: 'a-little-princess',
+    title: 'A Little Princess',
+    author: 'Frances Hodgson Burnett',
+    category: 'Fiction',
     description:
-      'Krishna’s counsel to Arjuna on duty, devotion, knowledge, and liberation—eighteen chapters of the Gita.',
-    cover: "/assets/covers/Bhagavad Gita book cover by Unknown.webp",
-    totalDuration: '—',
+      'Sara Crewe, a wealthy pupil at a London boarding school, is suddenly left penniless and must survive as a servant while holding onto her imagination and dignity.',
+    cover: '/assets/covers/Little Princess (Version 3) book cover by Frances Hodgson Burnett.jpg',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
-    chapters: bhagavadGitaChapters(),
+    chapters: aLittlePrincessChapters(),
   },
   {
     id: 'widdershins',
@@ -20326,7 +18196,7 @@ export const audiobooks: Audiobook[] = [
     description:
       'A classic weird-fiction collection, including The Beckoning Fair One and other unsettling tales.',
     cover: '/assets/covers/Widdershins book cover by Oliver Onions.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: widdershinsChapters(),
@@ -20340,7 +18210,7 @@ export const audiobooks: Audiobook[] = [
       'A New Thought classic on prosperity, nonresistance, intuition, affirmations, and living by spiritual law.',
     cover:
       '/assets/covers/Game of Life and How to Play It book cover by Florence Scovel Shinn.jpg',
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: gameOfLifeChapters(),
@@ -20354,7 +18224,7 @@ export const audiobooks: Audiobook[] = [
       'Dostoyevsky short fiction including White Nights, Notes from Underground, A Faint Heart, and more.',
     cover:
       "/assets/covers/White Nights & Other Stories book cover by Fyodor Dostoyevsky.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: whiteNightsChapters(),
@@ -20365,23 +18235,23 @@ export const audiobooks: Audiobook[] = [
     author: 'Gaston Leroux',
     category: 'Fiction',
     description:
-      'Beneath the Paris Opera House, a mysterious “ghost” haunts Christine Daaé—and a dark romance of beauty, obsession, and terror unfolds.',
+      'Beneath the Paris Opera House, a mysterious â€œghostâ€ haunts Christine DaaÃ©â€”and a dark romance of beauty, obsession, and terror unfolds.',
     cover:
       "/assets/covers/Phantom of the Opera book cover by Gaston Leroux.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: phantomOfTheOperaChapters(),
   },
   {
     id: 'world-english-bible',
-    title: 'World English Bible — Selected Psalms',
+    title: 'World English Bible â€” Selected Psalms',
     author: 'World English Bible',
     category: 'Spiritual',
     description:
-      'Selected Psalms from the World English Bible—comfort, praise, and prayer in public-domain English.',
+      'Selected Psalms from the World English Bibleâ€”comfort, praise, and prayer in public-domain English.',
     cover: "/assets/covers/World English Bible.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: worldEnglishBibleChapters(),
@@ -20395,7 +18265,7 @@ export const audiobooks: Audiobook[] = [
       'An alternate reading of the twelve classic Holmes stories, from A Scandal in Bohemia to The Copper Beeches.',
     cover:
       "/assets/covers/Adventures of Sherlock Holmes (version 3) book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: adventuresOfSherlockHolmesV2Chapters(),
@@ -20406,9 +18276,9 @@ export const audiobooks: Audiobook[] = [
     author: "Homer",
     category: "Classics",
     description:
-      "Ancient Greek hymns to the gods, epigrams, and the comic Battle of Frogs and Mice—early epic in a compact listening set.",
+      "Ancient Greek hymns to the gods, epigrams, and the comic Battle of Frogs and Miceâ€”early epic in a compact listening set.",
     cover: "/assets/covers/Homeric Hymns, Epigrams, and The Battle of Frogs and Mice book cover by Homer.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: homericHymnsChapters(),
@@ -20419,9 +18289,9 @@ export const audiobooks: Audiobook[] = [
     author: "George & Weedon Grossmith",
     category: "Fiction",
     description:
-      "Charles Pooter’s comic suburban diary—a classic of Victorian humor about status, mishaps, and everyday dignity.",
+      "Charles Pooterâ€™s comic suburban diaryâ€”a classic of Victorian humor about status, mishaps, and everyday dignity.",
     cover: "/assets/covers/Diary of a Nobody book cover by Weedon Grossmith.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: diaryOfANobodyChapters(),
@@ -20432,9 +18302,9 @@ export const audiobooks: Audiobook[] = [
     author: "Elizabeth Barrett Browning",
     category: "Poetry",
     description:
-      "Forty-four love sonnets, including “How do I love thee? Let me count the ways”—intimate, passionate, and enduring.",
+      "Forty-four love sonnets, including â€œHow do I love thee? Let me count the waysâ€â€”intimate, passionate, and enduring.",
     cover: "/assets/covers/Sonnets from the Portuguese book cover by Elizabeth Barrett Browning.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: sonnetsFromThePortugueseChapters(),
@@ -20445,9 +18315,9 @@ export const audiobooks: Audiobook[] = [
     author: "James Oliver Curwood",
     category: "Adventure",
     description:
-      "A wilderness romance of the North—pursuit, loyalty, and survival beyond the edge of civilization.",
+      "A wilderness romance of the Northâ€”pursuit, loyalty, and survival beyond the edge of civilization.",
     cover: "/assets/covers/Country Beyond book cover by James Oliver Curwood.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: countryBeyondChapters(),
@@ -20458,9 +18328,9 @@ export const audiobooks: Audiobook[] = [
     author: "Gustave Flaubert",
     category: "Fiction",
     description:
-      "Emma Bovary’s restless pursuit of romance and status in provincial France—desire, deception, and a devastating fall.",
+      "Emma Bovaryâ€™s restless pursuit of romance and status in provincial Franceâ€”desire, deception, and a devastating fall.",
     cover: "/assets/covers/Madame Bovary book cover by Gustave Flaubert.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: madameBovaryChapters(),
@@ -20471,9 +18341,9 @@ export const audiobooks: Audiobook[] = [
     author: "Fyodor Dostoyevsky",
     category: "Fiction",
     description:
-      "Faith, doubt, and murder among the Karamazov brothers—Dostoyevsky’s vast novel of conscience and the Russian soul.",
+      "Faith, doubt, and murder among the Karamazov brothersâ€”Dostoyevskyâ€™s vast novel of conscience and the Russian soul.",
     cover: "/assets/covers/Brothers Karamazov book cover by Fyodor Dostoyevsky.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: brothersKaramazovChapters(),
@@ -20484,9 +18354,9 @@ export const audiobooks: Audiobook[] = [
     author: "Bram Stoker",
     category: "Horror",
     description:
-      "Journals, letters, and diaries chart Count Dracula’s arrival in England—and the hunt that follows.",
+      "Journals, letters, and diaries chart Count Draculaâ€™s arrival in Englandâ€”and the hunt that follows.",
     cover: "/assets/covers/Dracula book cover by Bram Stoker.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: draculaChapters(),
@@ -20497,9 +18367,9 @@ export const audiobooks: Audiobook[] = [
     author: "Paul Dickey",
     category: "Mystery",
     description:
-      "A dramatic reading of the ghost-hunting adventure—cast credits, castle intrigue, and mystery on stage.",
+      "A dramatic reading of the ghost-hunting adventureâ€”cast credits, castle intrigue, and mystery on stage.",
     cover: "/assets/covers/Ghost Breaker (Dramatic Reading) book cover by Paul Dickey.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: ghostBreakerChapters(),
@@ -20510,9 +18380,9 @@ export const audiobooks: Audiobook[] = [
     author: "Edwin Diller Starbuck",
     category: "Spiritual",
     description:
-      "A pioneering study of conversion, adolescence, and religious growth—drawn from questionnaires and psychological observation.",
+      "A pioneering study of conversion, adolescence, and religious growthâ€”drawn from questionnaires and psychological observation.",
     cover: "/assets/covers/Psychology of Religion book cover by Edwin Diller Starbuck.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: psychologyOfReligionChapters(),
@@ -20523,9 +18393,9 @@ export const audiobooks: Audiobook[] = [
     author: "The Three Initiates",
     category: "Spiritual",
     description:
-      "Hermetic philosophy in seven principles—mentalism, correspondence, vibration, polarity, rhythm, causation, and gender.",
+      "Hermetic philosophy in seven principlesâ€”mentalism, correspondence, vibration, polarity, rhythm, causation, and gender.",
     cover: "/assets/covers/Kybalion book cover by The Three Initiates.JPG",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: kybalionChapters(),
@@ -20538,7 +18408,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Three classic Dickens ghost tales: The Signal-Man, The Haunted House, and The Trial for Murder.",
     cover: "/assets/covers/Three Ghost Stories book cover by Charles Dickens.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: threeGhostStoriesChapters(),
@@ -20549,9 +18419,9 @@ export const audiobooks: Audiobook[] = [
     author: "Patanjali",
     category: "Spiritual",
     description:
-      "The foundational yoga philosophy—mind, practice, powers, and liberation across four books of sutras.",
+      "The foundational yoga philosophyâ€”mind, practice, powers, and liberation across four books of sutras.",
     cover: "/assets/covers/Yoga Sutras of Patanjali book cover by Patanjali.JPG",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: yogaSutrasOfPatanjaliChapters(),
@@ -20562,9 +18432,9 @@ export const audiobooks: Audiobook[] = [
     author: "Henry Gray",
     category: "Science",
     description:
-      "Embryology and osteology from Gray’s classic anatomy—cells, development, skull, spine, and the bones of the limbs.",
+      "Embryology and osteology from Grayâ€™s classic anatomyâ€”cells, development, skull, spine, and the bones of the limbs.",
     cover: "/assets/covers/Anatomy of the Human Body, Part 1 (Gray's Anatomy) book cover by Henry Gray.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: anatomyOfTheHumanBodyPart1Chapters(),
@@ -20575,9 +18445,9 @@ export const audiobooks: Audiobook[] = [
     author: "Franz Kafka",
     category: "Fiction",
     description:
-      "Gregor Samsa wakes as a monstrous insect—alienation, family duty, and one of modern literature’s starkest nightmares.",
+      "Gregor Samsa wakes as a monstrous insectâ€”alienation, family duty, and one of modern literatureâ€™s starkest nightmares.",
     cover: "/assets/covers/Metamorphosis book cover by Franz Kafka.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: metamorphosisChapters(),
@@ -20588,9 +18458,9 @@ export const audiobooks: Audiobook[] = [
     author: "Homer",
     category: "Classics",
     description:
-      "An alternate reading of Homer’s epic—twenty-four books of Odysseus’s voyage home to Ithaca.",
+      "An alternate reading of Homerâ€™s epicâ€”twenty-four books of Odysseusâ€™s voyage home to Ithaca.",
     cover: "/assets/covers/Odyssey (Version 3) book cover by Homer.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: odysseyVersion3Chapters(),
@@ -20601,9 +18471,9 @@ export const audiobooks: Audiobook[] = [
     author: "Anna Sewell",
     category: "Fiction",
     description:
-      "A horse’s life story of kindness and cruelty—an alternate reading of Sewell’s enduring animal classic.",
+      "A horseâ€™s life story of kindness and crueltyâ€”an alternate reading of Sewellâ€™s enduring animal classic.",
     cover: "/assets/covers/Black Beauty (version 2) book cover by Anna Sewell.JPG",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: blackBeautyVersion2Chapters(),
@@ -20614,9 +18484,9 @@ export const audiobooks: Audiobook[] = [
     author: "Mary Wollstonecraft Shelley",
     category: "Horror",
     description:
-      "Victor Frankenstein’s creation and its demand for a companion—ambition, isolation, and the birth of science fiction.",
+      "Victor Frankensteinâ€™s creation and its demand for a companionâ€”ambition, isolation, and the birth of science fiction.",
     cover: "/assets/covers/Frankenstein; or The Modern Prometheus (1818) book cover by Mary Wollstonecraft Shelley.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: frankensteinChapters(),
@@ -20627,9 +18497,9 @@ export const audiobooks: Audiobook[] = [
     author: "William Shakespeare",
     category: "Drama",
     description:
-      "Shakespeare’s history play of Agincourt—“once more unto the breach”—in five acts.",
+      "Shakespeareâ€™s history play of Agincourtâ€”â€œonce more unto the breachâ€â€”in five acts.",
     cover: "/assets/covers/Henry V book cover by William Shakespeare.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: henryVChapters(),
@@ -20640,9 +18510,9 @@ export const audiobooks: Audiobook[] = [
     author: "Harry Leon Wilson",
     category: "Fiction",
     description:
-      "A small-town clerk chases Hollywood stardom—satire of silent-era fame, westerns, and shattered illusions.",
+      "A small-town clerk chases Hollywood stardomâ€”satire of silent-era fame, westerns, and shattered illusions.",
     cover: "/assets/covers/Merton of the Movies book cover by Harry Leon Wilson.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: mertonOfTheMoviesChapters(),
@@ -20653,9 +18523,9 @@ export const audiobooks: Audiobook[] = [
     author: "Frances Hodgson Burnett",
     category: "Fiction",
     description:
-      "Sara Crewe’s fall from boarding-school privilege to attic hardship—and the magic of imagination and kindness.",
+      "Sara Creweâ€™s fall from boarding-school privilege to attic hardshipâ€”and the magic of imagination and kindness.",
     cover: "/assets/covers/Little Princess (Version 3) book cover by Frances Hodgson Burnett.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: littlePrincessVersion3Chapters(),
@@ -20666,9 +18536,9 @@ export const audiobooks: Audiobook[] = [
     author: "G. A. Henty",
     category: "History",
     description:
-      "A Henty adventure of the American Revolution from the Loyalist side—frontier raids, Lexington, and the long war.",
+      "A Henty adventure of the American Revolution from the Loyalist sideâ€”frontier raids, Lexington, and the long war.",
     cover: "/assets/covers/True to the Old Flag book cover by G. A. Henty.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: trueToTheOldFlagChapters(),
@@ -20679,9 +18549,9 @@ export const audiobooks: Audiobook[] = [
     author: "Jane Austen",
     category: "Romance",
     description:
-      "An alternate reading of Austen’s comedy of manners—Emma Woodhouse’s matchmaking, mistakes, and eventual self-knowledge.",
+      "An alternate reading of Austenâ€™s comedy of mannersâ€”Emma Woodhouseâ€™s matchmaking, mistakes, and eventual self-knowledge.",
     cover: "/assets/covers/Emma book cover by Jane Austen.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: emmaAlternateChapters(),
@@ -20692,9 +18562,9 @@ export const audiobooks: Audiobook[] = [
     author: "D. H. Lawrence",
     category: "Fiction",
     description:
-      "Alvina Houghton’s escape from provincial England into love, travel, and a new identity—Lawrence’s portrait of a woman finding herself.",
+      "Alvina Houghtonâ€™s escape from provincial England into love, travel, and a new identityâ€”Lawrenceâ€™s portrait of a woman finding herself.",
     cover: "/assets/covers/Lost Girl book cover by D. H. Lawrence.2105363.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: lostGirlChapters(),
@@ -20705,9 +18575,9 @@ export const audiobooks: Audiobook[] = [
     author: "Jessie Braham White",
     category: "Drama",
     description:
-      "A dramatic telling of the fairy tale—queen, mirror, forest, dwarfs, and a glade where enchantment meets courage.",
+      "A dramatic telling of the fairy taleâ€”queen, mirror, forest, dwarfs, and a glade where enchantment meets courage.",
     cover: "/assets/covers/Snow White and the Seven Dwarfs book cover by Jessie Braham White.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: snowWhiteAndTheSevenDwarfsChapters(),
@@ -20718,9 +18588,9 @@ export const audiobooks: Audiobook[] = [
     author: "Sigmund Freud",
     category: "Science",
     description:
-      "Freud’s introduction to dream interpretation—wish fulfillment, disguise, the unconscious, and the mechanism of dreams.",
+      "Freudâ€™s introduction to dream interpretationâ€”wish fulfillment, disguise, the unconscious, and the mechanism of dreams.",
     cover: "/assets/covers/Dream Psychology book cover by Sigmund Freud.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: dreamPsychologyChapters(),
@@ -20731,9 +18601,9 @@ export const audiobooks: Audiobook[] = [
     author: "Jules Verne",
     category: "Adventure",
     description:
-      "Phileas Fogg’s wager to circle the globe in eighty days—trains, steamships, pursuit, and a race against the clock.",
+      "Phileas Foggâ€™s wager to circle the globe in eighty daysâ€”trains, steamships, pursuit, and a race against the clock.",
     cover: "/assets/covers/Around the World in Eighty Day book cover by Jules Verne.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: aroundTheWorldInEightyDaysChapters(),
@@ -20744,9 +18614,9 @@ export const audiobooks: Audiobook[] = [
     author: "Fyodor Dostoyevsky",
     category: "Fiction",
     description:
-      "An alternate reading of Raskolnikov’s crime and conscience—guilt, investigation, and the long road to confession.",
+      "An alternate reading of Raskolnikovâ€™s crime and conscienceâ€”guilt, investigation, and the long road to confession.",
     cover: "/assets/covers/Crime and Punishment (version 2) book cover by Fyodor Dostoyevsky.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: crimeAndPunishmentVersion2Chapters(),
@@ -20754,12 +18624,12 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'jane-eyre-version-2',
     title: "Jane Eyre (Version 2)",
-    author: "Charlotte Brontë",
+    author: "Charlotte BrontÃ«",
     category: "Romance",
     description:
-      "An alternate reading of Jane’s journey from Lowood to Thornfield—independence, love, and moral courage.",
-    cover: "/assets/covers/Jane Eyre (version 2) book cover by Charlotte Brontë.jpg",
-    totalDuration: '—',
+      "An alternate reading of Janeâ€™s journey from Lowood to Thornfieldâ€”independence, love, and moral courage.",
+    cover: "/assets/covers/Jane Eyre (version 2) book cover by Charlotte Bront.jpg",
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: janeEyreVersion2Chapters(),
@@ -20770,25 +18640,12 @@ export const audiobooks: Audiobook[] = [
     author: "F. Scott Fitzgerald",
     category: "Fiction",
     description:
-      "An alternate reading of Fitzgerald’s Jazz Age classic—Gatsby’s parties, longing, and the green light across the bay.",
+      "An alternate reading of Fitzgeraldâ€™s Jazz Age classicâ€”Gatsbyâ€™s parties, longing, and the green light across the bay.",
     cover: "/assets/covers/Great Gatsby (Version 3) book cover by F. Scott Fitzgerald.webp",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: greatGatsbyVersion3Chapters(),
-  },
-  {
-    id: 'tale-of-two-cities',
-    title: "A Tale of Two Cities",
-    author: "Charles Dickens",
-    category: "Fiction",
-    description:
-      "London and Paris in the French Revolution—“It was the best of times, it was the worst of times”—sacrifice, reunion, and redemption.",
-    cover: "/assets/covers/Tale of Two Cities book cover by Charles Dickens.jpg",
-    totalDuration: '—',
-    featured: true,
-    recentlyAdded: true,
-    chapters: taleOfTwoCitiesChapters(),
   },
   {
     id: 'holy-koran',
@@ -20796,9 +18653,9 @@ export const audiobooks: Audiobook[] = [
     author: "Quran",
     category: "Spiritual",
     description:
-      "An English-language reading of the Quran—surahs from Al-Fatiha through the closing chapters.",
+      "An English-language reading of the Quranâ€”surahs from Al-Fatiha through the closing chapters.",
     cover: "/assets/covers/Holy Koran book cover by Quran.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: holyKoranChapters(),
@@ -20809,9 +18666,9 @@ export const audiobooks: Audiobook[] = [
     author: "Carlo Collodi",
     category: "Fiction",
     description:
-      "The wooden puppet’s misadventures—lies, temptation, and the long road toward becoming a real boy.",
+      "The wooden puppetâ€™s misadventuresâ€”lies, temptation, and the long road toward becoming a real boy.",
     cover: "/assets/covers/Adventures of Pinocchio book cover by Carlo Collodi.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: adventuresOfPinocchioChapters(),
@@ -20822,9 +18679,9 @@ export const audiobooks: Audiobook[] = [
     author: "Voltaire",
     category: "Fiction",
     description:
-      "Voltaire’s satirical voyage through optimism’s disasters—war, shipwreck, and the ironic advice to cultivate one’s garden.",
+      "Voltaireâ€™s satirical voyage through optimismâ€™s disastersâ€”war, shipwreck, and the ironic advice to cultivate oneâ€™s garden.",
     cover: "/assets/covers/Candide book cover by Voltaire.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: candideChapters(),
@@ -20835,9 +18692,9 @@ export const audiobooks: Audiobook[] = [
     author: "Sir Arthur Conan Doyle",
     category: "Mystery",
     description:
-      "Eleven Holmes cases including Silver Blaze and The Final Problem—the collection that ends with the Reichenbach Falls.",
+      "Eleven Holmes cases including Silver Blaze and The Final Problemâ€”the collection that ends with the Reichenbach Falls.",
     cover: "/assets/covers/Memoirs of Sherlock Holmes book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: memoirsOfSherlockHolmesChapters(),
@@ -20848,9 +18705,9 @@ export const audiobooks: Audiobook[] = [
     author: "Fyodor Dostoyevsky",
     category: "Fiction",
     description:
-      "The underground man’s bitter confession—spite, free will, and the dark origins of modern existential fiction.",
+      "The underground manâ€™s bitter confessionâ€”spite, free will, and the dark origins of modern existential fiction.",
     cover: "/assets/covers/Notes from the Underground book cover by Fyodor Dostoyevsky.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: notesFromTheUndergroundChapters(),
@@ -20861,9 +18718,9 @@ export const audiobooks: Audiobook[] = [
     author: "Joseph Conrad",
     category: "Fiction",
     description:
-      "Marlow’s voyage up the Congo to find Kurtz—imperialism, madness, and the horror at the heart of the jungle.",
+      "Marlowâ€™s voyage up the Congo to find Kurtzâ€”imperialism, madness, and the horror at the heart of the jungle.",
     cover: "/assets/covers/Heart of Darkness book cover by Joseph Conrad.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: heartOfDarknessChapters(),
@@ -20874,9 +18731,9 @@ export const audiobooks: Audiobook[] = [
     author: "Marcus Aurelius",
     category: "Philosophy",
     description:
-      "The Roman emperor’s private Stoic reflections—duty, mortality, and how to live with reason and composure.",
+      "The Roman emperorâ€™s private Stoic reflectionsâ€”duty, mortality, and how to live with reason and composure.",
     cover: "/assets/covers/Meditations book cover by Marcus Aurelius.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: meditationsChapters(),
@@ -20887,9 +18744,9 @@ export const audiobooks: Audiobook[] = [
     author: "Mark Twain",
     category: "Fiction",
     description:
-      "Tom Sawyer’s Mississippi boyhood—fence-painting, treasure, and mischief on the river with Huck and Becky.",
+      "Tom Sawyerâ€™s Mississippi boyhoodâ€”fence-painting, treasure, and mischief on the river with Huck and Becky.",
     cover: "/assets/covers/Adventures of Tom Sawyer book cover by Mark Twain.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: adventuresOfTomSawyerChapters(),
@@ -20900,9 +18757,9 @@ export const audiobooks: Audiobook[] = [
     author: "E. Nesbit",
     category: "Fiction",
     description:
-      "Three children by the railway tracks—rescues, secrets, and the hope that father will come home again.",
+      "Three children by the railway tracksâ€”rescues, secrets, and the hope that father will come home again.",
     cover: "/assets/covers/Railway Children book cover by E. Nesbit.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: railwayChildrenChapters(),
@@ -20913,9 +18770,9 @@ export const audiobooks: Audiobook[] = [
     author: "Various",
     category: "Poetry",
     description:
-      "A multi-reader Librivox collection of the poem “Mastery”—twenty-one alternate interpretations by different voices.",
+      "A multi-reader Librivox collection of the poem â€œMasteryâ€â€”twenty-one alternate interpretations by different voices.",
     cover: "/assets/covers/Mastery.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: masteryChapters(),
@@ -20926,9 +18783,9 @@ export const audiobooks: Audiobook[] = [
     author: "Jane Austen",
     category: "Romance",
     description:
-      "Catherine Morland’s gothic imagination meets Bath society—and a real abbey that is less sinister than she hopes.",
+      "Catherine Morlandâ€™s gothic imagination meets Bath societyâ€”and a real abbey that is less sinister than she hopes.",
     cover: "/assets/covers/Northanger Abbey book cover by Jane Austen.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: northangerAbbeyChapters(),
@@ -20939,9 +18796,9 @@ export const audiobooks: Audiobook[] = [
     author: "Jules Verne",
     category: "Adventure",
     description:
-      "Castaways build a colony on a remote island—engineering, mystery, and a link to Captain Nemo.",
+      "Castaways build a colony on a remote islandâ€”engineering, mystery, and a link to Captain Nemo.",
     cover: "/assets/covers/Mysterious Island book cover by Jules Verne.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: mysteriousIslandChapters(),
@@ -20952,9 +18809,9 @@ export const audiobooks: Audiobook[] = [
     author: "Leonid Nikolayevich Andreyev",
     category: "Fiction",
     description:
-      "A dark psychological tale from Andreyev—five sections of intensity and moral unease.",
+      "A dark psychological tale from Andreyevâ€”five sections of intensity and moral unease.",
     cover: "/assets/covers/Dark book cover by Leonid Nikolayevich Andreyev.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: darkAndreyevChapters(),
@@ -20965,9 +18822,9 @@ export const audiobooks: Audiobook[] = [
     author: "Robert Louis Stevenson",
     category: "Horror",
     description:
-      "Respectable Jekyll and monstrous Hyde—dual nature, secret chemistry, and a London nightmare.",
+      "Respectable Jekyll and monstrous Hydeâ€”dual nature, secret chemistry, and a London nightmare.",
     cover: "/assets/covers/Strange Case of Dr. Jekyll and Mr. Hyde book cover by Robert Louis Stevenson.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: strangeCaseOfDrJekyllAndMrHydeChapters(),
@@ -20980,7 +18837,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "A contemporary account of the Titanic disaster and other great sea tragedies of the age.",
     cover: "/assets/covers/Sinking of the Titanic and Great Sea Disasters book cover by Logan Marshall.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: sinkingOfTheTitanicChapters(),
@@ -20991,9 +18848,9 @@ export const audiobooks: Audiobook[] = [
     author: "Jonathan Swift",
     category: "Fiction",
     description:
-      "Swift’s satirical voyages—Lilliput, Brobdingnag, Laputa, and the land of the Houyhnhnms.",
+      "Swiftâ€™s satirical voyagesâ€”Lilliput, Brobdingnag, Laputa, and the land of the Houyhnhnms.",
     cover: "/assets/covers/Gulliver's Travels book cover by Jonathan Swift.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: gulliversTravelsChapters(),
@@ -21004,9 +18861,9 @@ export const audiobooks: Audiobook[] = [
     author: "Kenneth Grahame",
     category: "Fiction",
     description:
-      "An alternate reading of Mole, Rat, Badger, and Toad—riverbank friendship and wild-wood adventure.",
+      "An alternate reading of Mole, Rat, Badger, and Toadâ€”riverbank friendship and wild-wood adventure.",
     cover: "/assets/covers/Wind in the Willows book cover by Kenneth Grahame.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: windInTheWillowsAlternateChapters(),
@@ -21017,9 +18874,9 @@ export const audiobooks: Audiobook[] = [
     author: "Various",
     category: "Horror",
     description:
-      "Fifteen short ghost and horror pieces—from Poe and Bierce to weird tales of orchids, runes, and snow-women.",
+      "Fifteen short ghost and horror piecesâ€”from Poe and Bierce to weird tales of orchids, runes, and snow-women.",
     cover: "/assets/covers/Short Ghost and Horror Collection 001.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: shortGhostAndHorrorCollection001Chapters(),
@@ -21030,9 +18887,9 @@ export const audiobooks: Audiobook[] = [
     author: "Oscar Wilde",
     category: "Fiction",
     description:
-      "Beauty without consequence—until the portrait in the attic shows the cost of Dorian’s double life.",
+      "Beauty without consequenceâ€”until the portrait in the attic shows the cost of Dorianâ€™s double life.",
     cover: "/assets/covers/Picture of Dorian Gray book cover by Oscar Wilde.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: pictureOfDorianGrayChapters(),
@@ -21043,9 +18900,9 @@ export const audiobooks: Audiobook[] = [
     author: "Thomas Paine",
     category: "History",
     description:
-      "Paine’s revolutionary pamphlet arguing for American independence—monarchy, hereditary rule, and a new republic.",
+      "Paineâ€™s revolutionary pamphlet arguing for American independenceâ€”monarchy, hereditary rule, and a new republic.",
     cover: "/assets/covers/Common Sense (version 2) book cover by Thomas Paine.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: commonSenseVersion2Chapters(),
@@ -21053,12 +18910,12 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'jane-eyre-version-3-dramatic',
     title: "Jane Eyre (Version 3 Dramatic Reading)",
-    author: "Charlotte Brontë",
+    author: "Charlotte BrontÃ«",
     category: "Romance",
     description:
-      "A full-cast dramatic reading of Jane’s story—from Lowood to Thornfield and beyond.",
-    cover: "/assets/covers/Jane Eyre (version 3 dramatic reading) book cover by Charlotte Brontë.jpg",
-    totalDuration: '—',
+      "A full-cast dramatic reading of Janeâ€™s storyâ€”from Lowood to Thornfield and beyond.",
+    cover: "/assets/covers/Jane Eyre (version 3 dramatic reading) book cover by Charlotte Bront.jpg",
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: janeEyreVersion3DramaticChapters(),
@@ -21069,9 +18926,9 @@ export const audiobooks: Audiobook[] = [
     author: "W. W. Jacobs",
     category: "Horror",
     description:
-      "Three wishes from a cursed talisman—and the terrible price of tempting fate.",
+      "Three wishes from a cursed talismanâ€”and the terrible price of tempting fate.",
     cover: "/assets/covers/Monkey's Paw book cover by W. W. Jacobs.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: monkeysPawChapters(),
@@ -21082,9 +18939,9 @@ export const audiobooks: Audiobook[] = [
     author: "Christopher Marlowe",
     category: "Drama",
     description:
-      "Marlowe’s dark tragedy of Barabas—revenge, politics, and ruthless ambition on Malta.",
+      "Marloweâ€™s dark tragedy of Barabasâ€”revenge, politics, and ruthless ambition on Malta.",
     cover: "/assets/covers/Jew of Malta book cover by Christopher Marlowe.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: jewOfMaltaChapters(),
@@ -21095,9 +18952,9 @@ export const audiobooks: Audiobook[] = [
     author: "Sir Arthur Conan Doyle",
     category: "Adventure",
     description:
-      "Medieval adventure with Sir Nigel and Alleyne—archers, honor, and campaign across France.",
+      "Medieval adventure with Sir Nigel and Alleyneâ€”archers, honor, and campaign across France.",
     cover: "/assets/covers/White Company book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: whiteCompanyChapters(),
@@ -21108,9 +18965,9 @@ export const audiobooks: Audiobook[] = [
     author: "Sir Arthur Conan Doyle",
     category: "Mystery",
     description:
-      "The twelve classic Holmes stories in two-part readings—from A Scandal in Bohemia to The Copper Beeches.",
+      "The twelve classic Holmes stories in two-part readingsâ€”from A Scandal in Bohemia to The Copper Beeches.",
     cover: "/assets/covers/Adventures of Sherlock Holmes (version 3) book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: adventuresOfSherlockHolmesV3Chapters(),
@@ -21121,9 +18978,9 @@ export const audiobooks: Audiobook[] = [
     author: "John Godfrey Saxe",
     category: "Poetry",
     description:
-      "A multi-reader collection of Saxe’s poem “The Silver Wedding”—fifteen alternate voices.",
+      "A multi-reader collection of Saxeâ€™s poem â€œThe Silver Weddingâ€â€”fifteen alternate voices.",
     cover: "/assets/covers/Silver Wedding book cover by John Godfrey Saxe.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: silverWeddingChapters(),
@@ -21134,9 +18991,9 @@ export const audiobooks: Audiobook[] = [
     author: "Jack London",
     category: "Adventure",
     description:
-      "A wolf-dog’s life in the North—wildness, brutality, and the slow earning of trust and civilization.",
+      "A wolf-dogâ€™s life in the Northâ€”wildness, brutality, and the slow earning of trust and civilization.",
     cover: "/assets/covers/White Fang book cover by Jack London.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: whiteFangChapters(),
@@ -21147,9 +19004,9 @@ export const audiobooks: Audiobook[] = [
     author: "Lucy Maud Montgomery",
     category: "Fiction",
     description:
-      "Spirited orphan Anne Shirley arrives at Green Gables—imagination, mishaps, and belonging on Prince Edward Island.",
+      "Spirited orphan Anne Shirley arrives at Green Gablesâ€”imagination, mishaps, and belonging on Prince Edward Island.",
     cover: "/assets/covers/Anne of Green Gables book cover by Lucy Maud Montgomery.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: anneOfGreenGablesChapters(),
@@ -21160,9 +19017,9 @@ export const audiobooks: Audiobook[] = [
     author: "Archibald Gracie",
     category: "History",
     description:
-      "A survivor’s firsthand account of the Titanic’s last night—iceberg, lifeboats, and struggle in the water.",
+      "A survivorâ€™s firsthand account of the Titanicâ€™s last nightâ€”iceberg, lifeboats, and struggle in the water.",
     cover: "/assets/covers/Truth about the Titanic book cover by Archibald Gracie.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: truthAboutTheTitanicChapters(),
@@ -21173,9 +19030,9 @@ export const audiobooks: Audiobook[] = [
     author: "Henry James",
     category: "Fiction",
     description:
-      "A wealthy American in Paris courts an aristocratic widow—culture clash, intrigue, and Old World secrets.",
+      "A wealthy American in Paris courts an aristocratic widowâ€”culture clash, intrigue, and Old World secrets.",
     cover: "/assets/covers/American book cover by Henry James.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: theAmericanChapters(),
@@ -21186,9 +19043,9 @@ export const audiobooks: Audiobook[] = [
     author: "Kate Chopin",
     category: "Fiction",
     description:
-      "Edna Pontellier’s awakening to desire and independence in Creole Louisiana—freedom, art, and the sea.",
+      "Edna Pontellierâ€™s awakening to desire and independence in Creole Louisianaâ€”freedom, art, and the sea.",
     cover: "/assets/covers/Awakening book cover by Kate Chopin.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: theAwakeningChapters(),
@@ -21199,9 +19056,9 @@ export const audiobooks: Audiobook[] = [
     author: "Friedrich Nietzsche",
     category: "Philosophy",
     description:
-      "Nietzsche’s critique of traditional morality—free spirits, prejudice of philosophers, and the noble.",
+      "Nietzscheâ€™s critique of traditional moralityâ€”free spirits, prejudice of philosophers, and the noble.",
     cover: "/assets/covers/Beyond Good and Evil book cover by Friedrich Nietzsche.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: beyondGoodAndEvilChapters(),
@@ -21212,9 +19069,9 @@ export const audiobooks: Audiobook[] = [
     author: "Oscar Wilde",
     category: "Fiction",
     description:
-      "A complete alternate reading of Wilde’s novel—portrait, pleasure, and the corruption behind beauty.",
+      "A complete alternate reading of Wildeâ€™s novelâ€”portrait, pleasure, and the corruption behind beauty.",
     cover: "/assets/covers/Picture of Dorian Gray ( 2 dramatic reading) book cover by Oscar Wilde.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: pictureOfDorianGrayVersion2Chapters(),
@@ -21225,9 +19082,9 @@ export const audiobooks: Audiobook[] = [
     author: "Sir Arthur Conan Doyle",
     category: "Mystery",
     description:
-      "Holmes returns from the Reichenbach Falls—thirteen cases from The Empty House to The Second Stain.",
+      "Holmes returns from the Reichenbach Fallsâ€”thirteen cases from The Empty House to The Second Stain.",
     cover: "/assets/covers/Return of Sherlock Holmes (version 2 Dramatic Reading) book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: returnOfSherlockHolmesDramaticChapters(),
@@ -21238,9 +19095,9 @@ export const audiobooks: Audiobook[] = [
     author: "Thornton W. Burgess",
     category: "Fiction",
     description:
-      "Animal tales of the Green Meadows—why Peter Rabbit’s ears are long, and other Mother West Wind stories.",
+      "Animal tales of the Green Meadowsâ€”why Peter Rabbitâ€™s ears are long, and other Mother West Wind stories.",
     cover: "/assets/covers/Mother West Wind's Children book cover by Thornton W. Burgess.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: motherWestWindsChildrenChapters(),
@@ -21251,9 +19108,9 @@ export const audiobooks: Audiobook[] = [
     author: "Charles Dickens",
     category: "Fiction",
     description:
-      "Facts versus fancy in industrial Coketown—Gradgrind, Bounderby, and the human cost of utilitarianism.",
+      "Facts versus fancy in industrial Coketownâ€”Gradgrind, Bounderby, and the human cost of utilitarianism.",
     cover: "/assets/covers/Hard Times book cover by Charles Dickens.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: hardTimesChapters(),
@@ -21264,9 +19121,9 @@ export const audiobooks: Audiobook[] = [
     author: "Lewis Carroll",
     category: "Fiction",
     description:
-      "Down the rabbit-hole into Wonderland—mad tea parties, the Queen of Hearts, and curiouser and curiouser.",
+      "Down the rabbit-hole into Wonderlandâ€”mad tea parties, the Queen of Hearts, and curiouser and curiouser.",
     cover: "/assets/covers/Alice's Adventures in Wonderland book cover by Lewis Carroll.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: alicesAdventuresInWonderlandChapters(),
@@ -21277,9 +19134,9 @@ export const audiobooks: Audiobook[] = [
     author: "Abraham Merritt",
     category: "Fiction",
     description:
-      "Living metal, Norhala of the lightnings, and a city that thinks—Merritt’s cosmic adventure fantasy.",
+      "Living metal, Norhala of the lightnings, and a city that thinksâ€”Merrittâ€™s cosmic adventure fantasy.",
     cover: "/assets/covers/Metal Monster book cover by Abraham Merritt.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: metalMonsterChapters(),
@@ -21290,9 +19147,9 @@ export const audiobooks: Audiobook[] = [
     author: "Alexandre Dumas",
     category: "Adventure",
     description:
-      "An alternate reading of Dumas’s epic of betrayal and revenge—from the Château d’If to Paris.",
+      "An alternate reading of Dumasâ€™s epic of betrayal and revengeâ€”from the ChÃ¢teau dâ€™If to Paris.",
     cover: "/assets/covers/Count of Monte Cristo (version 3) book cover by Alexandre Dumas.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: countOfMonteCristoVersion3Chapters(),
@@ -21303,9 +19160,9 @@ export const audiobooks: Audiobook[] = [
     author: "Sir Arthur Conan Doyle",
     category: "Fiction",
     description:
-      "A mysterious billionaire’s chemical secret brings riches—and a blight—to a quiet English village.",
+      "A mysterious billionaireâ€™s chemical secret brings richesâ€”and a blightâ€”to a quiet English village.",
     cover: "/assets/covers/Doings of Raffles Haw book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: doingsOfRafflesHawChapters(),
@@ -21316,9 +19173,9 @@ export const audiobooks: Audiobook[] = [
     author: "Herman Melville",
     category: "Adventure",
     description:
-      "Ishmael, Ahab, and the white whale—obsession, the sea, and the hunt that becomes a reckoning.",
+      "Ishmael, Ahab, and the white whaleâ€”obsession, the sea, and the hunt that becomes a reckoning.",
     cover: "/assets/covers/Moby Dick, or The Whale book cover by Herman Melville.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: mobyDickChapters(),
@@ -21329,9 +19186,9 @@ export const audiobooks: Audiobook[] = [
     author: "Sir Arthur Conan Doyle",
     category: "Mystery",
     description:
-      "Another reading of Holmes’s return—two-part cases from The Empty House through The Second Stain.",
+      "Another reading of Holmesâ€™s returnâ€”two-part cases from The Empty House through The Second Stain.",
     cover: "/assets/covers/Return of Sherlock Holmes (3) book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: returnOfSherlockHolmesV3Chapters(),
@@ -21342,9 +19199,9 @@ export const audiobooks: Audiobook[] = [
     author: "Miguel de Cervantes Saavedra",
     category: "Classics",
     description:
-      "The knight of the woeful countenance sets out with Sancho Panza—idealism, satire, and comic adventure.",
+      "The knight of the woeful countenance sets out with Sancho Panzaâ€”idealism, satire, and comic adventure.",
     cover: "/assets/covers/Don Quixote - Vol. Miguel de Cervantes Saavedra.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: donQuixoteVol1Chapters(),
@@ -21355,9 +19212,9 @@ export const audiobooks: Audiobook[] = [
     author: "William Walker Atkinson",
     category: "Spiritual",
     description:
-      "Twenty lessons in yogi philosophy and occult practice—introduction through lessons 19–20.",
+      "Twenty lessons in yogi philosophy and occult practiceâ€”introduction through lessons 19â€“20.",
     cover: "/assets/covers/William Walker Atkinson.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: williamWalkerAtkinsonLessonsChapters(),
@@ -21365,12 +19222,12 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'wuthering-heights-v2',
     title: "Wuthering Heights (version 2)",
-    author: "Emily Brontë",
+    author: "Emily BrontÃ«",
     category: "Romance",
     description:
-      "On the Yorkshire moors, Heathcliff and Catherine’s fierce love curdles into revenge across generations at Wuthering Heights.",
-    cover: "/assets/covers/Wuthering Heights book cover by Emily Brontë.jpg",
-    totalDuration: '—',
+      "On the Yorkshire moors, Heathcliff and Catherineâ€™s fierce love curdles into revenge across generations at Wuthering Heights.",
+    cover: "/assets/covers/Wuthering Heights (Version 2) book cover by Emily Bront.jpg",
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: wutheringHeightsV2Chapters(),
@@ -21381,9 +19238,9 @@ export const audiobooks: Audiobook[] = [
     author: "Charles Dickens",
     category: "Classics",
     description:
-      "An orphan navigates workhouses, thieves, and London’s underworld in Dickens’s tale of poverty, crime, and compassion.",
+      "An orphan navigates workhouses, thieves, and Londonâ€™s underworld in Dickensâ€™s tale of poverty, crime, and compassion.",
     cover: "/assets/covers/Oliver Twist book cover by Charles Dickens.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: oliverTwistChapters(),
@@ -21394,9 +19251,9 @@ export const audiobooks: Audiobook[] = [
     author: "Voltaire",
     category: "Classics",
     description:
-      "Voltaire’s satirical masterpiece follows Candide through war, disaster, and optimism’s absurdities.",
+      "Voltaireâ€™s satirical masterpiece follows Candide through war, disaster, and optimismâ€™s absurdities.",
     cover: "/assets/covers/Candide (version 2) book cover by Voltaire.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: candideV2Chapters(),
@@ -21407,9 +19264,9 @@ export const audiobooks: Audiobook[] = [
     author: "Helen Keller",
     category: "Biography",
     description:
-      "Helen Keller’s autobiography of overcoming deafness and blindness with Anne Sullivan’s guidance.",
+      "Helen Kellerâ€™s autobiography of overcoming deafness and blindness with Anne Sullivanâ€™s guidance.",
     cover: "/assets/covers/Story of My Life (Version 2) book cover by Helen Keller.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: storyOfMyLifeV2Chapters(),
@@ -21420,9 +19277,9 @@ export const audiobooks: Audiobook[] = [
     author: "Johanna Spyri",
     category: "Children",
     description:
-      "Heidi’s Alpine childhood with grandfather, and her longing for the mountains when taken to the city.",
+      "Heidiâ€™s Alpine childhood with grandfather, and her longing for the mountains when taken to the city.",
     cover: "/assets/covers/Heidi book cover by Johanna Spyri.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: heidiChapters(),
@@ -21435,7 +19292,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Three friends and a dog take a comic boating holiday up the Thames.",
     cover: "/assets/covers/Three Men in a Boat (To Say Nothing of the Dog) book cover by Jerome K. Jerome.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: threeMenInABoatChapters(),
@@ -21446,9 +19303,9 @@ export const audiobooks: Audiobook[] = [
     author: "Lewis Carroll",
     category: "Children",
     description:
-      "Alice tumbles down the rabbit hole into Wonderland’s dreamlike nonsense and adventures.",
+      "Alice tumbles down the rabbit hole into Wonderlandâ€™s dreamlike nonsense and adventures.",
     cover: "/assets/covers/(2) book cover by Lewis Carroll.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: alicesAdventuresInWonderlandV2Chapters(),
@@ -21459,9 +19316,9 @@ export const audiobooks: Audiobook[] = [
     author: "Louisa May Alcott",
     category: "Classics",
     description:
-      "The March sisters grow up through love, loss, ambition, and sisterhood in Civil War–era New England.",
+      "The March sisters grow up through love, loss, ambition, and sisterhood in Civil Warâ€“era New England.",
     cover: "/assets/covers/Little Women (version 4) book cover by Louisa May Alcott.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: littleWomenV4Chapters(),
@@ -21472,9 +19329,9 @@ export const audiobooks: Audiobook[] = [
     author: "William Shakespeare",
     category: "Fiction",
     description:
-      "Shakespeare’s tragedy of star-crossed lovers from feuding houses in Verona.",
+      "Shakespeareâ€™s tragedy of star-crossed lovers from feuding houses in Verona.",
     cover: "/assets/covers/Romeo and Juliet book cover by William Shakespeare.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: romeoAndJulietChapters(),
@@ -21485,9 +19342,9 @@ export const audiobooks: Audiobook[] = [
     author: "Oscar Wilde",
     category: "Fiction",
     description:
-      "An American family moves into a haunted English manor—and the ghost gets more than he bargained for.",
+      "An American family moves into a haunted English manorâ€”and the ghost gets more than he bargained for.",
     cover: "/assets/covers/Canterville Ghost book cover by Oscar Wilde.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: cantervilleGhostChapters(),
@@ -21495,12 +19352,12 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'children-of-odin',
     title: "The Children of Odin",
-    author: "Pádraic Colum",
+    author: "PÃ¡draic Colum",
     category: "Mythology",
     description:
-      "Norse myths retold—from the gods of Asgard to Ragnarok—for a new generation of listeners.",
-    cover: "/assets/covers/Children of Odin book cover by Pádraic Colum.jpg",
-    totalDuration: '—',
+      "Norse myths retoldâ€”from the gods of Asgard to Ragnarokâ€”for a new generation of listeners.",
+    cover: "/assets/covers/Children of Odin book cover by P draic Colum.jpg",
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: childrenOfOdinChapters(),
@@ -21513,7 +19370,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "A collaborative Christmas tale of mystery and neighbors, written by Dickens and friends.",
     cover: "/assets/covers/House to Let.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: houseToLetChapters(),
@@ -21525,8 +19382,8 @@ export const audiobooks: Audiobook[] = [
     category: "Philosophy",
     description:
       "Ancient Chinese strategy on planning, terrain, deception, and the use of spies.",
-    cover: "/assets/covers/Art of War (version 3) book cover by Sun Tzu 孙武.jpg",
-    totalDuration: '—',
+    cover: "/assets/covers/Art of War (version 3) book cover by Sun Tzu ??.jpg",
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: artOfWarV3Chapters(),
@@ -21537,9 +19394,9 @@ export const audiobooks: Audiobook[] = [
     author: "Helen Hill",
     category: "Children",
     description:
-      "Whimsical adventures of Charlie and his kitten Topsy—love, trees, fish, and growing littler.",
+      "Whimsical adventures of Charlie and his kitten Topsyâ€”love, trees, fish, and growing littler.",
     cover: "/assets/covers/Charlie and His Kitten Topsy book cover by Helen Hill.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: charlieAndHisKittenTopsyChapters(),
@@ -21552,7 +19409,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "A practical guide to speech, grammar, style, letter writing, and clear English.",
     cover: "/assets/covers/How to Speak and Write Correctly book cover by Joseph Devlin.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: howToSpeakAndWriteCorrectlyChapters(),
@@ -21565,7 +19422,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Horne Fisher solves eight mysteries where knowing too much is both gift and burden.",
     cover: "/assets/covers/Man Who Knew Too Much book cover by G. K. Chesterton.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: manWhoKnewTooMuchChapters(),
@@ -21576,9 +19433,9 @@ export const audiobooks: Audiobook[] = [
     author: "James Joyce",
     category: "Classics",
     description:
-      "A single day in Dublin—Leopold Bloom, Stephen Dedalus, and Molly—in Joyce’s modernist epic.",
+      "A single day in Dublinâ€”Leopold Bloom, Stephen Dedalus, and Mollyâ€”in Joyceâ€™s modernist epic.",
     cover: "/assets/covers/Ulysses book cover by James Joyce.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: ulyssesChapters(),
@@ -21589,9 +19446,9 @@ export const audiobooks: Audiobook[] = [
     author: "Jean Webster",
     category: "Romance",
     description:
-      "Orphan Jerusha Abbott’s letters to her mysterious benefactor—coming of age, college, and unexpected love.",
+      "Orphan Jerusha Abbottâ€™s letters to her mysterious benefactorâ€”coming of age, college, and unexpected love.",
     cover: "/assets/covers/Daddy-Long-Legs book cover by Jean Webster.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: daddyLongLegsChapters(),
@@ -21604,7 +19461,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Raised by apes in the African jungle, Tarzan discovers his human heritage and the call of civilization.",
     cover: "/assets/covers/Tarzan of the Apes book cover by Edgar Rice Burroughs.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: tarzanOfTheApesChapters(),
@@ -21617,7 +19474,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Sherlock Holmes unravels a curious job for red-headed men that hides a clever criminal scheme.",
     cover: "/assets/covers/Red Headed League book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: redHeadedLeagueChapters(),
@@ -21628,9 +19485,9 @@ export const audiobooks: Audiobook[] = [
     author: "Marcus Aurelius",
     category: "Philosophy",
     description:
-      "Stoic reflections of the Roman emperor—introduction, philosophy, and twelve books of private counsel.",
+      "Stoic reflections of the Roman emperorâ€”introduction, philosophy, and twelve books of private counsel.",
     cover: "/assets/covers/Meditations book cover by Marcus Aurelius.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: meditationsV2Chapters(),
@@ -21641,9 +19498,9 @@ export const audiobooks: Audiobook[] = [
     author: "St. George William Joseph Stock",
     category: "Philosophy",
     description:
-      "A concise introduction to Stoic philosophy—logic, ethics, physics, and its place among the Greeks.",
+      "A concise introduction to Stoic philosophyâ€”logic, ethics, physics, and its place among the Greeks.",
     cover: "/assets/covers/Stoicism book cover by St. George William Joseph Stock.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: stoicismChapters(),
@@ -21654,9 +19511,9 @@ export const audiobooks: Audiobook[] = [
     author: "Charles Dickens",
     category: "Classics",
     description:
-      "Pip’s journey from forge to fortune—ambition, guilt, and the true meaning of a gentleman.",
+      "Pipâ€™s journey from forge to fortuneâ€”ambition, guilt, and the true meaning of a gentleman.",
     cover: "/assets/covers/Great Expectations book cover by Charles Dickens.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: greatExpectationsChapters(),
@@ -21669,7 +19526,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Carnegie on thrift, labor, capital, wealth, and the road to business success.",
     cover: "/assets/covers/Empire of Business book cover by Andrew Carnegie.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: empireOfBusinessChapters(),
@@ -21680,9 +19537,9 @@ export const audiobooks: Audiobook[] = [
     author: "Sun Tzu",
     category: "Philosophy",
     description:
-      "Classic Chinese strategy—planning, maneuvering, terrain, and the use of spies.",
-    cover: "/assets/covers/Art of War book cover by Sun Tzu 孙武.jpg",
-    totalDuration: '—',
+      "Classic Chinese strategyâ€”planning, maneuvering, terrain, and the use of spies.",
+    cover: "/assets/covers/Art of War book cover by Sun Tzu ??.jpg",
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: artOfWarChapters(),
@@ -21695,7 +19552,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Huck Finn escapes civilization and rafts down the Mississippi with Jim, confronting freedom and conscience.",
     cover: "/assets/covers/Adventures of Huckleberry Finn.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: huckleberryFinnV2Chapters(),
@@ -21708,7 +19565,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Homer's epic of Odysseus' long voyage home after the Trojan War, in Samuel Butler's translation.",
     cover: "/assets/covers/Odyssey book cover by Samuel Butler.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: odysseyButlerChapters(),
@@ -21721,7 +19578,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Mary Lennox discovers a hidden garden and transforms herself and those around her.",
     cover: "/assets/covers/Secret Garden (version 3) book cover by Frances Hodgson Burnett.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: secretGardenV3Chapters(),
@@ -21734,7 +19591,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Thoreau's account of simple living at Walden Pond and his reflections on nature and society.",
     cover: "/assets/covers/Walden book cover by Henry David Thoreau.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: waldenChapters(),
@@ -21747,7 +19604,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "A Victorian sensation novel of identity, deception, and a mysterious woman in white.",
     cover: "/assets/covers/Woman in White book cover by Wilkie Collins.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: womanInWhiteChapters(),
@@ -21760,7 +19617,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Twelve classic Sherlock Holmes cases including A Scandal in Bohemia and The Speckled Band.",
     cover: "/assets/covers/Adventures of Sherlock Holmes (version 5) book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: adventuresOfSherlockHolmesV5Chapters(),
@@ -21773,7 +19630,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Macaulay's history of England, Volume 1, Chapter V on the accession of James II.",
     cover: "/assets/covers/History of England, from the Accession of James II - (Volume 1, Chapter 05) book cover by Thomas Babington Macaulay.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: historyOfEnglandVol1Ch5Chapters(),
@@ -21786,7 +19643,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Phileas Fogg wagers he can circle the globe in eighty days in this classic Verne adventure.",
     cover: "/assets/covers/Around the World in Eighty Days (version 2) book cover by Jules Verne.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: aroundTheWorldInEightyDaysV2Chapters(),
@@ -21799,7 +19656,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "A humorous dictionary of witty and absurd definitions.",
     cover: "/assets/covers/Foolish Dictionary book cover by Charles Wayland Towne.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: foolishDictionaryChapters(),
@@ -21812,7 +19669,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "The second Oz book follows Tip and the Scarecrow in adventures across the magical land.",
     cover: "/assets/covers/Marvelous Land of Oz book cover by L. Frank Baum.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: marvelousLandOfOzChapters(),
@@ -21825,7 +19682,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "The second part of Little Women continues the March sisters' lives into adulthood.",
     cover: "/assets/covers/Good Wives book cover by Louisa May Alcott.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: goodWivesChapters(),
@@ -21838,7 +19695,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Emily Post's comprehensive guide to manners and social conduct in early twentieth-century America.",
     cover: "/assets/covers/Etiquette in Society, in Business, in Politics and at Home book cover by Emily Post.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: etiquetteEmilyPostChapters(),
@@ -21851,7 +19708,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "A lonely girl discovers a hidden garden and heals herself and a crippled cousin.",
     cover: "/assets/covers/Secret Garden book cover by Frances Hodgson Burnett.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: secretGardenChapters(),
@@ -21864,7 +19721,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "A day in the life of Clarissa Dalloway in post-war London, told in Woolf's stream-of-consciousness style.",
     cover: "/assets/covers/Mrs. Dalloway (Version 2) book cover by Virginia Woolf.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: mrsDallowayV2Chapters(),
@@ -21877,7 +19734,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "The true story of a faithful Staffordshire bull terrier and life in the South African bushveld.",
     cover: "/assets/covers/Jock of the Bushveld book cover by Sir James Percy Fitzpatrick.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: jockOfTheBushveldChapters(),
@@ -21890,7 +19747,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Professor Aronnax joins Captain Nemo aboard the submarine Nautilus for undersea adventures.",
     cover: "/assets/covers/Twenty Thousand Leagues Under the Sea book cover by Jules Verne.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: twentyThousandLeaguesChapters(),
@@ -21903,7 +19760,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "The first Sherlock Holmes novel introduces Holmes and Watson and a murder mystery in London and Utah.",
     cover: "/assets/covers/Study in Scarlet book cover by Sir Arthur Conan Doyle.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: studyInScarletChapters(),
@@ -21916,7 +19773,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "L. Frank Baum retells classic nursery rhymes as prose stories for children.",
     cover: "/assets/covers/Mother Goose in Prose book cover by L. Frank Baum.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: motherGooseInProseChapters(),
@@ -21929,7 +19786,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "The lives and loves of the four March sisters during and after the American Civil War.",
     cover: "/assets/covers/Little Women book cover by Louisa May Alcott.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: littleWomenChapters(),
@@ -21942,7 +19799,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Oscar Wilde's fairy tales including The Happy Prince and The Selfish Giant.",
     cover: "/assets/covers/Happy Prince and Other Tales (version 5) book cover by Robert W. ChamberscHappy Prince and Other Tales (version 5).jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: happyPrinceAndOtherTalesV5Chapters(),
@@ -21955,7 +19812,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Weird fiction stories centered on the forbidden play The King in Yellow.",
     cover: "/assets/covers/King in Yellow (part 1) book cover by Robert W. Chambers.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: kingInYellowPart1Chapters(),
@@ -21968,7 +19825,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "The boy who never grows up takes Wendy and her brothers to Neverland.",
     cover: "/assets/covers/Peter Pan book cover by J. M. Barrie.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: peterPanChapters(),
@@ -21981,7 +19838,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "Helen Keller's autobiography of overcoming deafness and blindness with Annie Sullivan's help.",
     cover: "/assets/covers/Story of My Life book cover by Helen Keller.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: storyOfMyLifeChapters(),
@@ -21994,7 +19851,7 @@ export const audiobooks: Audiobook[] = [
     description:
       "A Swiss orphan girl brings joy to her grandfather and friends in the Alps.",
     cover: "/assets/covers/Heidi (version 2 dramatic reading) book cover by Johanna Spyri.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: heidiV2DramaticChapters(),
@@ -22005,9 +19862,9 @@ export const audiobooks: Audiobook[] = [
     author: "Madison Cawein",
     category: "Poetry",
     description:
-      "Madison Cawein’s poetic tribute to Cervantes’ knight—read in segments by multiple narrators.",
+      "Madison Caweinâ€™s poetic tribute to Cervantesâ€™ knightâ€”read in segments by multiple narrators.",
     cover: "/assets/covers/Don Quixote book cover by Madison Cawein.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
     chapters: donQuixoteCaweinChapters(),
@@ -22018,9 +19875,9 @@ export const audiobooks: Audiobook[] = [
     author: "Edgar Allan Poe",
     category: "Poetry",
     description:
-      "A collection of Poe’s verse—including The Raven, Annabel Lee, The Bells, and more.",
+      "A collection of Poeâ€™s verseâ€”including The Raven, Annabel Lee, The Bells, and more.",
     cover: "/assets/covers/Edgar Allan Poe Poems book cover by Edgar Allan Poe.jpg",
-    totalDuration: '—',
+    totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
     chapters: edgarAllanPoePoemsChapters(),
