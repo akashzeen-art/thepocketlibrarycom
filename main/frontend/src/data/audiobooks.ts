@@ -18015,12 +18015,12 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'wuthering-heights',
     title: 'Wuthering Heights',
-    author: 'Emily BrontÃ«',
+    author: 'Emily Brontë',
     category: 'Romance',
     description:
       'On the Yorkshire moors, Heathcliff and Catherineâ€™s fierce love curdles into revenge across generations at Wuthering Heights.',
     cover:
-      '/assets/covers/Wuthering Heights book cover by Emily Bront.jpg',
+      '/assets/covers/Wuthering Heights book cover by Emily Brontë.jpg',
     totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
@@ -18624,11 +18624,11 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'jane-eyre-version-2',
     title: "Jane Eyre (Version 2)",
-    author: "Charlotte BrontÃ«",
+    author: "Charlotte Brontë",
     category: "Romance",
     description:
       "An alternate reading of Janeâ€™s journey from Lowood to Thornfieldâ€”independence, love, and moral courage.",
-    cover: "/assets/covers/Jane Eyre (version 2) book cover by Charlotte Bront.jpg",
+    cover: "/assets/covers/Jane Eyre (version 2) book cover by Charlotte Brontë.jpg",
     totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
@@ -18910,11 +18910,11 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'jane-eyre-version-3-dramatic',
     title: "Jane Eyre (Version 3 Dramatic Reading)",
-    author: "Charlotte BrontÃ«",
+    author: "Charlotte Brontë",
     category: "Romance",
     description:
       "A full-cast dramatic reading of Janeâ€™s storyâ€”from Lowood to Thornfield and beyond.",
-    cover: "/assets/covers/Jane Eyre (version 3 dramatic reading) book cover by Charlotte Bront.jpg",
+    cover: "/assets/covers/Jane Eyre (version 3 dramatic reading) book cover by Charlotte Brontë.jpg",
     totalDuration: 'â€”',
     featured: false,
     recentlyAdded: true,
@@ -19222,11 +19222,11 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'wuthering-heights-v2',
     title: "Wuthering Heights (version 2)",
-    author: "Emily BrontÃ«",
+    author: "Emily Brontë",
     category: "Romance",
     description:
       "On the Yorkshire moors, Heathcliff and Catherineâ€™s fierce love curdles into revenge across generations at Wuthering Heights.",
-    cover: "/assets/covers/Wuthering Heights (Version 2) book cover by Emily Bront.jpg",
+    cover: "/assets/covers/Wuthering Heights (Version 2) book cover by Emily Brontë.jpg",
     totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
@@ -19352,11 +19352,11 @@ export const audiobooks: Audiobook[] = [
   {
     id: 'children-of-odin',
     title: "The Children of Odin",
-    author: "PÃ¡draic Colum",
+    author: "Pádraic Colum",
     category: "Mythology",
     description:
       "Norse myths retoldâ€”from the gods of Asgard to Ragnarokâ€”for a new generation of listeners.",
-    cover: "/assets/covers/Children of Odin book cover by P draic Colum.jpg",
+    cover: "/assets/covers/Children of Odin book cover by Pádraic Colum.jpg",
     totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
@@ -19382,7 +19382,7 @@ export const audiobooks: Audiobook[] = [
     category: "Philosophy",
     description:
       "Ancient Chinese strategy on planning, terrain, deception, and the use of spies.",
-    cover: "/assets/covers/Art of War (version 3) book cover by Sun Tzu ??.jpg",
+    cover: "/assets/covers/Art of War (version 3) book cover by Sun Tzu 孙武.jpg",
     totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
@@ -19538,7 +19538,7 @@ export const audiobooks: Audiobook[] = [
     category: "Philosophy",
     description:
       "Classic Chinese strategyâ€”planning, maneuvering, terrain, and the use of spies.",
-    cover: "/assets/covers/Art of War book cover by Sun Tzu ??.jpg",
+    cover: "/assets/covers/Art of War book cover by Sun Tzu 孙武.jpg",
     totalDuration: 'â€”',
     featured: true,
     recentlyAdded: true,
