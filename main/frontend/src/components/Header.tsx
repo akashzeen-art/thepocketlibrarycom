@@ -1,4 +1,4 @@
-import { BookOpen, Headphones, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { Button } from '@/components/ui/Button'
@@ -31,20 +31,13 @@ export function Header() {
           to="/"
           className="group flex items-center gap-2.5"
           data-testid="header-home-link"
-          aria-label="Audiobooks and ebooks home"
+          aria-label="Pocket Library home"
         >
-          <span className="relative flex h-9 w-9 items-center justify-center rounded-lg bg-gold-400/15 text-gold-300 ring-1 ring-gold-400/25 transition-colors group-hover:bg-gold-400/25">
-            <Headphones className="h-3.5 w-3.5 -translate-x-0.5" aria-hidden />
-            <BookOpen
-              className="absolute bottom-1.5 right-1.5 h-2.5 w-2.5"
-              aria-hidden
-            />
-          </span>
-          <span className="font-playfair text-lg tracking-wide text-text-heading transition-colors group-hover:text-gold-200 sm:text-xl">
-            Audiobooks
-            <span className="text-gold-300/55"> &amp; </span>
-            Ebooks
-          </span>
+          <img
+            src="/PocketLibraryLogo.png"
+            alt="Pocket Library"
+            className="h-10 w-auto"
+          />
         </Link>
 
         <nav

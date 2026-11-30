@@ -9,12 +9,12 @@ export function Footer() {
       data-testid="site-footer"
     >
       <div className="mx-auto flex max-w-7xl flex-col items-center px-4 py-12 text-center sm:px-6 lg:px-8">
-        <p
-          className="font-playfair text-2xl text-text-heading"
+        <img
+          src="/PocketLibraryLogo.png"
+          alt="Pocket Library"
+          className="h-12 w-auto"
           data-testid="footer-brand"
-        >
-          Audiobooks <span className="text-gold-300/60">&amp;</span> Ebooks
-        </p>
+        />
         <p
           className="mt-2 max-w-md text-sm leading-relaxed text-text-muted"
           data-testid="footer-tagline"
@@ -40,7 +40,7 @@ export function Footer() {
           className="mt-8 text-xs text-text-muted/70"
           data-testid="footer-copyright"
         >
-          © {year} Audiobooks &amp; Ebooks.
+          © {year} Pocket Library.
         </p>
       </div>
     </footer>
