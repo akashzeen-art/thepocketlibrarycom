@@ -34,9 +34,9 @@ export function Header() {
           aria-label="Pocket Library home"
         >
           <img
-            src="/PocketLibraryLogo.png"
+            src="/pocket_library_logo_clean.png"
             alt="Pocket Library"
-            className="h-10 w-auto"
+            className="h-14 w-auto"
           />
         </Link>
 

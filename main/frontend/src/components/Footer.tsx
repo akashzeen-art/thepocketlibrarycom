@@ -10,7 +10,7 @@ export function Footer() {
     >
       <div className="mx-auto flex max-w-7xl flex-col items-center px-4 py-12 text-center sm:px-6 lg:px-8">
         <img
-          src="/PocketLibraryLogo.png"
+          src="/pocket_library_logo_clean.png"
           alt="Pocket Library"
           className="h-12 w-auto"
           data-testid="footer-brand"

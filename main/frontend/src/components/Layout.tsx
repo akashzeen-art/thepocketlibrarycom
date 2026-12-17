@@ -2,6 +2,7 @@ import { Outlet, useLocation } from 'react-router-dom'
 import { Header } from '@/components/Header'
 import { Footer } from '@/components/Footer'
 import { AudioPlayer } from '@/components/AudioPlayer'
+import { MobileBottomDock } from '@/components/MobileBottomDock'
 import { ScrollToTop } from '@/components/ScrollToTop'
 import { AudiobookPreloader } from '@/components/AudiobookPreloader'
 import { useAudioPlayer } from '@/context/AudioPlayerContext'
@@ -23,13 +24,16 @@ export function Layout() {
       <main
         className={cn(
           'relative flex-1',
-          playerOpen && !immersive && 'pb-28 md:pb-32',
+          // Mobile dock clearance; extra space when the audio player is open.
+          !immersive && 'pb-24 md:pb-0',
+          playerOpen && !immersive && 'pb-48 md:pb-32',
         )}
         data-testid="main-content"
       >
         <Outlet />
       </main>
       {!immersive ? <Footer /> : null}
+      {!immersive ? <MobileBottomDock raised={playerOpen} /> : null}
       {!immersive ? <AudioPlayer /> : null}
     </div>
   )
