@@ -1,18 +1,27 @@
-import { BookOpen, Headphones } from 'lucide-react'
+import { BookOpen, Headphones, Home } from 'lucide-react'
 import { NavLink } from 'react-router-dom'
 import { cn } from '@/utils/cn'
 
 const items = [
   {
+    to: '/',
+    label: 'Home',
+    Icon: Home,
+    end: true,
+    testId: 'mobile-dock-home',
+  },
+  {
     to: '/ebooks',
     label: 'Read Anywhere',
     Icon: BookOpen,
+    end: false,
     testId: 'mobile-dock-read',
   },
   {
     to: '/audiobooks',
     label: 'Listen On the Go',
     Icon: Headphones,
+    end: false,
     testId: 'mobile-dock-listen',
   },
 ] as const
@@ -33,15 +42,16 @@ export function MobileBottomDock({ raised = false }: MobileBottomDockProps) {
         raised ? 'bottom-24' : 'bottom-0',
       )}
     >
-      <div className="mx-auto flex max-w-lg items-stretch justify-around px-6 pt-3">
-        {items.map(({ to, label, Icon, testId }) => (
+      <div className="mx-auto flex w-full items-stretch justify-between gap-2 px-4 pt-2">
+        {items.map(({ to, label, Icon, end, testId }) => (
           <NavLink
             key={to}
             to={to}
+            end={end}
             data-testid={testId}
             className={({ isActive }) =>
               cn(
-                'group flex min-w-[7.5rem] flex-col items-center gap-1.5 rounded-xl px-4 py-2 transition-colors',
+                'group flex min-w-0 flex-1 flex-col items-center gap-1 rounded-lg px-1.5 py-1.5 transition-colors',
                 isActive
                   ? 'bg-gold-400/10'
                   : 'hover:bg-white/[0.03] active:bg-white/5',
@@ -52,12 +62,12 @@ export function MobileBottomDock({ raised = false }: MobileBottomDockProps) {
               <>
                 <Icon
                   className={cn(
-                    'h-8 w-8 stroke-[1.75] text-gold-400 transition-transform group-active:scale-95',
-                    isActive && 'drop-shadow-[0_0_10px_rgba(212,168,75,0.45)]',
+                    'h-5 w-5 stroke-[1.75] text-gold-400 transition-transform group-active:scale-95',
+                    isActive && 'drop-shadow-[0_0_8px_rgba(212,168,75,0.4)]',
                   )}
                   aria-hidden
                 />
-                <span className="max-w-[5.5rem] text-center text-[11px] font-medium leading-tight text-text-heading">
+                <span className="text-center text-[10px] font-medium leading-tight text-text-heading">
                   {label}
                 </span>
               </>
